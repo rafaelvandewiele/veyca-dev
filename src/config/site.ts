@@ -299,7 +299,7 @@ export type Social = {
 
 export const socials: Social[] = [
   { name: "GitHub", url: "https://github.com/rafaelvandewiele", icon: "Github" },
-  { name: "LinkedIn", url: "www.linkedin.com/in/rafael-van-de-wiele-a840652bb", icon: "Linkedin" },
+  { name: "LinkedIn", url: "https://www.linkedin.com/company/veyca/", icon: "Linkedin" },
   { name: "X", url: "", icon: "Twitter" },
   { name: "Instagram", url: "", icon: "Instagram" },
   { name: "YouTube", url: "", icon: "Youtube" },
