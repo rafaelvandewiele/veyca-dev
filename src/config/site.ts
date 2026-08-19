@@ -317,8 +317,8 @@ export const contact = {
   email: "hello@veyca.dev",
   phone: "+32 456 53 87 60",
   location: "Remote — worldwide",
-  // Leave blank to use the mailto: fallback instead of a hosted form endpoint.
-  formEndpoint: "",
+  // Use the local API route which forwards submissions to Resend.
+  formEndpoint: "/api/contact",
   enabled: true,
   headline: "Have a project in mind?",
   description: "Let's build something worth talking about.",
