@@ -59,13 +59,17 @@ export const metadata: Metadata = {
     images: [seo.ogImage],
     ...(seo.twitterHandle ? { site: seo.twitterHandle } : {}),
   },
+  // Use the brand logo as the site's favicon so the logo matches the site
+  // identity. The `brand.logo` path points to an image in /public and can be
+  // an SVG or PNG depending on your asset. Keep the other fallbacks as-is.
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "any" },
+      { url: brand.logo, sizes: "any" },
       { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
       { url: "/favicon-16.png", sizes: "16x16", type: "image/png" },
     ],
-    apple: "/apple-touch-icon.png",
+    // Some platforms expect an apple-touch-icon; use the brand logo there too.
+    apple: brand.logo,
   },
 };
 
