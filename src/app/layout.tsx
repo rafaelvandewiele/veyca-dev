@@ -63,13 +63,17 @@ export const metadata: Metadata = {
   // identity. The `brand.logo` path points to an image in /public and can be
   // an SVG or PNG depending on your asset. Keep the other fallbacks as-is.
   icons: {
+    // Include the traditional /favicon.ico first (some browsers look for this
+    // file specifically), then the brand SVG and PNG fallbacks. Also add the
+    // apple-touch-icon so iOS picks up the right image.
     icon: [
+      { url: "/favicon.ico" },
       { url: brand.logo, sizes: "any" },
       { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
       { url: "/favicon-16.png", sizes: "16x16", type: "image/png" },
     ],
-    // Some platforms expect an apple-touch-icon; use the brand logo there too.
-    apple: brand.logo,
+    // iOS / Apple touch icon
+    apple: "/apple-touch-icon.png",
   },
 };
 
