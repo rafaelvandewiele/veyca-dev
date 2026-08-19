@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   DESIGN TOKENS
+   ----------------------------------------------------------------------------
+   Every colour, font and radius the UI uses is declared once, here. Nothing
+   below this file should hard-code a hex value — reach for these tokens
+   (e.g. `bg-surface`, `text-muted`, `border-line`, `text-brand`) instead.
+   The brand purple (#5E17EB) always flows from `--color-brand`.
+============================================================================ */
+:root {
+  /* Backgrounds, darkest to lightest */
+  --veyca-base: #050507; /* page background */
+  --veyca-base-2: #0b0b10; /* secondary background (alternating sections) */
+  --veyca-surface: #111118; /* cards / panels */
+  --veyca-line: #18181f; /* borders, dividers, elevated surfaces */
+
+  /* Text */
+  --veyca-ink: #f5f5f7; /* primary text */
+  --veyca-muted: #a1a1aa; /* secondary text */
+
+  /* Brand */
+  --veyca-brand: #5e17eb; /* veyca.dev purple — the one true brand colour */
+  --veyca-brand-light: #7c3aed; /* lighter accent, gradients & hovers */
+  --veyca-brand-glow: #a78bfa; /* subtle highlight, small accents only */
+}
+
+/* Maps the raw brand values above onto Tailwind v4 theme tokens, so
+   `bg-base`, `text-muted`, `border-line`, `text-brand`, `font-display` etc.
+   are available as utility classes throughout the codebase. To change the
+   palette or fonts, edit the --veyca-* variables above — never edit a
+   utility usage in a component directly. */
+@theme inline {
+  --color-base: var(--veyca-base);
+  --color-base-2: var(--veyca-base-2);
+  --color-surface: var(--veyca-surface);
+  --color-line: var(--veyca-line);
+  --color-ink: var(--veyca-ink);
+  --color-muted: var(--veyca-muted);
+  --color-brand: var(--veyca-brand);
+  --color-brand-light: var(--veyca-brand-light);
+  --color-brand-glow: var(--veyca-brand-glow);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+* {
+  border-color: var(--veyca-line);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--veyca-base);
+  color: var(--veyca-ink);
+  font-family: var(--font-body);
+}
+
+/* Respect users who have asked the OS to reduce motion. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible, on-brand keyboard focus ring — required for accessibility and
+   deliberately styled instead of left as the browser default. */
+:focus-visible {
+  outline: 2px solid var(--veyca-brand-glow);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--veyca-brand);
+  color: #ffffff;
+}
+
+/* Thin, low-contrast scrollbar that stays out of the way. */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--veyca-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--veyca-line);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--veyca-brand);
+}
+
+/* ============================================================================
+   SHARED BACKGROUND TEXTURES
+   ----------------------------------------------------------------------------
+   Very low-opacity grid + noise, used behind sections to add depth without
+   competing with content. Applied via utility classes below.
+============================================================================ */
+.bg-grid {
+  background-image: linear-gradient(to right, rgba(245, 245, 247, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 245, 247, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-noise {
+  position: relative;
+}
+.bg-noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.025;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+.glow-radial {
+  background: radial-gradient(circle, rgba(94, 23, 235, 0.28) 0%, rgba(94, 23, 235, 0) 70%);
+}
+
+/* Gradient text used sparingly for the single word that carries brand colour
+   inside a headline (see Hero headline). */
+.text-gradient-brand {
+  background: linear-gradient(90deg, var(--veyca-brand-light), var(--veyca-brand-glow));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}

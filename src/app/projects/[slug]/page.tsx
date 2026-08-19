@@ -1,0 +1,132 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft, ArrowUpRight, Github } from "lucide-react";
+import { Container } from "@/components/ui/Container";
+import { Reveal } from "@/components/ui/Reveal";
+import { projects } from "@/config/site";
+
+// Static export requires every dynamic route to be known at build time —
+// this generates one page per project in the config automatically. Add a
+// project to src/config/site.ts and a page is generated for it here with
+// no other changes needed.
+export function generateStaticParams() {
+  return projects.map((p) => ({ slug: p.slug }));
+}
+
+function getProject(slug: string) {
+  return projects.find((p) => p.slug === slug);
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const project = getProject(slug);
+  if (!project) return {};
+  return {
+    title: project.title,
+    description: project.description,
+    alternates: { canonical: `/projects/${project.slug}` },
+    openGraph: {
+      title: project.title,
+      description: project.description,
+      images: [{ url: project.image }],
+    },
+  };
+}
+
+export default async function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const project = getProject(slug);
+  if (!project) notFound();
+
+  const detailRows: { label: string; value: string }[] = [
+    { label: "Overview", value: project.detail.overview },
+    { label: "Problem", value: project.detail.problem },
+    { label: "Solution", value: project.detail.solution },
+    { label: "Role", value: project.detail.role },
+    { label: "Outcome", value: project.detail.outcome },
+  ];
+
+  return (
+    <article className="pb-24 sm:pb-32">
+      <Container className="pt-40 sm:pt-48">
+        <Reveal>
+          <Link href="/projects" className="inline-flex items-center gap-2 text-sm text-muted hover:text-ink">
+            <ArrowLeft size={14} aria-hidden="true" />
+            All projects
+          </Link>
+        </Reveal>
+
+        <Reveal delay={0.06}>
+          <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">
+                {project.category} · {project.year}
+              </p>
+              <h1 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink sm:text-5xl">
+                {project.title}
+              </h1>
+            </div>
+            <div className="flex items-center gap-3">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-light"
+                >
+                  Visit site <ArrowUpRight size={14} aria-hidden="true" />
+                </a>
+              )}
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 text-sm text-ink transition-colors hover:border-brand"
+                >
+                  <Github size={14} aria-hidden="true" /> Code
+                </a>
+              )}
+            </div>
+          </div>
+        </Reveal>
+      </Container>
+
+      <Reveal delay={0.1}>
+        <Container className="mt-10">
+          <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl border border-line bg-surface">
+            <Image src={project.image} alt={project.title} fill sizes="100vw" className="object-cover" priority />
+          </div>
+        </Container>
+      </Reveal>
+
+      <Container className="mt-16 grid grid-cols-1 gap-12 lg:grid-cols-[1fr_0.6fr]">
+        <div className="flex flex-col gap-10">
+          {detailRows.map((row, i) => (
+            <Reveal key={row.label} delay={0.06 * i}>
+              <div>
+                <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">{row.label}</h2>
+                <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">{row.value}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal delay={0.1}>
+          <div className="rounded-2xl border border-line bg-surface p-6">
+            <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">Technologies</h2>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {project.technologies.map((tech) => (
+                <li key={tech} className="rounded-full border border-line bg-base px-3.5 py-1.5 text-xs text-ink">
+                  {tech}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
+      </Container>
+    </article>
+  );
+}

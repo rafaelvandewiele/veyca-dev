@@ -1,0 +1,37 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#5E17EB" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5E17EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="8%" cy="95%" r="50%">
+      <stop offset="0%" stop-color="#5E17EB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5E17EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#5E17EB"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#050507"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- V mark (hand-authored, echoes the veyca.dev logo geometry) -->
+  <g transform="translate(84,84)">
+    <polygon points="0,0 34,0 76,104 118,0 152,0 92,148 60,148" fill="url(#mark)"/>
+    <polygon points="128,0 152,0 152,42 128,42" fill="url(#mark)"/>
+    <polygon points="128,54 152,54 152,148 128,148" fill="url(#mark)"/>
+  </g>
+
+  <text x="84" y="330" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" fill="#F5F5F7" letter-spacing="-2">veyca.dev</text>
+  <text x="86" y="384" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="400" fill="#A1A1AA">Building digital experiences that actually work.</text>
+
+  <rect x="86" y="440" width="10" height="10" rx="2" fill="#5E17EB"/>
+  <text x="106" y="450" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#A78BFA" letter-spacing="1">DEVELOPER &amp; DIGITAL SOLUTIONS</text>
+</svg>
