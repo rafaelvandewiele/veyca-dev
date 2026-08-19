@@ -42,7 +42,7 @@ export const brand = {
 // you write in this object.
 // ----------------------------------------------------------------------------
 export const about = {
-  name: "Your Name",
+  name: "Rafael",
   role: "Developer & Founder of veyca.dev",
   location: "Available worldwide · remote-first",
   // Path to a profile photo. Drop your image at this path in /public.
@@ -249,20 +249,38 @@ export type TimelineEntry = {
 export const timeline: TimelineEntry[] = [
   {
     year: "2026",
+    title: "Website development",
+    description: "Creating websites for companies and local businesses.",
+    type: "milestone",
+  },
+  {
+    year: "2026",
     title: "veyca.dev",
     description: "Started building veyca.dev as a dedicated development brand and studio.",
     type: "milestone",
   },
   {
     year: "2025",
-    title: "Project Name",
-    description: "Replace with a real milestone — a launch, a project, or a turning point.",
+    title: "Javascript and more",
+    description: "Learned myself coding in Javascript, C++ and more.",
     type: "project",
   },
   {
     year: "2025",
+    title: "Python",
+    description: "Started learning Python at school.",
+    type: "project",
+  },
+  {
+    year: "2024",
+    title: "First business",
+    description: "Created my first websites and full working programs.",
+    type: "milestone",
+  },
+  {
+    year: "2022",
     title: "Getting started",
-    description: "Replace with where the journey began — first projects, first lines of code.",
+    description: "Started learning coding at school.",
     type: "milestone",
   },
 ];
@@ -280,8 +298,8 @@ export type Social = {
 };
 
 export const socials: Social[] = [
-  { name: "GitHub", url: "https://github.com/", icon: "Github" },
-  { name: "LinkedIn", url: "", icon: "Linkedin" },
+  { name: "GitHub", url: "https://github.com/rafaelvandewiele", icon: "Github" },
+  { name: "LinkedIn", url: "www.linkedin.com/in/rafael-van-de-wiele-a840652bb", icon: "Linkedin" },
   { name: "X", url: "", icon: "Twitter" },
   { name: "Instagram", url: "", icon: "Instagram" },
   { name: "YouTube", url: "", icon: "Youtube" },
@@ -297,7 +315,7 @@ export const socials: Social[] = [
 // ----------------------------------------------------------------------------
 export const contact = {
   email: "hello@veyca.dev",
-  phone: "",
+  phone: "+32 456 53 87 60" href="tel:+32456538760",
   location: "Remote — worldwide",
   // Leave blank to use the mailto: fallback instead of a hosted form endpoint.
   formEndpoint: "",
