@@ -37,17 +37,9 @@ export function ContactForm() {
     setErrors(validationErrors);
     if (Object.keys(validationErrors).length > 0) return;
 
-    // No form provider configured: fall back to opening the visitor's email
-    // client with the message pre-filled, rather than pretending to send it.
+    // Ensure a form endpoint is configured. We now send via the local API route
     if (!contact.enabled || !contact.formEndpoint) {
-      const subject = encodeURIComponent(`New project inquiry from ${form.name}`);
-      const body = encodeURIComponent(
-        `Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company || "—"}\nProject type: ${
-          form.projectType || "—"
-        }\n\n${form.message}`
-      );
-      window.location.href = `mailto:${contact.email}?subject=${subject}&body=${body}`;
-      setStatus("success");
+      setStatus("error");
       return;
     }
 
@@ -77,14 +69,8 @@ export function ContactForm() {
   if (status === "success") {
     return (
       <div className="rounded-2xl border border-brand/40 bg-surface p-8 text-center">
-        <p className="font-display text-lg text-ink">
-          {contact.formEndpoint ? "Message sent." : "Your email client should now be open."}
-        </p>
-        <p className="mt-2 text-sm text-muted">
-          {contact.formEndpoint
-            ? "Thanks for reaching out — I'll get back to you soon."
-            : `If it didn't open automatically, email me directly at ${contact.email}.`}
-        </p>
+        <p className="font-display text-lg text-ink">Message sent.</p>
+        <p className="mt-2 text-sm text-muted">Thanks for reaching out — I'll get back to you soon.</p>
       </div>
     );
   }
@@ -153,7 +139,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 text-sm font-medium text-white transition-all duration-200 hover:bg-brand-light disabled:opacity-60"
+        className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 text-sm font-medium text-white transition-all duration-200 hover:bg-brand-light disabled:opacity-50"
       >
         {status === "submitting" ? "Sending…" : "Send message"}
       </button>
