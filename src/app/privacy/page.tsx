@@ -48,12 +48,9 @@ export default function PrivacyPage() {
           </ul>
         </div>
 
-        <div>
-          <h2 className="mb-2 font-medium text-ink">Cookies</h2>
-          <p>
-            We may use cookies to improve website functionality, analyze traffic, and remember user preferences.
-            You can disable cookies through your browser settings.
-          </p>
+        <div> 
+           <h2 className="mb-2 font-medium text-ink">Cookies</h2> 
+           <p> {brand.name} does not use cookies to collect or store personal information. </p> 
         </div>
 
         <div>
