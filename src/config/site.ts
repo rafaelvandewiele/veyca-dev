@@ -315,7 +315,7 @@ export const socials: Social[] = [
 // ----------------------------------------------------------------------------
 export const contact = {
   email: "hello@veyca.dev",
-  phone: "+32 456 53 87 60" href="tel:+32456538760",
+  phone: "+32 456 53 87 60",
   location: "Remote — worldwide",
   // Leave blank to use the mailto: fallback instead of a hosted form endpoint.
   formEndpoint: "",
