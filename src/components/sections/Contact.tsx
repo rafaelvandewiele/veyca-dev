@@ -3,7 +3,7 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Reveal } from "@/components/ui/Reveal";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { contact } from "@/config/site";
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 
 export function Contact() {
   return (
@@ -29,6 +29,17 @@ export function Contact() {
                 <Mail size={16} className="text-brand-glow" aria-hidden="true" />
                 {contact.email}
               </a>
+
+              {contact.phone && (
+                <a
+                  href={`tel:${contact.phone.replace(/[^+\d]/g, "")}`}
+                  className="flex items-center gap-3 text-sm text-ink hover:text-brand-glow"
+                >
+                  <Phone size={16} className="text-brand-glow" aria-hidden="true" />
+                  {contact.phone}
+                </a>
+              )}
+
               {contact.location && (
                 <span className="flex items-center gap-3 text-sm text-muted">
                   <MapPin size={16} className="text-brand-glow" aria-hidden="true" />
