@@ -179,7 +179,7 @@ export const projects: Project[] = [
     category: "Web Development",
     year: "2026",
     image: "/images/projects/veyca-dev.jpg",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
+    technologies: ["TypeScript", "CSS", "Tailwind CSS"],
     liveUrl: "https://veyca.dev",
     githubUrl: "",
     featured: true,
