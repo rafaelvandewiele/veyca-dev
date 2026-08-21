@@ -178,7 +178,7 @@ export const projects: Project[] = [
     description: "The design and build of this personal brand and portfolio site.",
     category: "Web Development",
     year: "2026",
-    image: "/images/projects/veyca-dev.jpg",
+    image: "/images/projects/veyca.dev.png",
     technologies: ["TypeScript", "CSS", "Tailwind CSS"],
     liveUrl: "https://veyca.dev",
     githubUrl: "",
