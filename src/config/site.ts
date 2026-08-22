@@ -360,7 +360,8 @@ export const footer = {
 // Graph and Twitter cards, and used as the base for JSON-LD structured data.
 // ----------------------------------------------------------------------------
 export const seo = {
-  defaultTitle: "veyca.dev — Developer & Digital Solutions",
+  // Homepage title: uses service keywords while keeping the brand visible in search results.
+  defaultTitle: "Web Development Studio for Websites & Apps | veyca.dev",
   titleTemplate: "%s — veyca.dev",
   description:
     "veyca.dev is a development studio building modern websites, web applications and digital products with clean engineering and considered design.",

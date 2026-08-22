@@ -5,11 +5,23 @@ import { TechStack } from "@/components/sections/TechStack";
 import { Container } from "@/components/ui/Container";
 import { about, seo } from "@/config/site";
 
+// Page-specific metadata prevents this page from inheriting the homepage's sharing URL and description.
 export const metadata: Metadata = {
   title: "About",
   description: `${about.role}. ${about.philosophy}`,
   alternates: { canonical: "/about" },
-  openGraph: { title: `About — ${seo.defaultTitle}`, description: about.philosophy },
+  // Preview metadata for LinkedIn, Facebook, and similar platforms.
+  openGraph: {
+    url: "/about",
+    title: `About — ${seo.defaultTitle}`,
+    description: `${about.role}. ${about.philosophy}`,
+  },
+  // Matching preview metadata for X.
+  twitter: {
+    card: "summary_large_image",
+    title: `About — ${seo.defaultTitle}`,
+    description: `${about.role}. ${about.philosophy}`,
+  },
 };
 
 export default function AboutPage() {

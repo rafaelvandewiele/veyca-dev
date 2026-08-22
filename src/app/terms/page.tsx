@@ -3,8 +3,11 @@ import { Container } from "@/components/ui/Container";
 import { brand, contact } from "@/config/site";
 
 export const metadata: Metadata = {
+  // Keep the legal page reachable via its canonical link without competing for search-result visibility.
   title: "Terms",
+  description: "Terms of Service for veyca.dev.",
   alternates: { canonical: "/terms" },
+  robots: { index: false, follow: true },
 };
 
 export default function TermsPage() {

@@ -5,40 +5,86 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Github } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
-import { projects } from "@/config/site";
+import { brand, projects } from "@/config/site";
 
-// Static export requires every dynamic route to be known at build time —
-// this generates one page per project in the config automatically. Add a
-// project to src/config/site.ts and a page is generated for it here with
-// no other changes needed.
+// Creates a static page for each project configured in src/config/site.ts.
 export function generateStaticParams() {
-  return projects.map((p) => ({ slug: p.slug }));
+  return projects.map((project) => ({ slug: project.slug }));
 }
 
 function getProject(slug: string) {
-  return projects.find((p) => p.slug === slug);
+  return projects.find((project) => project.slug === slug);
 }
 
+// Gives each case study a distinct title, canonical URL, and social-sharing preview.
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const project = getProject(slug);
-  if (!project) return {};
+
+  if (!project) {
+    return {};
+  }
+
+  const title = `${project.title} Case Study`;
+
   return {
-    title: project.title,
+    title,
     description: project.description,
     alternates: { canonical: `/projects/${project.slug}` },
+    // Social platforms treat a project page as an article/case study rather than the homepage.
     openGraph: {
-      title: project.title,
+      type: "article",
+      url: `/projects/${project.slug}`,
+      title,
       description: project.description,
-      images: [{ url: project.image }],
+      images: [{ url: project.image, alt: `${project.title} project preview` }],
+    },
+    // X receives the same project-specific text and image as other social platforms.
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: project.description,
+      images: [project.image],
     },
   };
+}
+
+// Describes this individual portfolio item as structured data that search engines can understand.
+function ProjectStructuredData({ project }: { project: NonNullable<ReturnType<typeof getProject>> }) {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: project.title,
+    description: project.detail.overview,
+    url: `${brand.url}/projects/${project.slug}`,
+    image: `${brand.url}${project.image}`,
+    dateCreated: project.year,
+    creator: {
+      "@type": "Organization",
+      name: brand.name,
+      url: brand.url,
+    },
+    keywords: project.technologies.join(", "),
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        // Safely serialize project text into a JSON-LD script tag.
+        __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+      }}
+    />
+  );
 }
 
 export default async function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const project = getProject(slug);
-  if (!project) notFound();
+
+  if (!project) {
+    notFound();
+  }
 
   const detailRows: { label: string; value: string }[] = [
     { label: "Overview", value: project.detail.overview },
@@ -50,6 +96,8 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
   return (
     <article className="pb-24 sm:pb-32">
+      {/* Adds the case study's structured data to the rendered project page. */}
+      <ProjectStructuredData project={project} />
       <Container className="pt-40 sm:pt-48">
         <Reveal>
           <Link href="/projects" className="inline-flex items-center gap-2 text-sm text-muted hover:text-ink">
@@ -97,15 +145,16 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
       <Reveal delay={0.1}>
         <Container className="mt-10">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl border border-line bg-surface">
-            <Image src={project.image} alt={project.title} fill sizes="100vw" className="object-cover" priority />
+            {/* Descriptive alt text gives image search and assistive technology useful context. */}
+            <Image src={project.image} alt={`${project.title} project preview`} fill sizes="100vw" className="object-cover" priority />
           </div>
         </Container>
       </Reveal>
 
       <Container className="mt-16 grid grid-cols-1 gap-12 lg:grid-cols-[1fr_0.6fr]">
         <div className="flex flex-col gap-10">
-          {detailRows.map((row, i) => (
-            <Reveal key={row.label} delay={0.06 * i}>
+          {detailRows.map((row, index) => (
+            <Reveal key={row.label} delay={0.06 * index}>
               <div>
                 <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">{row.label}</h2>
                 <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">{row.value}</p>
@@ -118,9 +167,9 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
           <div className="rounded-2xl border border-line bg-surface p-6">
             <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">Technologies</h2>
             <ul className="mt-4 flex flex-wrap gap-2">
-              {project.technologies.map((tech) => (
-                <li key={tech} className="rounded-full border border-line bg-base px-3.5 py-1.5 text-xs text-ink">
-                  {tech}
+              {project.technologies.map((technology) => (
+                <li key={technology} className="rounded-full border border-line bg-base px-3.5 py-1.5 text-xs text-ink">
+                  {technology}
                 </li>
               ))}
             </ul>

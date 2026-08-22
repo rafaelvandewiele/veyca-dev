@@ -4,11 +4,23 @@ import { Socials } from "@/components/sections/Socials";
 import { Container } from "@/components/ui/Container";
 import { seo } from "@/config/site";
 
+// Page-specific metadata prevents this page from inheriting the homepage's sharing URL and description.
 export const metadata: Metadata = {
   title: "Contact",
   description: "Get in touch with veyca.dev about a project, collaboration or question.",
   alternates: { canonical: "/contact" },
-  openGraph: { title: `Contact — ${seo.defaultTitle}` },
+  // Preview metadata for LinkedIn, Facebook, and similar platforms.
+  openGraph: {
+    url: "/contact",
+    title: `Contact — ${seo.defaultTitle}`,
+    description: "Get in touch with veyca.dev about a project, collaboration or question.",
+  },
+  // Matching preview metadata for X.
+  twitter: {
+    card: "summary_large_image",
+    title: `Contact — ${seo.defaultTitle}`,
+    description: "Get in touch with veyca.dev about a project, collaboration or question.",
+  },
 };
 
 export default function ContactPage() {

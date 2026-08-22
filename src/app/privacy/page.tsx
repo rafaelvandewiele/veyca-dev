@@ -3,8 +3,11 @@ import { Container } from "@/components/ui/Container";
 import { brand, contact } from "@/config/site";
 
 export const metadata: Metadata = {
+  // Keep the legal page reachable via its canonical link without competing for search-result visibility.
   title: "Privacy Policy",
+  description: "Privacy Policy for veyca.dev.",
   alternates: { canonical: "/privacy" },
+  robots: { index: false, follow: true },
 };
 
 export default function PrivacyPage() {
