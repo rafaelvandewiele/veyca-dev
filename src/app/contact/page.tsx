@@ -27,7 +27,10 @@ export default function ContactPage() {
   return (
     <>
       <Container className="pt-40 pb-6 sm:pt-48">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">Where can I find veyca?</p>
+        {/* This explicit h1 makes the purpose of the contact page clear to both people and crawlers. */}
+        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
+          Contact veyca.dev for web development
+        </h1>
       </Container>
       <Socials />
       <Contact />

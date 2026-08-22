@@ -51,20 +51,48 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 // Describes this individual portfolio item as structured data that search engines can understand.
 function ProjectStructuredData({ project }: { project: NonNullable<ReturnType<typeof getProject>> }) {
+  const projectUrl = `${brand.url}/projects/${project.slug}`;
   const data = {
     "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    name: project.title,
-    description: project.detail.overview,
-    url: `${brand.url}/projects/${project.slug}`,
-    image: `${brand.url}${project.image}`,
-    dateCreated: project.year,
+    "@graph": [
+      // The case study entity gives search engines a structured summary of this work.
+      {
+        "@type": "CreativeWork",
+        "@id": `${projectUrl}#creative-work`,
+        name: project.title,
+        description: project.detail.overview,
+        url: projectUrl,
+        image: `${brand.url}${project.image}`,
+        dateCreated: project.year,
+    // Declares the canonical page as the primary source for this portfolio item.
+    mainEntityOfPage: `${brand.url}/projects/${project.slug}`,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${brand.url}/#website`,
+    },
     creator: {
       "@type": "Organization",
+      "@id": `${brand.url}/#organization`,
       name: brand.name,
       url: brand.url,
     },
-    keywords: project.technologies.join(", "),
+    about: {
+      "@type": "Thing",
+      name: project.category,
+    },
+    inLanguage: "en",
+        keywords: project.technologies.join(", "),
+      },
+      // Breadcrumbs make the project's place in the portfolio explicit in the page's HTML.
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: brand.url },
+          { "@type": "ListItem", position: 2, name: "Projects", item: `${brand.url}/projects` },
+          { "@type": "ListItem", position: 3, name: project.title, item: projectUrl },
+        ],
+      },
+    ],
   };
 
   return (

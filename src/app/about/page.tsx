@@ -28,7 +28,10 @@ export default function AboutPage() {
   return (
     <>
       <Container className="pt-40 pb-6 sm:pt-48">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">Who is veyca?</p>
+        {/* A unique h1 explains this standalone page before its supporting About section. */}
+        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
+          About Rafael, founder of veyca.dev
+        </h1>
       </Container>
       <About />
       <Services />

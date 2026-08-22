@@ -26,7 +26,10 @@ export default function TimelinePage() {
   return (
     <>
       <Container className="pt-40 pb-6 sm:pt-48">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">How has the journey developed?</p>
+        {/* This page-level h1 provides a clear document outline above the timeline component. */}
+        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
+          The veyca.dev development journey
+        </h1>
       </Container>
       <Timeline />
     </>

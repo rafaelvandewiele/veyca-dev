@@ -26,7 +26,10 @@ export default function ProjectsPage() {
   return (
     <>
       <Container className="pt-40 pb-6 sm:pt-48">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">What has veyca built?</p>
+        {/* The page's single h1 gives search engines and visitors a clear topic without changing the visual hierarchy. */}
+        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
+          Web development projects and case studies
+        </h1>
       </Container>
       <ProjectsGrid />
     </>

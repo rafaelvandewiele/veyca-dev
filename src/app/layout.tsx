@@ -91,6 +91,27 @@ function StructuredData() {
         email: contact.email,
         telephone: contact.phone,
         areaServed: "Worldwide",
+        // A crawlable contact point connects the public email and phone number to the business entity.
+        contactPoint: {
+          "@type": "ContactPoint",
+          email: contact.email,
+          telephone: contact.phone,
+          contactType: "sales",
+          availableLanguage: "English",
+        },
+        // Publishing each real service here helps machines connect Veyca with the work described on the site.
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Development services",
+          itemListElement: services.map((service) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: service.title,
+              description: service.description,
+            },
+          })),
+        },
         sameAs,
         founder: { "@id": `${brand.url}/#person` },
         knowsAbout: services.map((service) => service.title),
