@@ -183,7 +183,7 @@ export const projects: Project[] = [
     technologies: ["TypeScript", "CSS", "JavaScript"],
     liveUrl: "https://veyca.dev",
     githubUrl: "",
-    featured: true,
+    featured: false,
     detail: {
       overview:
         "A ground-up personal brand and portfolio site built to present veyca.dev's work clearly and load fast on any device.",
