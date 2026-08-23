@@ -223,7 +223,7 @@ export const projects: Project[] = [
   year: "2026",
   image: "/images/projects/voyut-icon.svg",
   technologies: ["TypeScript", "CSS", "JavaScript", "HTML"],
-  liveUrl: "voyut.veyca.dev",
+  liveUrl: "https://voyut.veyca.dev",
   githubUrl: "https://github.com/rafaelvandewiele/Voyut",
   featured: false,
   detail: {
