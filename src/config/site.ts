@@ -213,6 +213,27 @@ export const projects: Project[] = [
       outcome: "An open-source tool free available for everyone.",
     },
   },
+  
+  {
+      slug: "voyut",
+  title: "Voyut",
+  description: "An AI Code Assistent",
+  category: "AI and Web Application",
+  year: "2026",
+  image: "/images/projects/voyut-icon.svg",
+  technologies: ["TypeScript", "CSS", "JavaScript", "HTML"],
+  liveUrl: "voyut.veyca.dev",
+  githubUrl: "https://github.com/rafaelvandewiele/Voyut",
+  featured: false,
+  detail: {
+    overview: "Your AI-powered code assistant. Write, debug, explain, and optimize code with ease.",
+    problem: "Helping with small code writing tasks.",
+    solution: "An AI assistant that helps you writing your own code.",
+    role: "Design, development and content.",
+    outcome: "An open-source tool free available for everyone.",
+  },
+  },
+  
   //{
   //    slug: "pulseforge",
   //title: "PulseForge",
