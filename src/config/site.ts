@@ -235,6 +235,26 @@ export const projects: Project[] = [
   },
   },
   
+  {
+      slug: "nova-eyewear",
+  title: "Nova",
+  description: "Premium Eyewear",
+  category: "Web Development",
+  year: "2026",
+  image: "/images/projects/nova-favicon.svg",
+  technologies: ["TypeScript", "CSS", "HTML", "JavaScript"],
+  liveUrl: "https://nova.veyca.dev",
+  githubUrl: "",
+  featured: false,
+  detail: {
+    overview: "",
+    problem: "",
+    solution: "",
+    role: "",
+    outcome: "",
+  },
+  },
+  
   //{
   //    slug: "pulseforge",
   //title: "PulseForge",
