@@ -134,7 +134,7 @@ export const technologies: Technology[] = [
   { name: "React", icon: "Atom", url: "https://react.dev" },
   { name: "Next.js", icon: "Triangle", url: "https://nextjs.org" },
   { name: "Python", icon: "FileCode", url: "https://www.python.org" },
-  { name: "HTML", icon: "square-code", url: "https://html.spec.whatwg.org/multipage/" },
+  { name: "HTML", icon: "FileCode3", url: "https://html.spec.whatwg.org/multipage/" },
   { name: "FastAPI", icon: "Zap", url: "https://fastapi.tiangolo.com" },
   { name: "Node.js", icon: "Hexagon", url: "https://nodejs.org" },
   { name: "Git", icon: "GitBranch", url: "https://git-scm.com" },
