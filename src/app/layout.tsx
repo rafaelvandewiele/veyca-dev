@@ -13,7 +13,6 @@ import "@fontsource/jetbrains-mono/500.css";
 import { MotionConfig } from "framer-motion";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { CookieConsent } from "@/components/privacy/CookieConsent";
 import { about, brand, contact, seo, services, socials } from "@/config/site";
 
 // Default metadata inherited by every page unless a page supplies a more specific value.
@@ -158,7 +157,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className="h-full">
       <body className="flex min-h-full flex-col bg-base font-body text-ink antialiased">
         <StructuredData />
-        <CookieConsent />
         <MotionConfig reducedMotion="user">
           <Navbar />
           <main className="flex-1">{children}</main>
