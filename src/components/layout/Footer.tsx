@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
+import { CookieSettingsButton } from "@/components/privacy/CookieSettingsButton";
 import { brand, navigation, footer, socials, contact } from "@/config/site";
 import { getIcon } from "@/lib/icons";
 
@@ -71,6 +72,10 @@ export function Footer() {
               <Link href={footer.legal.privacyHref} className="text-xs text-muted transition-colors hover:text-ink">
                 Privacy Policy
               </Link>
+              <Link href="/cookies" className="text-xs text-muted transition-colors hover:text-ink">
+                Cookie Policy
+              </Link>
+              <CookieSettingsButton />
               <Link href={footer.legal.termsHref} className="text-xs text-muted transition-colors hover:text-ink">
                 Terms
               </Link>
