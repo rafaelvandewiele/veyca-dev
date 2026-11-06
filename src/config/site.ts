@@ -311,10 +311,22 @@ export type TimelineEntry = {
 };
 
 export const timeline: TimelineEntry[] = [
+    {
+      year: "2026 - 2027",
+      title: "Traugily",
+      description: "Creating an online fitness coaching app, work in progress.",
+      type: "milestone",
+    },
   {
     year: "2026",
     title: "Website development",
     description: "Creating websites for companies and local businesses.",
+    type: "milestone",
+  },
+  {
+    year: "2026",
+    title: "Swatchwell",
+    description: "Creating an app that helps people with their outfit styling.",
     type: "milestone",
   },
   {
