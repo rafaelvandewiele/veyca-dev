@@ -218,6 +218,26 @@ export const projects: Project[] = [
   },
   
   {
+    slug: "swatchwell",
+    title: "Swatchwell",
+    description: "A personal style guide, right in your pocket.",
+    category: "Web Application",
+    year: "2026",
+    image: "/images/projects/swatchwell-logo.png",
+    technologies: ["TypeScript", "CSS", "SQL"],
+    liveUrl: "swatchwell.veyca.dev",
+    githubUrl: "https://github.com/rafaelvandewiele/Swatchwell",
+    featured: true,
+    detail: {
+      overview: "Unlock your wardrobe's full potential with Swatchwell. Get personalized outfit combinations that let your unique style shine every day.",
+      problem: "People don't know the perfect outfit combinations.",
+      solution: "Swatchwell gives every person the perfect outfit combination, so they can go outside with the best style.",
+      role: "Development",
+      outcome: "An open-source tool free available for everyone.",
+    },
+  },
+  
+  {
       slug: "voyut",
   title: "Voyut",
   description: "An AI Code Assistent",
@@ -249,11 +269,11 @@ export const projects: Project[] = [
   githubUrl: "",
   featured: false,
   detail: {
-    overview: "",
-    problem: "",
-    solution: "",
-    role: "",
-    outcome: "",
+    overview: "/",
+    problem: "/",
+    solution: "/",
+    role: "Developer",
+    outcome: "A portfolio project.",
   },
   },
   
