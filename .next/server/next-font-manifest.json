@@ -1,0 +1,16 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [],
+    "[project]/src/app/about/page": [],
+    "[project]/src/app/contact/page": [],
+    "[project]/src/app/page": [],
+    "[project]/src/app/privacy/page": [],
+    "[project]/src/app/projects/[slug]/page": [],
+    "[project]/src/app/projects/page": [],
+    "[project]/src/app/terms/page": [],
+    "[project]/src/app/timeline/page": []
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

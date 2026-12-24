@@ -12,8 +12,11 @@ import type { NextConfig } from "next";
 //   Build output dir: out
 // ============================================================================
 const nextConfig: NextConfig = {
-  // Produces a static `out/` directory instead of requiring a Node server.
-  output: "export",
+  // Output mode: export for static deployment, but API routes are
+  // handled via the Cloudflare Pages Functions framework.
+  //
+  // If you need local API route testing, run: npx wrangler dev
+  // output: "export",
 
   // next/image's default optimizer needs a server, which static export
   // doesn't have. Images are pre-optimized as files instead (see README).
