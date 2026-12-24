@@ -302,6 +302,7 @@ NEW_LEADS = [
     ("Lethal Auto Design", "lethalad@hotmail.com", "Lethal Auto Design", "Broadfield, Crawley, West Sussex", "your auto body and customisation shop at 3 Pelham Place, Broadfield, Crawley (RH11 9SH)", "Trades & diensten", "UK", "01293 427407 / 01293 427408"),
     ("Man and Van Crawley Services", "manandvancrawley@hotmail.com", "Man and Van Crawley Services", "Crawley, West Sussex", "your removals, clearance and cleaning services at 8 Titmus Drive, Crawley (RH10 5EU)", "Trades & diensten", "UK", "07376 969138"),
     ("Clean Cut Gardening Services", "clean.cut1995@hotmail.co.uk", "Clean Cut Gardening Services", "Pease Pottage / Crawley, West Sussex", "your gardening and landscaping services in the Crawley area", "Trades & diensten", "UK", "07850 526114 / 01293 532544"),
+    ("Amy's Nails Crawley", "amysnails@hotmail.co.uk", "Amy's Nails Crawley", "Crawley, West Sussex", "your nail salon at 33 Lingfield Drive, Crawley (RH10 7XQ)", "Schoonheid & verzorging", "UK", "07889 718358"),
 
     # --- Vijfde zoekronde: muziekleren (Tring Together directory, UK) ---
     ("Stella Woodman", "Stella.woodman@btinternet.com", "Stella Woodman", "Tring, Hertfordshire", "your singing teacher services in Tring", "Overig", "UK", "07718788120"),

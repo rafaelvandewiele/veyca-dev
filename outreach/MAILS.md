@@ -6,7 +6,7 @@
 - CC (elke mail): `hello@veyca.dev`
 - Taal: Engels (UK + Ierland)
 - Formaat: normale tekst, geen HTML, geen opmaak
-- Aantal concepten: **299**
+- Aantal concepten: **300**
 - Bedrijven zonder e-mail (alleen telefoon): **134** → zie `ALLEEN_TELEFOON.md`
 
 ## Verkoopstructuur (elke mail)
@@ -20,15 +20,15 @@
 
 ## Inhoudsopgave
 
-### UK (269)
+### UK (270)
 
 - **Kappers & schoonheid** (35): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 9. Goode Care & Aesthetics, 10. Beauty By Loretta, 11. Nailed it by Esther, 133. Goldilox Hair Salon, 134. Jade Jones Hairstylists, 135. Lasting Impressions, 136. Ace of Blades, 137. Aesthetics Beauty by Martina Mackay, 138. Alanna's Beauty Houz, 140. Belle Marie, 141. Cushty Cut Barber, 142. Dainty Doll Beauty Studio, 143. Grade A Barbers, 144. Inverurie Nails & Spa, 145. Jolie Nails & Spa, 146. Kasa Hair Studio, 147. Loxx + Toxx, 148. Nail Avenue, 149. Paula Garrow Beauty, 150. RM Hair Studio, 151. The Hair Bothy, 152. GLOW BEAUTY, 204. Kreations Hair Salon, 246. Tangled – Hair by Laura, 276. Lux Beauty Clinic, 282. Bello Beau Beauty, 285. Blades Hair and Beauty
 - **Cafés & horeca** (40): 13. Hopeman Sands Café/Takeaway, 14. The Chippy, 21. The Happy Bap, 22. Herbies Cafe, 25. The Lyric Café and Takeaway, 26. Doreen's Cafe, 27. By The Quayside, 28. Smallsticks Café, 29. Fat Ted's Streat Food, 30. The Old Rock Shop Bistro, 31. Madeleines of Aylsham, 32. Holt Fish Bar, 33. The Galley Cafe & Deli, 34. Dave's Fish Bar & Restaurant, 96. The Village Cafe, 97. The Tic Tocory, 99. Braemou Inn, 100. The Duffus Inn, 101. The Station Hotel, 104. The Sandwich Bar, 105. Leo's Café Bar and Bistro, 107. Great Whyte Cafe, 108. Farmer's Coffee Shop, 124. Caffi Banc, 126. Middle House Kitchen & Deli, 129. The Nomadic Kitchen, 176. Val Kirkham & Alison Coe (Catering4Parwich), 202. Kings Cafe Shipdham, 203. Greyhound Inn Hickling, 213. Bijou by the Sea, 232. New Plough, 233. Plough, 234. Carpenters Arms, 235. Grapes Inn, 236. Swan Hotel, 237. Manvers Arms, 238. Six Bells, 239. Windmill, 260. Greyhound, 262. Chit Chat Français
 - **Bakkerijen & zoet** (13): 15. Stew 'n' Drew's Ice Cream, 19. Dawnies Sweetie Cone Treats, 20. Mellyn Bakes, 91. Laura's Kitchen, 106. Loades of Cakes, 109. Windmill Bakery, 119. Tutti Frutti, 127. Bliss Cakes by Hannah, 130. Good for a Pud, 131. Lisa @thecakecreator_, 205. Kelly's Sweet Treats, 216. Unique Sweets, 240. Amy's Sweet Shop
 - **Winkels** (50): 16. The Harbour (Arts, Crafts and Gallery), 17. W. Reid Butchers, 18. Harbours Blooms, 23. Harvest Wholefoods, 24. Weaver Potatoes, 95. Mark Harman Antiques, 98. Cottage Store & Post Office, 102. Costcutter Hopeman, 103. Hopeman Post Office Stores, 110. The Little Fenland Eco Shop, 111. Wades Hardware Store, 112. 7 Days Convenience Store, 113. Harlequin Party Shop, 114. Adorn Boutique, 115. Best Wishes Cards and Gifts, 116. Edwards of Upwood Farm Shop, 118. Pet Havens, 120. Sinclair Cycles Loch Leven, 121. Marian's of Perth, 122. McCash's Country Store, 123. The Card Gallery, 125. Cemaes Village Venture, 128. Whites Gardens, 139. Aleca Style Collective, 166. Peter H Gammons Home Furnishing, 211. Thurston Butchers, 212. Petrichorcharms, 214. Craftworkshop Sedbergh, 215. The Meat Hook, 217. Carol Craig Wooden Toys, 218. Gorse & Hare, 219. Cresswell Candles and Melts, 220. Solway Scents, 221. White Hare Crafts, 222. Dumfries Farmers' Market, 223. S. Waind & Sons Ltd, 224. Home Decorating Centre, 225. Palfrey & Hall, 226. Robbins Flowers, 227. A. Teasdale Family Butchers, 228. J G Jones Butchers, 229. Fruit Fayre, 230. Iboski African Shop, 231. Makola and Beyond Ltd, 241. Penney's Flowers & Craft Centre, 242. Mindful Atelier, 243. Miss Madeleines Giftware Emporium, 244. Hindon Village Stores, 261. Handcross Village Butchers, 286. Jade's Chemist
-- **Schoonheid & verzorging** (11): 12. Jana Twinney Mobile Foot Clinic, 117. Fallen Moon Tattoo Shop, 153. Sue Quinton Earwax Removal & Foot Clinic, 209. Sole Care Mobile Foot Service, 267. Clean Cut Canines, 277. Niki Headlam, 278. Ewan Clayton, 279. Donna Fowler Counselling and Psychotherapy, 280. Sussex Mobile Massage, 281. Heart and Sole Foot Clinic, 283. Diane Holman Counselling Service
+- **Schoonheid & verzorging** (12): 12. Jana Twinney Mobile Foot Clinic, 117. Fallen Moon Tattoo Shop, 153. Sue Quinton Earwax Removal & Foot Clinic, 209. Sole Care Mobile Foot Service, 267. Clean Cut Canines, 277. Niki Headlam, 278. Ewan Clayton, 279. Donna Fowler Counselling and Psychotherapy, 280. Sussex Mobile Massage, 281. Heart and Sole Foot Clinic, 283. Diane Holman Counselling Service, 290. Amy's Nails Crawley
 - **Trades & diensten** (100): 35. D.A.C. Heating Ltd, 36. Peter Hodges Kitchen Fitter, 37. L Burt Plumbing Services, 38. R2 Electrical, 39. Nera Electrical Services, 40. Pure Electric Solutions, 41. Frome Heating and Plumbing, 42. J L Knight & Son Ltd, 43. Chris Seviour Building Services, 44. CMP Complete Ltd, 45. Mark Crabbe Carpentry, 46. David Taylor Electrical Services Limited, 47. City Bright Electrics, 48. Rob Cassettari (North Hinksey Construction), 49. Leo Eastley (Cabinet Maker/Carpenter), 50. Jonathan Everett (Lockwood Carpentry), 51. Carlos Pereira (Carpenter), 52. Rory Whelehan (Gardener), 53. Dan Driscoll, 54. Jimi the Handyman, 55. Michael Keane, 56. Thomas Trayhorn, 57. Dale Pallett Helping Hand, 58. Joe the Handyman, 59. Gareth Noyes Painter & Decorator, 60. Paul Bonner (Plumbing and Heating), 61. Colin Conti (Carpenter & Joiner), 62. Joe Grice (Property Maintenance), 63. KFZM Electrical, 64. MGA Electrical, 65. Moray Coast Window Cleaning, 66. N King Joinery, 67. Brodie Decoration, 68. Bruce Stewart Builders, 69. Jim Moore (Building & Joinery), 70. Antony Bates Flooring, 71. Gibsons Electrical, 72. Smithson Carpentry Services Ltd, 73. AJW Carpentry, 74. Bradburn Joinery, 75. Roberts Carpentry, 76. Seymour Carpentry & Property Services, 77. DC Electrical Contractors Ltd, 78. GDM Electrical, 79. Howse Electrical, 80. Simon Frankum, 81. Dale Hudd, 82. N&M Builders, 83. Steve Wood, 84. Gary See (Electrical), 85. Geoff Bowman (Handyman), 86. J.A. Electrical, 87. SPH Gardening Services, 88. Andrew Whitaker (Painter & Decorator), 89. Oven Maid, 90. Tony Holloway (Decorator), 92. J.Harvey Gardens & Stonework, 93. Keeping Klean (Window Cleaning), 94. Kaye Sowden (Family Tree Research), 132. Culworth Garage, 154. SC Garden Care, 155. Thirteen Hammers, 156. Tullochs of Cummingston, 157. Sandy Lane Motor Services, 158. Dan's Garden Services, 159. Callowhill Traditional Windows, 160. Ben Anthony Welding and Fabrication, 161. Bishop's Castle Building Supplies, 162. Furniture from the Oaks, 163. Norman Jones Domestic Appliances, 164. Ramsey Motors, 165. Ramsey Self Store, 167. Steve Breed Motor Engineers, 168. G Tinkler Ltd, 169. Christopher Pring, 170. LX Electrical, 171. Mayfield Locks and Carpentry, 172. The Plumber (Mayfield), 173. Jules Jones Plumbing, 174. A & J Builders, 175. P Beaney Property Services, 177. Delia Pegg (Dog Walking & Florist), 178. M Mumford Electrical Ltd, 179. Wingrave Garage, 180. Graham Blease, 181. Mark Bowman, 182. Adrian Bystra, 183. Painted Earth, 184. L J Waring, 206. Cornish Mole Control, 207. Mel Ensor Plumbing & Heating, 208. Hamwell Builders, 210. Kay Luck Psychotherapy, 245. Blades and Spades, 264. Nash Landscaping, 269. T R Decorating, 284. Time For You Horsham, 287. Lethal Auto Design, 288. Man and Van Crawley Services, 289. Clean Cut Gardening Services
-- **Overig** (20): 263. Style and Serenity, 265. Cuti-Calls, 266. Crombie and Sadler, 268. The Will Writing Group, 270. SPW Wealth Protection Services, 271. Georgielocks Irish Dance Shop, 272. O'Brien School of Irish Dancing, 273. Jackie Ray Automatic Driving Lessons, 274. Graham West Driver Training, 275. Total Clearance, 290. Stella Woodman, 291. Jane Glover, 292. Lesley Vincent, 293. Penny Harrison, 294. Helen Godbolt, 295. Sarah James, 296. Patrick Garrett, 297. Jo Eccles, 298. Penny Bradshaw, 299. Gillian Brightwell
+- **Overig** (20): 263. Style and Serenity, 265. Cuti-Calls, 266. Crombie and Sadler, 268. The Will Writing Group, 270. SPW Wealth Protection Services, 271. Georgielocks Irish Dance Shop, 272. O'Brien School of Irish Dancing, 273. Jackie Ray Automatic Driving Lessons, 274. Graham West Driver Training, 275. Total Clearance, 291. Stella Woodman, 292. Jane Glover, 293. Lesley Vincent, 294. Penny Harrison, 295. Helen Godbolt, 296. Sarah James, 297. Patrick Garrett, 298. Jo Eccles, 299. Penny Bradshaw, 300. Gillian Brightwell
 
 ### Ierland (30)
 
@@ -4465,6 +4465,37 @@ veyca.dev
 https://veyca.dev
 ```
 
+### 290. Amy's Nails Crawley
+
+- **Van:** hello@veyca.dev
+- **Aan:** amysnails@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07889 718358
+- **Onderwerp:** Website for Amy's Nails Crawley — veyca.dev
+- **Categorie:** Schoonheid & verzorging · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Amy's Nails Crawley team,
+
+I came across your nail salon at 33 Lingfield Drive, Crawley (RH10 7XQ) and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
 ## Trades & diensten
 
 ### 35. D.A.C. Heating Ltd
@@ -7579,7 +7610,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 290. Stella Woodman
+### 291. Stella Woodman
 
 - **Van:** hello@veyca.dev
 - **Aan:** Stella.woodman@btinternet.com
@@ -7610,7 +7641,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 291. Jane Glover
+### 292. Jane Glover
 
 - **Van:** hello@veyca.dev
 - **Aan:** jane_glover@rocketmail.com
@@ -7640,7 +7671,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 292. Lesley Vincent
+### 293. Lesley Vincent
 
 - **Van:** hello@veyca.dev
 - **Aan:** lesley_vincent@yahoo.com
@@ -7671,7 +7702,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 293. Penny Harrison
+### 294. Penny Harrison
 
 - **Van:** hello@veyca.dev
 - **Aan:** penny.harrison@waitrose.com
@@ -7701,7 +7732,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 294. Helen Godbolt
+### 295. Helen Godbolt
 
 - **Van:** hello@veyca.dev
 - **Aan:** helengodbolt@hotmail.com
@@ -7732,7 +7763,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 295. Sarah James
+### 296. Sarah James
 
 - **Van:** hello@veyca.dev
 - **Aan:** sarahjameswoodwind@hotmail.com
@@ -7763,7 +7794,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 296. Patrick Garrett
+### 297. Patrick Garrett
 
 - **Van:** hello@veyca.dev
 - **Aan:** g.wgarrett3@ntworld.com
@@ -7793,7 +7824,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 297. Jo Eccles
+### 298. Jo Eccles
 
 - **Van:** hello@veyca.dev
 - **Aan:** jo.eccles1@btinternet.com
@@ -7823,7 +7854,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 298. Penny Bradshaw
+### 299. Penny Bradshaw
 
 - **Van:** hello@veyca.dev
 - **Aan:** pennyabradshaw@googlemail.com
@@ -7853,7 +7884,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 299. Gillian Brightwell
+### 300. Gillian Brightwell
 
 - **Van:** hello@veyca.dev
 - **Aan:** Gillianbrightwell@gmail.com
@@ -8827,4 +8858,4 @@ https://veyca.dev
 
 ---
 
-**Einde document — 299 concepten — NIETS VERSTUURD.**
+**Einde document — 300 concepten — NIETS VERSTUURD.**
