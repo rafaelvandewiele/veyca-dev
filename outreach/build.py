@@ -273,6 +273,14 @@ NEW_LEADS = [
     ("The Will Writing Group", "kelly@willwritinggroup.co.uk", "The Will Writing Group", "Crawley, West Sussex", "your will writing service at Thorncroft House, Cross Lane, Smallfield, Surrey", "Overig", "UK", "0845 3270715"),
     ("T R Decorating", "tony.rothwell@live.co.uk", "T R Decorating", "Crawley, West Sussex", "your decorating business in Crawley", "Trades & diensten", "UK", "07413 575577 / 01293 971391"),
     ("SPW Wealth Protection Services", "spwwealthprotection@gmail.com", "SPW Wealth Protection Services", "Crawley, West Sussex", "your wealth protection service in Crawley", "Overig", "UK", "07986 324316"),
+
+    # --- Vijfde zoekronde: meer Crawley Online Directory (UK) ---
+    ("Georgielocks Irish Dance Shop", "carrie@georgielocksirishdanceshop.com", "Georgielocks Irish Dance Shop", "Crawley, West Sussex", "your Irish dance shop at 6 Gossops Parade, Crawley", "Overig", "UK", "01293 552109"),
+    ("O'Brien School of Irish Dancing", "obrien_irishdancing@hotmail.co.uk", "O'Brien School of Irish Dancing", "Crawley, West Sussex", "your Irish dancing school at Emerald Club, Southgate Playing Fields, Crawley", "Overig", "UK", "07793 444770"),
+    ("Jackie Ray Automatic Driving Lessons", "jackie.ray@btinternet.com", "Jackie Ray Automatic Driving Lessons", "Crawley, West Sussex", "your driving lessons in Crawley", "Overig", "UK", "07876 807775"),
+    ("Graham West Driver Training", "grahamrwest@outlook.com", "Graham West Driver Training", "Crawley, West Sussex", "your driver training business in Crawley", "Overig", "UK", "07511 958834"),
+    ("Total Clearance", "waynebeale@ymail.com", "Total Clearance", "East Grinstead, West Sussex", "your clearance business at 17b Station Road, East Grinstead (RH19 1DJ)", "Overig", "UK", "07951 700345"),
+    ("Lux Beauty Clinic", "luxbeautyclinic@icloud.com", "Lux Beauty Clinic", "Crawley, West Sussex", "your beauty and aesthetic clinic at 14a Springfield Road, Southgate, Crawley", "Kappers & schoonheid", "UK", "07470 218345"),
 ]
 
 # ---------------------------------------------------------------------------

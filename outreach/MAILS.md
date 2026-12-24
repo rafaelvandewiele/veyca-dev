@@ -6,7 +6,7 @@
 - CC (elke mail): `hello@veyca.dev`
 - Taal: Engels (UK + Ierland)
 - Formaat: normale tekst, geen HTML, geen opmaak
-- Aantal concepten: **270**
+- Aantal concepten: **276**
 - Bedrijven zonder e-mail (alleen telefoon): **134** → zie `ALLEEN_TELEFOON.md`
 
 ## Verkoopstructuur (elke mail)
@@ -20,15 +20,15 @@
 
 ## Inhoudsopgave
 
-### UK (240)
+### UK (246)
 
-- **Kappers & schoonheid** (32): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 9. Goode Care & Aesthetics, 10. Beauty By Loretta, 11. Nailed it by Esther, 133. Goldilox Hair Salon, 134. Jade Jones Hairstylists, 135. Lasting Impressions, 136. Ace of Blades, 137. Aesthetics Beauty by Martina Mackay, 138. Alanna's Beauty Houz, 140. Belle Marie, 141. Cushty Cut Barber, 142. Dainty Doll Beauty Studio, 143. Grade A Barbers, 144. Inverurie Nails & Spa, 145. Jolie Nails & Spa, 146. Kasa Hair Studio, 147. Loxx + Toxx, 148. Nail Avenue, 149. Paula Garrow Beauty, 150. RM Hair Studio, 151. The Hair Bothy, 152. GLOW BEAUTY, 204. Kreations Hair Salon, 246. Tangled – Hair by Laura
+- **Kappers & schoonheid** (33): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 9. Goode Care & Aesthetics, 10. Beauty By Loretta, 11. Nailed it by Esther, 133. Goldilox Hair Salon, 134. Jade Jones Hairstylists, 135. Lasting Impressions, 136. Ace of Blades, 137. Aesthetics Beauty by Martina Mackay, 138. Alanna's Beauty Houz, 140. Belle Marie, 141. Cushty Cut Barber, 142. Dainty Doll Beauty Studio, 143. Grade A Barbers, 144. Inverurie Nails & Spa, 145. Jolie Nails & Spa, 146. Kasa Hair Studio, 147. Loxx + Toxx, 148. Nail Avenue, 149. Paula Garrow Beauty, 150. RM Hair Studio, 151. The Hair Bothy, 152. GLOW BEAUTY, 204. Kreations Hair Salon, 246. Tangled – Hair by Laura, 276. Lux Beauty Clinic
 - **Cafés & horeca** (40): 13. Hopeman Sands Café/Takeaway, 14. The Chippy, 21. The Happy Bap, 22. Herbies Cafe, 25. The Lyric Café and Takeaway, 26. Doreen's Cafe, 27. By The Quayside, 28. Smallsticks Café, 29. Fat Ted's Streat Food, 30. The Old Rock Shop Bistro, 31. Madeleines of Aylsham, 32. Holt Fish Bar, 33. The Galley Cafe & Deli, 34. Dave's Fish Bar & Restaurant, 96. The Village Cafe, 97. The Tic Tocory, 99. Braemou Inn, 100. The Duffus Inn, 101. The Station Hotel, 104. The Sandwich Bar, 105. Leo's Café Bar and Bistro, 107. Great Whyte Cafe, 108. Farmer's Coffee Shop, 124. Caffi Banc, 126. Middle House Kitchen & Deli, 129. The Nomadic Kitchen, 176. Val Kirkham & Alison Coe (Catering4Parwich), 202. Kings Cafe Shipdham, 203. Greyhound Inn Hickling, 213. Bijou by the Sea, 232. New Plough, 233. Plough, 234. Carpenters Arms, 235. Grapes Inn, 236. Swan Hotel, 237. Manvers Arms, 238. Six Bells, 239. Windmill, 260. Greyhound, 262. Chit Chat Français
 - **Bakkerijen & zoet** (13): 15. Stew 'n' Drew's Ice Cream, 19. Dawnies Sweetie Cone Treats, 20. Mellyn Bakes, 91. Laura's Kitchen, 106. Loades of Cakes, 109. Windmill Bakery, 119. Tutti Frutti, 127. Bliss Cakes by Hannah, 130. Good for a Pud, 131. Lisa @thecakecreator_, 205. Kelly's Sweet Treats, 216. Unique Sweets, 240. Amy's Sweet Shop
 - **Winkels** (49): 16. The Harbour (Arts, Crafts and Gallery), 17. W. Reid Butchers, 18. Harbours Blooms, 23. Harvest Wholefoods, 24. Weaver Potatoes, 95. Mark Harman Antiques, 98. Cottage Store & Post Office, 102. Costcutter Hopeman, 103. Hopeman Post Office Stores, 110. The Little Fenland Eco Shop, 111. Wades Hardware Store, 112. 7 Days Convenience Store, 113. Harlequin Party Shop, 114. Adorn Boutique, 115. Best Wishes Cards and Gifts, 116. Edwards of Upwood Farm Shop, 118. Pet Havens, 120. Sinclair Cycles Loch Leven, 121. Marian's of Perth, 122. McCash's Country Store, 123. The Card Gallery, 125. Cemaes Village Venture, 128. Whites Gardens, 139. Aleca Style Collective, 166. Peter H Gammons Home Furnishing, 211. Thurston Butchers, 212. Petrichorcharms, 214. Craftworkshop Sedbergh, 215. The Meat Hook, 217. Carol Craig Wooden Toys, 218. Gorse & Hare, 219. Cresswell Candles and Melts, 220. Solway Scents, 221. White Hare Crafts, 222. Dumfries Farmers' Market, 223. S. Waind & Sons Ltd, 224. Home Decorating Centre, 225. Palfrey & Hall, 226. Robbins Flowers, 227. A. Teasdale Family Butchers, 228. J G Jones Butchers, 229. Fruit Fayre, 230. Iboski African Shop, 231. Makola and Beyond Ltd, 241. Penney's Flowers & Craft Centre, 242. Mindful Atelier, 243. Miss Madeleines Giftware Emporium, 244. Hindon Village Stores, 261. Handcross Village Butchers
 - **Schoonheid & verzorging** (5): 12. Jana Twinney Mobile Foot Clinic, 117. Fallen Moon Tattoo Shop, 153. Sue Quinton Earwax Removal & Foot Clinic, 209. Sole Care Mobile Foot Service, 267. Clean Cut Canines
 - **Trades & diensten** (96): 35. D.A.C. Heating Ltd, 36. Peter Hodges Kitchen Fitter, 37. L Burt Plumbing Services, 38. R2 Electrical, 39. Nera Electrical Services, 40. Pure Electric Solutions, 41. Frome Heating and Plumbing, 42. J L Knight & Son Ltd, 43. Chris Seviour Building Services, 44. CMP Complete Ltd, 45. Mark Crabbe Carpentry, 46. David Taylor Electrical Services Limited, 47. City Bright Electrics, 48. Rob Cassettari (North Hinksey Construction), 49. Leo Eastley (Cabinet Maker/Carpenter), 50. Jonathan Everett (Lockwood Carpentry), 51. Carlos Pereira (Carpenter), 52. Rory Whelehan (Gardener), 53. Dan Driscoll, 54. Jimi the Handyman, 55. Michael Keane, 56. Thomas Trayhorn, 57. Dale Pallett Helping Hand, 58. Joe the Handyman, 59. Gareth Noyes Painter & Decorator, 60. Paul Bonner (Plumbing and Heating), 61. Colin Conti (Carpenter & Joiner), 62. Joe Grice (Property Maintenance), 63. KFZM Electrical, 64. MGA Electrical, 65. Moray Coast Window Cleaning, 66. N King Joinery, 67. Brodie Decoration, 68. Bruce Stewart Builders, 69. Jim Moore (Building & Joinery), 70. Antony Bates Flooring, 71. Gibsons Electrical, 72. Smithson Carpentry Services Ltd, 73. AJW Carpentry, 74. Bradburn Joinery, 75. Roberts Carpentry, 76. Seymour Carpentry & Property Services, 77. DC Electrical Contractors Ltd, 78. GDM Electrical, 79. Howse Electrical, 80. Simon Frankum, 81. Dale Hudd, 82. N&M Builders, 83. Steve Wood, 84. Gary See (Electrical), 85. Geoff Bowman (Handyman), 86. J.A. Electrical, 87. SPH Gardening Services, 88. Andrew Whitaker (Painter & Decorator), 89. Oven Maid, 90. Tony Holloway (Decorator), 92. J.Harvey Gardens & Stonework, 93. Keeping Klean (Window Cleaning), 94. Kaye Sowden (Family Tree Research), 132. Culworth Garage, 154. SC Garden Care, 155. Thirteen Hammers, 156. Tullochs of Cummingston, 157. Sandy Lane Motor Services, 158. Dan's Garden Services, 159. Callowhill Traditional Windows, 160. Ben Anthony Welding and Fabrication, 161. Bishop's Castle Building Supplies, 162. Furniture from the Oaks, 163. Norman Jones Domestic Appliances, 164. Ramsey Motors, 165. Ramsey Self Store, 167. Steve Breed Motor Engineers, 168. G Tinkler Ltd, 169. Christopher Pring, 170. LX Electrical, 171. Mayfield Locks and Carpentry, 172. The Plumber (Mayfield), 173. Jules Jones Plumbing, 174. A & J Builders, 175. P Beaney Property Services, 177. Delia Pegg (Dog Walking & Florist), 178. M Mumford Electrical Ltd, 179. Wingrave Garage, 180. Graham Blease, 181. Mark Bowman, 182. Adrian Bystra, 183. Painted Earth, 184. L J Waring, 206. Cornish Mole Control, 207. Mel Ensor Plumbing & Heating, 208. Hamwell Builders, 210. Kay Luck Psychotherapy, 245. Blades and Spades, 264. Nash Landscaping, 269. T R Decorating
-- **Overig** (5): 263. Style and Serenity, 265. Cuti-Calls, 266. Crombie and Sadler, 268. The Will Writing Group, 270. SPW Wealth Protection Services
+- **Overig** (10): 263. Style and Serenity, 265. Cuti-Calls, 266. Crombie and Sadler, 268. The Will Writing Group, 270. SPW Wealth Protection Services, 271. Georgielocks Irish Dance Shop, 272. O'Brien School of Irish Dancing, 273. Jackie Ray Automatic Driving Lessons, 274. Graham West Driver Training, 275. Total Clearance
 
 ### Ierland (30)
 
@@ -929,6 +929,36 @@ https://veyca.dev
 Hi Tangled – Hair by Laura team,
 
 I came across your hair salon based in Willingham and noticed you don't have a website yet. That means every day, people in Willingham, Cambridgeshire search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 276. Lux Beauty Clinic
+
+- **Aan:** luxbeautyclinic@icloud.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07470 218345
+- **Onderwerp:** Website for Lux Beauty Clinic — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Lux Beauty Clinic team,
+
+I came across your beauty and aesthetic clinic at 14a Springfield Road, Southgate, Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
 
 A professional website would let you:
 - Show your products, services and prices online, 24/7
@@ -6750,6 +6780,156 @@ veyca.dev
 https://veyca.dev
 ```
 
+### 271. Georgielocks Irish Dance Shop
+
+- **Aan:** carrie@georgielocksirishdanceshop.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01293 552109
+- **Onderwerp:** Website for Georgielocks Irish Dance Shop — veyca.dev
+- **Categorie:** Overig · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Georgielocks Irish Dance Shop team,
+
+I came across your Irish dance shop at 6 Gossops Parade, Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 272. O'Brien School of Irish Dancing
+
+- **Aan:** obrien_irishdancing@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07793 444770
+- **Onderwerp:** Website for O'Brien School of Irish Dancing — veyca.dev
+- **Categorie:** Overig · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi O'Brien School of Irish Dancing team,
+
+I came across your Irish dancing school at Emerald Club, Southgate Playing Fields, Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 273. Jackie Ray Automatic Driving Lessons
+
+- **Aan:** jackie.ray@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07876 807775
+- **Onderwerp:** Website for Jackie Ray Automatic Driving Lessons — veyca.dev
+- **Categorie:** Overig · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Jackie Ray Automatic Driving Lessons team,
+
+I came across your driving lessons in Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 274. Graham West Driver Training
+
+- **Aan:** grahamrwest@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07511 958834
+- **Onderwerp:** Website for Graham West Driver Training — veyca.dev
+- **Categorie:** Overig · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Graham West Driver Training team,
+
+I came across your driver training business in Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 275. Total Clearance
+
+- **Aan:** waynebeale@ymail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07951 700345
+- **Onderwerp:** Website for Total Clearance — veyca.dev
+- **Categorie:** Overig · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Total Clearance team,
+
+I came across your clearance business at 17b Station Road, East Grinstead (RH19 1DJ) and noticed you don't have a website yet. That means every day, people in East Grinstead, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
 ---
 
 # Ierland
@@ -7663,4 +7843,4 @@ https://veyca.dev
 
 ---
 
-**Einde document — 270 concepten — NIETS VERSTUURD.**
+**Einde document — 276 concepten — NIETS VERSTUURD.**
