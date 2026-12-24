@@ -90,7 +90,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 69276,
+      "htmlSize": 69260,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -206,7 +206,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 60447,
+      "htmlSize": 46188,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -249,34 +249,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
       "dataRoute": "/projects/deeplens.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
-    "/projects/nova-eyewear": {
-      "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 41428,
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/projects/[slug]",
-      "dataRoute": "/projects/nova-eyewear.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -333,34 +305,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
       "dataRoute": "/projects/veyca-dev.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
-    "/projects/voyut": {
-      "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 43486,
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/projects/[slug]",
-      "dataRoute": "/projects/voyut.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",

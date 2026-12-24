@@ -31,11 +31,30 @@ export function ContactForm() {
     return next;
   }
 
+  function handleMailto(values: FormState) {
+    const subject = encodeURIComponent("New contact form submission from " + values.name);
+    const body = encodeURIComponent(
+      "Name: " + values.name + "\n" +
+      "Email: " + values.email + "\n" +
+      (values.company ? "Company: " + values.company + "\n" : "") +
+      "Project type: " + values.projectType + "\n\n" +
+      "Message: " + values.message
+    );
+    const mailto = `mailto:hello@veyca.dev?subject=${subject}&body=${body}`;
+    window.location.href = mailto;
+  }
+
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const validationErrors = validate(form);
     setErrors(validationErrors);
     if (Object.keys(validationErrors).length > 0) return;
+
+    // Check if formEndpoint is a mailto link
+    if (contact.formEndpoint && contact.formEndpoint.startsWith("mailto:")) {
+      handleMailto(form);
+      return;
+    }
 
     // Ensure a form endpoint is configured. We now send via the local API route
     if (!contact.enabled || !contact.formEndpoint) {

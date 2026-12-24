@@ -3,20 +3,14 @@ import type { NextConfig } from "next";
 // ============================================================================
 // NEXT.JS CONFIGURATION
 // ----------------------------------------------------------------------------
-// This project is configured for a fully static export (`next build` writes
-// plain HTML/CSS/JS into the `out/` folder). That output can be deployed
-// directly to Cloudflare Pages with zero server runtime.
-//
-// Cloudflare Pages setup:
-//   Build command:    npm run build
-//   Build output dir: out
+// This project is configured for static deployment on Cloudflare Pages.
+// API routes are handled via Cloudflare Workers (see worker/ directory).
+// For local development with API routes, remove the `output` line.
 // ============================================================================
 const nextConfig: NextConfig = {
-  // Output mode: export for static deployment, but API routes are
-  // handled via the Cloudflare Pages Functions framework.
-  //
-  // If you need local API route testing, run: npx wrangler dev
-  // output: "export",
+  // output: "export",  // Commented out to enable API routes on Vercel/other platforms
+  // But for Cloudflare Pages, we keep the default config and use
+  // Cloudflare Workers for API functionality.
 
   // next/image's default optimizer needs a server, which static export
   // doesn't have. Images are pre-optimized as files instead (see README).

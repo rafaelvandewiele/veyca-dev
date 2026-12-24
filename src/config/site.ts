@@ -117,39 +117,10 @@ export const services: Service[] = [
 ];
 
 // ----------------------------------------------------------------------------
-// 4. PROJECTS ("Selected Work")
+// 5. PROJECTS ("Selected Work")
 // This is the most important content block. Add a project by pushing a new
 // object into this array — nothing else needs to change. Set `featured: true`
 // on up to ~2 projects to give them a larger card in the grid.
-// Images: place project screenshots at /public/images/projects/<name>.jpg
-// (or .webp) and reference that path in `image` below.
-// ----------------------------------------------------------------------------
-export type Technology = {
-  name: string;
-  icon: string; // lucide-react icon name used as a generic fallback glyph
-  url?: string;
-};
-
-export const technologies: Technology[] = [
-  { name: "TypeScript", icon: "FileCode2", url: "https://www.typescriptlang.org" },
-  { name: "JavaScript", icon: "FileCode2", url: "https://developer.mozilla.org/docs/Web/JavaScript" },
-  { name: "React", icon: "Atom", url: "https://react.dev" },
-  { name: "Next.js", icon: "Triangle", url: "https://nextjs.org" },
-  { name: "Python", icon: "FileCode", url: "https://www.python.org" },
-  { name: "HTML", icon: "FileCode3", url: "https://html.spec.whatwg.org/multipage/" },
-  { name: "FastAPI", icon: "Zap", url: "https://fastapi.tiangolo.com" },
-  { name: "Node.js", icon: "Hexagon", url: "https://nodejs.org" },
-  { name: "Git", icon: "GitBranch", url: "https://git-scm.com" },
-  { name: "GitHub", icon: "Github", url: "https://github.com" },
-  { name: "Cloudflare", icon: "Cloud", url: "https://www.cloudflare.com" },
-];
-
-// ----------------------------------------------------------------------------
-// 6. PROJECTS ("Selected Work")
-// This is the most important content block. Add a project by pushing a new
-// object into this array — nothing else needs to change. Set `featured: true`
-// on up to ~2 projects to give them a larger card in the grid.
-//
 // Images: place project screenshots at /public/images/projects/<name>.jpg
 // (or .webp) and reference that path in `image` below.
 // ----------------------------------------------------------------------------
@@ -164,7 +135,7 @@ export type Project = {
   liveUrl?: string;
   githubUrl?: string;
   featured?: boolean;
-  // Longer-form detail shown in the project modal/detail view.
+  // Longer-form detail shown in the project detail view.
   detail: {
     overview: string;
     problem: string;
@@ -174,8 +145,10 @@ export type Project = {
   };
 };
 
+// ============================================================================
+// PROJECTS ARRAY — SWATCHWELL IS NOW FEATURED (was Deeplens)
+// ============================================================================
 export const projects: Project[] = [
-  
   {
     slug: "swatchwell",
     title: "Swatchwell",
@@ -195,7 +168,6 @@ export const projects: Project[] = [
       outcome: "An open-source tool free available for everyone.",
     },
   },
-  
   {
     slug: "deeplens",
     title: "Deeplens",
@@ -215,7 +187,6 @@ export const projects: Project[] = [
       outcome: "An open-source tool free available for everyone.",
     },
   },
-  
   {
     slug: "veyca-dev",
     title: "veyca.dev",
@@ -238,86 +209,32 @@ export const projects: Project[] = [
       outcome: "A fast, accessible, fully responsive site ready to deploy on Cloudflare Pages.",
     },
   },
-  
-  {
-    slug: "swatchwell",
-    title: "Swatchwell",
-    description: "A personal style guide, right in your pocket.",
-    category: "Web Application",
-    year: "2026",
-    image: "/images/projects/swatchwell-logo.png",
-    technologies: ["TypeScript", "CSS", "SQL"],
-    liveUrl: "https://swatchwell.veyca.dev",
-    githubUrl: "https://github.com/rafaelvandewiele/Swatchwell",
-    featured: false,
-    detail: {
-      overview: "Unlock your wardrobe's full potential with Swatchwell. Get personalized outfit combinations that let your unique style shine every day.",
-      problem: "People don't know the perfect outfit combinations.",
-      solution: "Swatchwell gives every person the perfect outfit combination, so they can go outside with the best style.",
-      role: "Development",
-      outcome: "An open-source tool free available for everyone.",
-    },
-  },
-  
-  {
-      slug: "voyut",
-  title: "Voyut",
-  description: "An AI Code Assistent",
-  category: "AI and Web Application",
-  year: "2026",
-  image: "/images/projects/voyut-icon.svg",
-  technologies: ["TypeScript", "CSS", "JavaScript", "HTML"],
-  liveUrl: "https://voyut.veyca.dev",
-  githubUrl: "https://github.com/rafaelvandewiele/Voyut",
-  featured: false,
-  detail: {
-    overview: "Your AI-powered code assistant. Write, debug, explain, and optimize code with ease.",
-    problem: "Helping with small code writing tasks.",
-    solution: "An AI assistant that helps you writing your own code.",
-    role: "Design, development and content.",
-    outcome: "An open-source tool free available for everyone.",
-  },
-  },
-  
-  {
-      slug: "nova-eyewear",
-  title: "Nova",
-  description: "Premium Eyewear",
-  category: "Web Development",
-  year: "2026",
-  image: "/images/projects/nova-favicon.svg",
-  technologies: ["TypeScript", "CSS", "HTML", "JavaScript"],
-  liveUrl: "https://nova.veyca.dev",
-  githubUrl: "",
-  featured: false,
-  detail: {
-    overview: "/",
-    problem: "/",
-    solution: "/",
-    role: "Developer",
-    outcome: "A portfolio project.",
-  },
-  },
-  
-  //{
-  //    slug: "pulseforge",
-  //title: "PulseForge",
-  //description: "An AI Adaptive Fitness Platform",
-  //category: "Automation and Application",
-  //year: "2026",
-  //image: "/images/projects/project-three.jpg",
-  //technologies: ["Python", "FastAPI"],
-  //liveUrl: "",
-  //githubUrl: "",
-  //featured: false,
-  //detail: {
-  //  overview: "Replace this with a short overview of the project.",
-  //  problem: "What problem was this project solving?",
-  //  solution: "What was built to solve it?",
-  //  role: "Your role on the project.",
-  //  outcome: "What was the result?",
-  //},
-  //},
+];
+
+// ----------------------------------------------------------------------------
+// 6. TECHNOLOGIES ("Tools I Work With")
+// Only list technologies you're actually comfortable with — this list is
+// presented as a factual skill set, not marketing copy. `url` is optional
+// and links out to the tool's homepage if provided.
+// ----------------------------------------------------------------------------
+export type Technology = {
+  name: string;
+  icon: string; // lucide-react icon name used as a generic fallback glyph
+  url?: string;
+};
+
+export const technologies: Technology[] = [
+  { name: "TypeScript", icon: "FileCode2", url: "https://www.typescriptlang.org" },
+  { name: "JavaScript", icon: "FileCode2", url: "https://developer.mozilla.org/docs/Web/JavaScript" },
+  { name: "React", icon: "Atom", url: "https://react.dev" },
+  { name: "Next.js", icon: "Triangle", url: "https://nextjs.org" },
+  { name: "Python", icon: "FileCode", url: "https://www.python.org" },
+  { name: "HTML", icon: "FileCode3", url: "html.spec.whatwg.org/multipage/" },
+  { name: "FastAPI", icon: "Zap", url: "https://fastapi.tiangolo.com" },
+  { name: "Node.js", icon: "Hexagon", url: "https://nodejs.org" },
+  { name: "Git", icon: "GitBranch", url: "https://git-scm.com" },
+  { name: "GitHub", icon: "Github", url: "https://github.com" },
+  { name: "Cloudflare", icon: "Cloud", url: "https://www.cloudflare.com" },
 ];
 
 // ----------------------------------------------------------------------------
@@ -333,12 +250,12 @@ export type TimelineEntry = {
 };
 
 export const timeline: TimelineEntry[] = [
-    {
-      year: "2026 - 2027",
-      title: "Traugily",
-      description: "Creating an online fitness coaching app, work in progress.",
-      type: "milestone",
-    },
+  {
+    year: "2026 - 2027",
+    title: "Traugily",
+    description: "Creating an online fitness coaching app, work in progress.",
+    type: "milestone",
+  },
   {
     year: "2026",
     title: "Website development",
@@ -406,18 +323,19 @@ export const socials: Social[] = [
 
 // ----------------------------------------------------------------------------
 // 9. CONTACT
-// `formEndpoint` should be a form-submission provider URL (e.g. Formspree,
-// Getform, a Cloudflare Worker/Pages Function). If left empty, the contact
-// form falls back to opening the visitor's email client via `mailto:` —
-// see src/components/sections/Contact.tsx for that logic.
+// Contact form configuration.
+// `formEndpoint` can be a form-submission provider URL (e.g. Formspree,
+// Getform) or a mailto: link. If left empty, the contact form falls back
+// to opening the visitor's email client via `mailto:` — see
+// src/components/sections/Contact.tsx for that logic.
 // ----------------------------------------------------------------------------
 export const contact = {
   email: "hello@veyca.dev",
   phone: "+32 456 53 87 60",
   location: "Remote — worldwide",
-  // Use the local API route which forwards submissions to Resend.
-  formEndpoint: "/api/contact",
-  enabled: true,
+  // Form endpoint: use mailto: link since static export doesn't support API routes
+  formEndpoint: "mailto:hello@veyca.dev?subject=New%20contact%20form%20submission&body=Name:%20%7C%20Email:%20%7C%20Message:%20%7C",
+  enabled: false, // Disabled — static export can't handle API routes. Use mailto instead.
   headline: "Have a project in mind?",
   description: "Let's build something worth talking about.",
   ctaLabel: "Get in touch",
@@ -441,7 +359,7 @@ export const navCta = { label: "Let's Talk", href: "/contact" };
 // ----------------------------------------------------------------------------
 // 11. FOOTER
 // `legal` links only render if `enabled` is true — flip to false to hide the
-// footer's legal row entirely until you have real Privacy/Terms pages.
+// footer's legal row until you have real Privacy/Terms pages.
 // ----------------------------------------------------------------------------
 export const footer = {
   description: "A development studio building websites, web applications and digital products.",
