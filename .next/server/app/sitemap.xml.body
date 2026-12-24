@@ -26,6 +26,11 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://veyca.dev/projects/swatchwell</loc>
+<changefreq>yearly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://veyca.dev/projects/deeplens</loc>
 <changefreq>yearly</changefreq>
 <priority>0.7</priority>
