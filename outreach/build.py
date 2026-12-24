@@ -311,6 +311,10 @@ NEW_LEADS = [
     ("Pampered Paws Mobile Dog Grooming by Leeza", "leezaf9029@gmail.com", "Pampered Paws Mobile Dog Grooming by Leeza", "Portlaoise, Co. Laois", "your mobile dog grooming service in Portlaoise, Co. Laois", "Schoonheid & verzorging", "Ierland", "(086) 366 5102"),
     ("Mobile Dog Grooming Cork", "mobiledoggroomercork@gmail.com", "Mobile Dog Grooming Cork", "Cork City & County, Cork", "your mobile dog grooming service covering Cork city and county", "Schoonheid & verzorging", "Ierland", "(087)9641115"),
     ("Style4Paws", "s4pgrooming@gmail.com", "Style4Paws", "Knocknacarra, Salthill, Co. Galway", "your dog grooming service in Knocknacarra, Salthill, Co. Galway", "Schoonheid & verzorging", "Ierland", "(089) 940 534 9"),
+    ("Mirror Finish Mobile Car Valeting", "mirrorfinishprovaleting@gmail.com", "Mirror Finish Mobile Car Valeting", "Bristol", "your mobile car valeting service in Bristol and the surrounding areas", "Trades & diensten", "UK", "+44 7858 240090"),
+    ("MJM Professional Car Valeting", "mjmprofessionalcarvaleting@duck.com", "MJM Professional Car Valeting", "Waterlooville, Hampshire", "your mobile car valeting and detailing service in Waterlooville, Hampshire", "Trades & diensten", "UK", "+44 7904 622862"),
+    ("AB Mobile Valeting & Detailing", "abmobilevaleting@gmail.com", "AB Mobile Valeting & Detailing", "Great Barr, Birmingham", "your mobile valeting and detailing service in Great Barr, Birmingham and the West Midlands", "Trades & diensten", "UK", "+44 7874 297648"),
+    ("Monkman Mobile Valeting", "monkmanvaleting@gmail.com", "Monkman Mobile Valeting", "Belfast, Northern Ireland", "your mobile car valeting service across Belfast and surrounding areas", "Trades & diensten", "UK", "+44 7493 849681"),
 
     # --- Vijfde zoekronde: muziekleren (Tring Together directory, UK) ---
     ("Stella Woodman", "Stella.woodman@btinternet.com", "Stella Woodman", "Tring, Hertfordshire", "your singing teacher services in Tring", "Overig", "UK", "07718788120"),
