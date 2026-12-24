@@ -308,6 +308,9 @@ NEW_LEADS = [
     ("Kingdom Gardening", "seanmachillicuddy@hotmail.com", "Kingdom Gardening", "Killarney, Co. Kerry", "your gardening service in Ballycasheen, Killarney, Co. Kerry", "Trades & diensten", "Ierland", "(087)4642180"),
     ("Moran Gerard", "gerardmoran100@gmail.com", "Moran Gerard", "Ballynacally, Co. Clare", "your gardening and landscaping service in Ballynacally, Co. Clare", "Trades & diensten", "Ierland", "(086)6022626"),
     ("Marc Landscapes", "marclandscapes@hotmail.com", "Marc Landscapes", "Clondalkin, Co. Dublin", "your paving and landscaping business in Clondalkin, Co. Dublin", "Trades & diensten", "Ierland", "(086)3803968"),
+    ("Pampered Paws Mobile Dog Grooming by Leeza", "leezaf9029@gmail.com", "Pampered Paws Mobile Dog Grooming by Leeza", "Portlaoise, Co. Laois", "your mobile dog grooming service in Portlaoise, Co. Laois", "Schoonheid & verzorging", "Ierland", "(086) 366 5102"),
+    ("Mobile Dog Grooming Cork", "mobiledoggroomercork@gmail.com", "Mobile Dog Grooming Cork", "Cork City & County, Cork", "your mobile dog grooming service covering Cork city and county", "Schoonheid & verzorging", "Ierland", "(087)9641115"),
+    ("Style4Paws", "s4pgrooming@gmail.com", "Style4Paws", "Knocknacarra, Salthill, Co. Galway", "your dog grooming service in Knocknacarra, Salthill, Co. Galway", "Schoonheid & verzorging", "Ierland", "(089) 940 534 9"),
 
     # --- Vijfde zoekronde: muziekleren (Tring Together directory, UK) ---
     ("Stella Woodman", "Stella.woodman@btinternet.com", "Stella Woodman", "Tring, Hertfordshire", "your singing teacher services in Tring", "Overig", "UK", "07718788120"),
