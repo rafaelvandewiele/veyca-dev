@@ -285,6 +285,12 @@ NEW_LEADS = [
     # --- Vijfde zoekronde: wellness/praktijkonderdelen (UK) ---
     ("Niki Headlam", "headlamfamily@mac.com", "Niki Headlam", "Crawley, West Sussex", "your nail, wax, reflexology and Reiki services in Crawley", "Schoonheid & verzorging", "UK", "07976 308 795"),
     ("Ewan Clayton", "ewanclayton@btinternet.com", "Ewan Clayton", "Brighton, UK", "your somatic bodywork services in Brighton", "Schoonheid & verzorging", "UK", "+44 (0)1273 321 465"),
+
+    # --- Vijfde zoekronde: meer Crawley Online Directory (UK) ---
+    ("Donna Fowler Counselling and Psychotherapy", "dfowlercounselling@hotmail.com", "Donna Fowler Counselling and Psychotherapy", "Crawley, West Sussex", "your counselling and psychotherapy services in Crawley", "Schoonheid & verzorging", "UK", "07724 875 596"),
+    ("Sussex Mobile Massage", "sussexmobilemassage@gmail.com", "Sussex Mobile Massage", "Crawley, West Sussex", "your massage services in Pound Hill / Three Bridges, Crawley", "Schoonheid & verzorging", "UK", "07949 224128"),
+    ("Heart and Sole Foot Clinic", "heartandsolefootclinic@gmail.com", "Heart and Sole Foot Clinic", "Crawley, West Sussex", "your foot care services in Crawley", "Schoonheid & verzorging", "UK", "07503 127201"),
+    ("Bello Beau Beauty", "info@bellobeaubeauty.co.uk", "Bello Beau Beauty", "Crawley, West Sussex", "your beauty treatments at K2 Leisure Centre, Pease Pottage Hill, Crawley", "Kappers & schoonheid", "UK", "07971 270123"),
 ]
 
 # ---------------------------------------------------------------------------
