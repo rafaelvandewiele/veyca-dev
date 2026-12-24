@@ -264,6 +264,15 @@ NEW_LEADS = [
     ("Handcross Village Butchers", "info@handcrossbutchers.co.uk", "Handcross Village Butchers", "Handcross, West Sussex", "your butcher shop at High Street, Handcross (RH17 6BN)", "Winkels", "UK", "01444 400396"),
     ("Chit Chat Français", "odilelord@hotmail.com", "Chit Chat Français", "Crawley, West Sussex", "your French conversation café for intermediate and advanced students", "Cafés & horeca", "UK", ""),
     ("Style and Serenity", "styleandserenity@gmail.com", "Style and Serenity", "Crawley, West Sussex", "your styling and wellbeing business in Crawley", "Overig", "UK", "07824 447152 / 01293 524817"),
+
+    # --- Vijfde zoekronde: Crawley Online Directory (UK) ---
+    ("Nash Landscaping", "nashlandscaping@hotmail.co.uk", "Nash Landscaping", "Crawley, West Sussex", "your landscaping business in Crawley", "Trades & diensten", "UK", ""),
+    ("Cuti-Calls", "michelle.brackpool@live.com", "Cuti-Calls", "Crawley, West Sussex", "your call and contact service in Crawley", "Overig", "UK", "01293 883650 / 07717 311019"),
+    ("Crombie and Sadler", "crombieandsadler@googlemail.com", "Crombie and Sadler", "Crawley, West Sussex", "your services at 14 Brighton Road, Southgate, Crawley", "Overig", "UK", "01293 527206"),
+    ("Clean Cut Canines", "cleancutcanines@gmail.com", "Clean Cut Canines", "Crawley, West Sussex", "your dog grooming business at Enfield Road, Broadfield, Crawley", "Schoonheid & verzorging", "UK", "07583 410068"),
+    ("The Will Writing Group", "kelly@willwritinggroup.co.uk", "The Will Writing Group", "Crawley, West Sussex", "your will writing service at Thorncroft House, Cross Lane, Smallfield, Surrey", "Overig", "UK", "0845 3270715"),
+    ("T R Decorating", "tony.rothwell@live.co.uk", "T R Decorating", "Crawley, West Sussex", "your decorating business in Crawley", "Trades & diensten", "UK", "07413 575577 / 01293 971391"),
+    ("SPW Wealth Protection Services", "spwwealthprotection@gmail.com", "SPW Wealth Protection Services", "Crawley, West Sussex", "your wealth protection service in Crawley", "Overig", "UK", "07986 324316"),
 ]
 
 # ---------------------------------------------------------------------------
