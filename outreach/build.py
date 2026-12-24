@@ -281,6 +281,10 @@ NEW_LEADS = [
     ("Graham West Driver Training", "grahamrwest@outlook.com", "Graham West Driver Training", "Crawley, West Sussex", "your driver training business in Crawley", "Overig", "UK", "07511 958834"),
     ("Total Clearance", "waynebeale@ymail.com", "Total Clearance", "East Grinstead, West Sussex", "your clearance business at 17b Station Road, East Grinstead (RH19 1DJ)", "Overig", "UK", "07951 700345"),
     ("Lux Beauty Clinic", "luxbeautyclinic@icloud.com", "Lux Beauty Clinic", "Crawley, West Sussex", "your beauty and aesthetic clinic at 14a Springfield Road, Southgate, Crawley", "Kappers & schoonheid", "UK", "07470 218345"),
+
+    # --- Vijfde zoekronde: wellness/praktijkonderdelen (UK) ---
+    ("Niki Headlam", "headlamfamily@mac.com", "Niki Headlam", "Crawley, West Sussex", "your nail, wax, reflexology and Reiki services in Crawley", "Schoonheid & verzorging", "UK", "07976 308 795"),
+    ("Ewan Clayton", "ewanclayton@btinternet.com", "Ewan Clayton", "Brighton, UK", "your somatic bodywork services in Brighton", "Schoonheid & verzorging", "UK", "+44 (0)1273 321 465"),
 ]
 
 # ---------------------------------------------------------------------------
