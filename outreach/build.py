@@ -305,6 +305,9 @@ NEW_LEADS = [
     ("Amy's Nails Crawley", "amysnails@hotmail.co.uk", "Amy's Nails Crawley", "Crawley, West Sussex", "your nail salon at 33 Lingfield Drive, Crawley (RH10 7XQ)", "Schoonheid & verzorging", "UK", "07889 718358"),
     ("Caroline Diviney Mobile Hair", "cdsmobilehairdressing@gmail.com", "Caroline Diviney Mobile Hair", "Gort, Co. Galway", "your mobile hairdressing service in Gort, Co. Galway", "Kappers & schoonheid", "Ierland", "(085)1586391"),
     ("Hair From Home - Denise Mooney", "denisemooney90@gmail.com", "Hair From Home - Denise Mooney", "Drumconrath, Co. Meath", "your in-salon and mobile hairdressing business in Drumconrath, Co. Meath", "Kappers & schoonheid", "Ierland", "+353 87 784 3241"),
+    ("Kingdom Gardening", "seanmachillicuddy@hotmail.com", "Kingdom Gardening", "Killarney, Co. Kerry", "your gardening service in Ballycasheen, Killarney, Co. Kerry", "Trades & diensten", "Ierland", "(087)4642180"),
+    ("Moran Gerard", "gerardmoran100@gmail.com", "Moran Gerard", "Ballynacally, Co. Clare", "your gardening and landscaping service in Ballynacally, Co. Clare", "Trades & diensten", "Ierland", "(086)6022626"),
+    ("Marc Landscapes", "marclandscapes@hotmail.com", "Marc Landscapes", "Clondalkin, Co. Dublin", "your paving and landscaping business in Clondalkin, Co. Dublin", "Trades & diensten", "Ierland", "(086)3803968"),
 
     # --- Vijfde zoekronde: muziekleren (Tring Together directory, UK) ---
     ("Stella Woodman", "Stella.woodman@btinternet.com", "Stella Woodman", "Tring, Hertfordshire", "your singing teacher services in Tring", "Overig", "UK", "07718788120"),
