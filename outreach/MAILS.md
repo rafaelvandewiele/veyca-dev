@@ -6,35 +6,35 @@
 - CC (elke mail): `hello@veyca.dev`
 - Taal: Engels (UK + Ierland)
 - Formaat: normale tekst, geen HTML, geen opmaak
-- Aantal concepten: **234**
-- Bedrijven zonder e-mail (alleen telefoon): **126** → zie `ALLEEN_TELEFOON.md`
+- Aantal concepten: **263**
+- Bedrijven zonder e-mail (alleen telefoon): **135** → zie `ALLEEN_TELEFOON.md`
 
 ## Verkoopstructuur (elke mail)
 
 1. Persoonlijke opening met naam en locatie
 2. Probleem: geen website = klanten mislopen aan concurrenten
 3. Oplossing: veyca.dev bouwt snelle, mobiele websites
-4. Voordelen: online zichtbaar, Google, boekingen/orders
+4. Voordelen: online zichtbaar, Google, boekingen/orders, meer echte klanten
 5. Lage-drempel CTA: kort voorstel, geen verplichting
 6. Eenmalige prijs, geen abonnement, geen verborgen kosten
 
 ## Inhoudsopgave
 
-### UK (217)
+### UK (233)
 
-- **Kappers & schoonheid** (34): 1. Jamie Pickstock Hairdressers, 2. The Hair Haven, 3. Endless Hair, 4. LA Hair & Beauty, 5. Transform Hair & Beauty, 6. Sarah-Jane's Beauty Salon, 7. Practically Perfect In Every Way, 8. 31 Hair Salon, 9. Blaker's Blades (Mobile Hair Service), 10. Village Hair (Home Service), 11. Cut n Curl (Hair Salon), 12. Goode Care & Aesthetics, 13. Beauty By Loretta, 14. Nailed it by Esther, 136. Goldilox Hair Salon, 137. Jade Jones Hairstylists, 138. Lasting Impressions, 139. Ace of Blades, 140. Aesthetics Beauty by Martina Mackay, 141. Alanna's Beauty Houz, 143. Belle Marie, 144. Cushty Cut Barber, 145. Dainty Doll Beauty Studio, 146. Grade A Barbers, 147. Inverurie Nails & Spa, 148. Jolie Nails & Spa, 149. Kasa Hair Studio, 150. Loxx + Toxx, 151. Nail Avenue, 152. Paula Garrow Beauty, 153. RM Hair Studio, 154. The Hair Bothy, 155. GLOW BEAUTY, 207. Kreations Hair Salon
-- **Cafés & horeca** (30): 16. Hopeman Sands Café/Takeaway, 17. The Chippy, 24. The Happy Bap, 25. Herbies Cafe, 28. The Lyric Café and Takeaway, 29. Doreen's Cafe, 30. By The Quayside, 31. Smallsticks Café, 32. Fat Ted's Streat Food, 33. The Old Rock Shop Bistro, 34. Madeleines of Aylsham, 35. Holt Fish Bar, 36. The Galley Cafe & Deli, 37. Dave's Fish Bar & Restaurant, 99. The Village Cafe, 100. The Tic Tocory, 102. Braemou Inn, 103. The Duffus Inn, 104. The Station Hotel, 107. The Sandwich Bar, 108. Leo's Café Bar and Bistro, 110. Great Whyte Cafe, 111. Farmer's Coffee Shop, 127. Caffi Banc, 129. Middle House Kitchen & Deli, 132. The Nomadic Kitchen, 179. Val Kirkham & Alison Coe (Catering4Parwich), 205. Kings Cafe Shipdham, 206. Greyhound Inn Hickling, 216. Bijou by the Sea
-- **Bakkerijen & zoet** (12): 18. Stew 'n' Drew's Ice Cream, 22. Dawnies Sweetie Cone Treats, 23. Mellyn Bakes, 94. Laura's Kitchen, 109. Loades of Cakes, 112. Windmill Bakery, 122. Tutti Frutti, 130. Bliss Cakes by Hannah, 133. Good for a Pud, 134. Lisa @thecakecreator_, 208. Kelly's Sweet Treats, 219. Unique Sweets
-- **Winkels** (44): 19. The Harbour (Arts, Crafts and Gallery), 20. W. Reid Butchers, 21. Harbours Blooms, 26. Harvest Wholefoods, 27. Weaver Potatoes, 98. Mark Harman Antiques, 101. Cottage Store & Post Office, 105. Costcutter Hopeman, 106. Hopeman Post Office Stores, 113. The Little Fenland Eco Shop, 114. Wades Hardware Store, 115. 7 Days Convenience Store, 116. Harlequin Party Shop, 117. Adorn Boutique, 118. Best Wishes Cards and Gifts, 119. Edwards of Upwood Farm Shop, 121. Pet Havens, 123. Sinclair Cycles Loch Leven, 124. Marian's of Perth, 125. McCash's Country Store, 126. The Card Gallery, 128. Cemaes Village Venture, 131. Whites Gardens, 142. Aleca Style Collective, 169. Peter H Gammons Home Furnishing, 214. Thurston Butchers, 215. Petrichorcharms, 217. Craftworkshop Sedbergh, 218. The Meat Hook, 220. Carol Craig Wooden Toys, 221. Gorse & Hare, 222. Cresswell Candles and Melts, 223. Solway Scents, 224. White Hare Crafts, 225. Dumfries Farmers' Market, 226. S. Waind & Sons Ltd, 227. Home Decorating Centre, 228. Palfrey & Hall, 229. Robbins Flowers, 230. A. Teasdale Family Butchers, 231. J G Jones Butchers, 232. Fruit Fayre, 233. Iboski African Shop, 234. Makola and Beyond Ltd
+- **Kappers & schoonheid** (35): 1. Jamie Pickstock Hairdressers, 2. The Hair Haven, 3. Endless Hair, 4. LA Hair & Beauty, 5. Transform Hair & Beauty, 6. Sarah-Jane's Beauty Salon, 7. Practically Perfect In Every Way, 8. 31 Hair Salon, 9. Blaker's Blades (Mobile Hair Service), 10. Village Hair (Home Service), 11. Cut n Curl (Hair Salon), 12. Goode Care & Aesthetics, 13. Beauty By Loretta, 14. Nailed it by Esther, 136. Goldilox Hair Salon, 137. Jade Jones Hairstylists, 138. Lasting Impressions, 139. Ace of Blades, 140. Aesthetics Beauty by Martina Mackay, 141. Alanna's Beauty Houz, 143. Belle Marie, 144. Cushty Cut Barber, 145. Dainty Doll Beauty Studio, 146. Grade A Barbers, 147. Inverurie Nails & Spa, 148. Jolie Nails & Spa, 149. Kasa Hair Studio, 150. Loxx + Toxx, 151. Nail Avenue, 152. Paula Garrow Beauty, 153. RM Hair Studio, 154. The Hair Bothy, 155. GLOW BEAUTY, 207. Kreations Hair Salon, 249. Tangled – Hair by Laura
+- **Cafés & horeca** (39): 16. Hopeman Sands Café/Takeaway, 17. The Chippy, 24. The Happy Bap, 25. Herbies Cafe, 28. The Lyric Café and Takeaway, 29. Doreen's Cafe, 30. By The Quayside, 31. Smallsticks Café, 32. Fat Ted's Streat Food, 33. The Old Rock Shop Bistro, 34. Madeleines of Aylsham, 35. Holt Fish Bar, 36. The Galley Cafe & Deli, 37. Dave's Fish Bar & Restaurant, 99. The Village Cafe, 100. The Tic Tocory, 102. Braemou Inn, 103. The Duffus Inn, 104. The Station Hotel, 107. The Sandwich Bar, 108. Leo's Café Bar and Bistro, 110. Great Whyte Cafe, 111. Farmer's Coffee Shop, 127. Caffi Banc, 129. Middle House Kitchen & Deli, 132. The Nomadic Kitchen, 179. Val Kirkham & Alison Coe (Catering4Parwich), 205. Kings Cafe Shipdham, 206. Greyhound Inn Hickling, 216. Bijou by the Sea, 235. New Plough, 236. Plough, 237. Carpenters Arms, 238. Grapes Inn, 239. Swan Hotel, 240. Manvers Arms, 241. Six Bells, 242. Windmill, 263. Greyhound
+- **Bakkerijen & zoet** (13): 18. Stew 'n' Drew's Ice Cream, 22. Dawnies Sweetie Cone Treats, 23. Mellyn Bakes, 94. Laura's Kitchen, 109. Loades of Cakes, 112. Windmill Bakery, 122. Tutti Frutti, 130. Bliss Cakes by Hannah, 133. Good for a Pud, 134. Lisa @thecakecreator_, 208. Kelly's Sweet Treats, 219. Unique Sweets, 243. Amy's Sweet Shop
+- **Winkels** (48): 19. The Harbour (Arts, Crafts and Gallery), 20. W. Reid Butchers, 21. Harbours Blooms, 26. Harvest Wholefoods, 27. Weaver Potatoes, 98. Mark Harman Antiques, 101. Cottage Store & Post Office, 105. Costcutter Hopeman, 106. Hopeman Post Office Stores, 113. The Little Fenland Eco Shop, 114. Wades Hardware Store, 115. 7 Days Convenience Store, 116. Harlequin Party Shop, 117. Adorn Boutique, 118. Best Wishes Cards and Gifts, 119. Edwards of Upwood Farm Shop, 121. Pet Havens, 123. Sinclair Cycles Loch Leven, 124. Marian's of Perth, 125. McCash's Country Store, 126. The Card Gallery, 128. Cemaes Village Venture, 131. Whites Gardens, 142. Aleca Style Collective, 169. Peter H Gammons Home Furnishing, 214. Thurston Butchers, 215. Petrichorcharms, 217. Craftworkshop Sedbergh, 218. The Meat Hook, 220. Carol Craig Wooden Toys, 221. Gorse & Hare, 222. Cresswell Candles and Melts, 223. Solway Scents, 224. White Hare Crafts, 225. Dumfries Farmers' Market, 226. S. Waind & Sons Ltd, 227. Home Decorating Centre, 228. Palfrey & Hall, 229. Robbins Flowers, 230. A. Teasdale Family Butchers, 231. J G Jones Butchers, 232. Fruit Fayre, 233. Iboski African Shop, 234. Makola and Beyond Ltd, 244. Penney's Flowers & Craft Centre, 245. Mindful Atelier, 246. Miss Madeleines Giftware Emporium, 247. Hindon Village Stores
 - **Schoonheid & verzorging** (4): 15. Jana Twinney Mobile Foot Clinic, 120. Fallen Moon Tattoo Shop, 156. Sue Quinton Earwax Removal & Foot Clinic, 212. Sole Care Mobile Foot Service
-- **Trades & diensten** (93): 38. D.A.C. Heating Ltd, 39. Peter Hodges Kitchen Fitter, 40. L Burt Plumbing Services, 41. R2 Electrical, 42. Nera Electrical Services, 43. Pure Electric Solutions, 44. Frome Heating and Plumbing, 45. J L Knight & Son Ltd, 46. Chris Seviour Building Services, 47. CMP Complete Ltd, 48. Mark Crabbe Carpentry, 49. David Taylor Electrical Services Limited, 50. City Bright Electrics, 51. Rob Cassettari (North Hinksey Construction), 52. Leo Eastley (Cabinet Maker/Carpenter), 53. Jonathan Everett (Lockwood Carpentry), 54. Carlos Pereira (Carpenter), 55. Rory Whelehan (Gardener), 56. Dan Driscoll, 57. Jimi the Handyman, 58. Michael Keane, 59. Thomas Trayhorn, 60. Dale Pallett Helping Hand, 61. Joe the Handyman, 62. Gareth Noyes Painter & Decorator, 63. Paul Bonner (Plumbing and Heating), 64. Colin Conti (Carpenter & Joiner), 65. Joe Grice (Property Maintenance), 66. KFZM Electrical, 67. MGA Electrical, 68. Moray Coast Window Cleaning, 69. N King Joinery, 70. Brodie Decoration, 71. Bruce Stewart Builders, 72. Jim Moore (Building & Joinery), 73. Antony Bates Flooring, 74. Gibsons Electrical, 75. Smithson Carpentry Services Ltd, 76. AJW Carpentry, 77. Bradburn Joinery, 78. Roberts Carpentry, 79. Seymour Carpentry & Property Services, 80. DC Electrical Contractors Ltd, 81. GDM Electrical, 82. Howse Electrical, 83. Simon Frankum, 84. Dale Hudd, 85. N&M Builders, 86. Steve Wood, 87. Gary See (Electrical), 88. Geoff Bowman (Handyman), 89. J.A. Electrical, 90. SPH Gardening Services, 91. Andrew Whitaker (Painter & Decorator), 92. Oven Maid, 93. Tony Holloway (Decorator), 95. J.Harvey Gardens & Stonework, 96. Keeping Klean (Window Cleaning), 97. Kaye Sowden (Family Tree Research), 135. Culworth Garage, 157. SC Garden Care, 158. Thirteen Hammers, 159. Tullochs of Cummingston, 160. Sandy Lane Motor Services, 161. Dan's Garden Services, 162. Callowhill Traditional Windows, 163. Ben Anthony Welding and Fabrication, 164. Bishop's Castle Building Supplies, 165. Furniture from the Oaks, 166. Norman Jones Domestic Appliances, 167. Ramsey Motors, 168. Ramsey Self Store, 170. Steve Breed Motor Engineers, 171. G Tinkler Ltd, 172. Christopher Pring, 173. LX Electrical, 174. Mayfield Locks and Carpentry, 175. The Plumber (Mayfield), 176. Jules Jones Plumbing, 177. A & J Builders, 178. P Beaney Property Services, 180. Delia Pegg (Dog Walking & Florist), 181. M Mumford Electrical Ltd, 182. Wingrave Garage, 183. Graham Blease, 184. Mark Bowman, 185. Adrian Bystra, 186. Painted Earth, 187. L J Waring, 209. Cornish Mole Control, 210. Mel Ensor Plumbing & Heating, 211. Hamwell Builders, 213. Kay Luck Psychotherapy
+- **Trades & diensten** (94): 38. D.A.C. Heating Ltd, 39. Peter Hodges Kitchen Fitter, 40. L Burt Plumbing Services, 41. R2 Electrical, 42. Nera Electrical Services, 43. Pure Electric Solutions, 44. Frome Heating and Plumbing, 45. J L Knight & Son Ltd, 46. Chris Seviour Building Services, 47. CMP Complete Ltd, 48. Mark Crabbe Carpentry, 49. David Taylor Electrical Services Limited, 50. City Bright Electrics, 51. Rob Cassettari (North Hinksey Construction), 52. Leo Eastley (Cabinet Maker/Carpenter), 53. Jonathan Everett (Lockwood Carpentry), 54. Carlos Pereira (Carpenter), 55. Rory Whelehan (Gardener), 56. Dan Driscoll, 57. Jimi the Handyman, 58. Michael Keane, 59. Thomas Trayhorn, 60. Dale Pallett Helping Hand, 61. Joe the Handyman, 62. Gareth Noyes Painter & Decorator, 63. Paul Bonner (Plumbing and Heating), 64. Colin Conti (Carpenter & Joiner), 65. Joe Grice (Property Maintenance), 66. KFZM Electrical, 67. MGA Electrical, 68. Moray Coast Window Cleaning, 69. N King Joinery, 70. Brodie Decoration, 71. Bruce Stewart Builders, 72. Jim Moore (Building & Joinery), 73. Antony Bates Flooring, 74. Gibsons Electrical, 75. Smithson Carpentry Services Ltd, 76. AJW Carpentry, 77. Bradburn Joinery, 78. Roberts Carpentry, 79. Seymour Carpentry & Property Services, 80. DC Electrical Contractors Ltd, 81. GDM Electrical, 82. Howse Electrical, 83. Simon Frankum, 84. Dale Hudd, 85. N&M Builders, 86. Steve Wood, 87. Gary See (Electrical), 88. Geoff Bowman (Handyman), 89. J.A. Electrical, 90. SPH Gardening Services, 91. Andrew Whitaker (Painter & Decorator), 92. Oven Maid, 93. Tony Holloway (Decorator), 95. J.Harvey Gardens & Stonework, 96. Keeping Klean (Window Cleaning), 97. Kaye Sowden (Family Tree Research), 135. Culworth Garage, 157. SC Garden Care, 158. Thirteen Hammers, 159. Tullochs of Cummingston, 160. Sandy Lane Motor Services, 161. Dan's Garden Services, 162. Callowhill Traditional Windows, 163. Ben Anthony Welding and Fabrication, 164. Bishop's Castle Building Supplies, 165. Furniture from the Oaks, 166. Norman Jones Domestic Appliances, 167. Ramsey Motors, 168. Ramsey Self Store, 170. Steve Breed Motor Engineers, 171. G Tinkler Ltd, 172. Christopher Pring, 173. LX Electrical, 174. Mayfield Locks and Carpentry, 175. The Plumber (Mayfield), 176. Jules Jones Plumbing, 177. A & J Builders, 178. P Beaney Property Services, 180. Delia Pegg (Dog Walking & Florist), 181. M Mumford Electrical Ltd, 182. Wingrave Garage, 183. Graham Blease, 184. Mark Bowman, 185. Adrian Bystra, 186. Painted Earth, 187. L J Waring, 209. Cornish Mole Control, 210. Mel Ensor Plumbing & Heating, 211. Hamwell Builders, 213. Kay Luck Psychotherapy, 248. Blades and Spades
 
-### Ierland (17)
+### Ierland (30)
 
-- **Kappers & schoonheid** (4): 191. LA Beauty Clinic, 192. Crudge's Barber Shop, 203. Gabriel Flynn Barber, 204. Tracey Keaney
-- **Cafés & horeca** (10): 190. Café on the Lane, 193. Fig & Olive Café, 194. Brew With A View, 195. 84 Woodfire Pizza, 196. Sweeney's Of Greystones, 197. Hot Stuff (Manorhamilton), 198. Tuck Inn (Manorhamilton), 199. Gurns Restaurant, 200. Village Tea Rooms, 201. Tea Shed Glencar
-- **Bakkerijen & zoet** (1): 189. Clonakilty Ice Cream Parlour
-- **Winkels** (2): 188. Revel Clonakilty, 202. Manor Fashions
+- **Kappers & schoonheid** (5): 191. LA Beauty Clinic, 192. Crudge's Barber Shop, 203. Gabriel Flynn Barber, 204. Tracey Keaney, 257. The Hair and Beauty Suite
+- **Cafés & horeca** (17): 190. Café on the Lane, 193. Fig & Olive Café, 194. Brew With A View, 195. 84 Woodfire Pizza, 196. Sweeney's Of Greystones, 197. Hot Stuff (Manorhamilton), 198. Tuck Inn (Manorhamilton), 199. Gurns Restaurant, 200. Village Tea Rooms, 201. Tea Shed Glencar, 250. Liz's Café and Bakery, 251. One19 Coffee Shop, 252. Foley's Indian Cuisine, 253. Tasty Bites, 254. Nino's Takeaway Cafe, 260. The Courthouse, 261. Riverbank
+- **Bakkerijen & zoet** (2): 189. Clonakilty Ice Cream Parlour, 256. Zina's Cakes
+- **Winkels** (6): 188. Revel Clonakilty, 202. Manor Fashions, 255. Peter's Fruit & Veg, 258. Seamus Keenan, 259. Thornton Butchers, 262. Manorhamilton Mart
 
 ---
 
@@ -413,6 +413,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -441,6 +442,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -470,6 +472,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -499,6 +502,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -528,6 +532,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -557,6 +562,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -585,6 +591,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -614,6 +621,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -643,6 +651,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -672,6 +681,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -701,6 +711,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -730,6 +741,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -759,6 +771,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -788,6 +801,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -817,6 +831,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -846,6 +861,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -875,6 +891,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -904,6 +921,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -933,6 +951,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -962,6 +981,37 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 249. Tangled – Hair by Laura
+
+- **Aan:** tangledlor@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07784 835239
+- **Onderwerp:** Website for Tangled – Hair by Laura — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tangled – Hair by Laura team,
+
+I came across your hair salon based in Willingham and noticed you don't have a website yet. That means every day, people in Willingham, Cambridgeshire search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1343,6 +1393,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1372,6 +1423,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1401,6 +1453,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1430,6 +1483,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1459,6 +1513,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1487,6 +1542,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1515,6 +1571,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1544,6 +1601,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1572,6 +1630,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1601,6 +1660,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1630,6 +1690,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1659,6 +1720,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1688,6 +1750,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1717,6 +1780,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1746,6 +1810,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1775,6 +1840,277 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 235. New Plough
+
+- **Aan:** thenewplough@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01427 787234
+- **Onderwerp:** Website for New Plough — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi New Plough team,
+
+I came across your family-run village pub at 2 Till Bridge Lane, Sturton By Stow (LN1 2BP) and noticed you don't have a website yet. That means every day, people in Sturton By Stow search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 236. Plough
+
+- **Aan:** ploughshenstone@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01562 777340
+- **Onderwerp:** Website for Plough — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Plough team,
+
+I came across your traditional village pub at Shenstone Village, Shenstone (DY10 4DL) and noticed you don't have a website yet. That means every day, people in Shenstone search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 237. Carpenters Arms
+
+- **Aan:** carpenters.arms@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01304 830190
+- **Onderwerp:** Website for Carpenters Arms — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Carpenters Arms team,
+
+I came across your historic 18th-century pub at The Green, Coldred (CT15 5AJ) and noticed you don't have a website yet. That means every day, people in Coldred search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 238. Grapes Inn
+
+- **Aan:** thegrapesinngoosnargh@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01772 973980
+- **Onderwerp:** Website for Grapes Inn — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Grapes Inn team,
+
+I came across your historic village pub at Mill Lane, Goosnargh (PR3 2BJ) and noticed you don't have a website yet. That means every day, people in Goosnargh search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 239. Swan Hotel
+
+- **Aan:** swanbrewood@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01902 850330
+- **Onderwerp:** Website for Swan Hotel — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Swan Hotel team,
+
+I came across your traditional coaching inn at 15 Market Place, Brewood (ST19 9BS) and noticed you don't have a website yet. That means every day, people in Brewood search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 240. Manvers Arms
+
+- **Aan:** themanversarmscotgrave@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 0115 989 3049
+- **Onderwerp:** Website for Manvers Arms — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Manvers Arms team,
+
+I came across your large village pub at The Cross, Cotgrave (NG12 3HS) and noticed you don't have a website yet. That means every day, people in Cotgrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 241. Six Bells
+
+- **Aan:** sixbellsfelsham@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01449 258216
+- **Onderwerp:** Website for Six Bells — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Six Bells team,
+
+I came across your village pub opposite the church at Church Rd, Felsham (IP30 0PJ) and noticed you don't have a website yet. That means every day, people in Felsham search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 242. Windmill
+
+- **Aan:** windmillpubewshot@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01252 850439
+- **Onderwerp:** Website for Windmill — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Windmill team,
+
+I came across your village pub with a real fire at Church Lane, Ewshot (GU10 5BJ) and noticed you don't have a website yet. That means every day, people in Ewshot search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 263. Greyhound
+
+- **Aan:** lewisandfoster@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07727 682295
+- **Onderwerp:** Website for Greyhound — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Greyhound team,
+
+I came across your bar in Myddfai and noticed you don't have a website yet. That means every day, people in Myddfai, Carmarthenshire search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1905,6 +2241,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1933,6 +2270,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1961,6 +2299,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -1989,6 +2328,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2018,6 +2358,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2046,6 +2387,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2075,6 +2417,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2104,6 +2447,37 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 243. Amy's Sweet Shop
+
+- **Aan:** amyssweetshop@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01263 511418
+- **Onderwerp:** Website for Amy's Sweet Shop — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Amy's Sweet Shop team,
+
+I came across your sweet shop at 11b West St, Cromer (NR27 9HZ) and noticed you don't have a website yet. That means every day, people in Cromer, Norfolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2285,6 +2659,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2314,6 +2689,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2343,6 +2719,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2371,6 +2748,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2399,6 +2777,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2427,6 +2806,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2455,6 +2835,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2483,6 +2864,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2511,6 +2893,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2539,6 +2922,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2567,6 +2951,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2596,6 +2981,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2625,6 +3011,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2654,6 +3041,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2683,6 +3071,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2712,6 +3101,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2741,6 +3131,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2770,6 +3161,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2798,6 +3190,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2827,6 +3220,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2855,6 +3249,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2884,6 +3279,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2913,6 +3309,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2942,6 +3339,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2970,6 +3368,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -2999,6 +3398,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3028,6 +3428,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3056,6 +3457,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3084,6 +3486,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3113,6 +3516,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3142,6 +3546,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3171,6 +3576,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3200,6 +3606,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3229,6 +3636,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3258,6 +3666,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3287,6 +3696,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3316,6 +3726,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3345,6 +3756,127 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 244. Penney's Flowers & Craft Centre
+
+- **Aan:** penneysflowersandcrafts@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07789 863555
+- **Onderwerp:** Website for Penney's Flowers & Craft Centre — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Penney's Flowers & Craft Centre team,
+
+I came across your flowers and craft centre at Wroxham Barns, Hoveton and noticed you don't have a website yet. That means every day, people in Hoveton, Norfolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 245. Mindful Atelier
+
+- **Aan:** mindfulatelier@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07522 800011
+- **Onderwerp:** Website for Mindful Atelier — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Mindful Atelier team,
+
+I came across your handmade craft studio at 3 Pound House, Market Place, Holt (NR25 6BW) and noticed you don't have a website yet. That means every day, people in Holt, Norfolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 246. Miss Madeleines Giftware Emporium
+
+- **Aan:** missmadeleines@icloud.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01263 821990
+- **Onderwerp:** Website for Miss Madeleines Giftware Emporium — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Miss Madeleines Giftware Emporium team,
+
+I came across your giftware shop at 32 Station Road, Sheringham (NR26 8RF) and noticed you don't have a website yet. That means every day, people in Sheringham, Norfolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 247. Hindon Village Stores
+
+- **Aan:** hindonvillagestores@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01747 820366
+- **Onderwerp:** Website for Hindon Village Stores — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Hindon Village Stores team,
+
+I came across your community village shop at High St, Hindon (SP3 6DJ) and noticed you don't have a website yet. That means every day, people in Hindon, West Sussex search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3400,6 +3932,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3429,6 +3962,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -3458,6 +3992,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -4964,6 +5499,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -4993,6 +5529,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5022,6 +5559,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5051,6 +5589,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5080,6 +5619,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5109,6 +5649,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5138,6 +5679,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5167,6 +5709,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5196,6 +5739,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5225,6 +5769,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5254,6 +5799,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5282,6 +5828,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5310,6 +5857,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5338,6 +5886,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5366,6 +5915,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5395,6 +5945,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5424,6 +5975,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5453,6 +6005,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5482,6 +6035,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5511,6 +6065,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5540,6 +6095,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5569,6 +6125,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5598,6 +6155,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5627,6 +6185,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5656,6 +6215,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5685,6 +6245,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5714,6 +6275,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5743,6 +6305,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5772,6 +6335,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5801,6 +6365,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5830,6 +6395,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5859,6 +6425,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5888,6 +6455,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5917,6 +6485,37 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 248. Blades and Spades
+
+- **Aan:** glenchesterton@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07792 934686
+- **Onderwerp:** Website for Blades and Spades — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Blades and Spades team,
+
+I came across your handyman service based in Ely and noticed you don't have a website yet. That means every day, people in Ely, Cambridgeshire search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5952,6 +6551,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -5981,6 +6581,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6010,6 +6611,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6039,6 +6641,37 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 257. The Hair and Beauty Suite
+
+- **Aan:** catherineryan1@live.ie
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 0504 68910
+- **Onderwerp:** Website for The Hair and Beauty Suite — veyca.dev
+- **Categorie:** Kappers & schoonheid · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Hair and Beauty Suite team,
+
+I came across your hair and beauty salon in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6070,6 +6703,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6099,6 +6733,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6128,6 +6763,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6157,6 +6793,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6186,6 +6823,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6215,6 +6853,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6244,6 +6883,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6273,6 +6913,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6302,6 +6943,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6331,6 +6973,216 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 250. Liz's Café and Bakery
+
+- **Aan:** lizscafetemplemore@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 0504 56654
+- **Onderwerp:** Website for Liz's Café and Bakery — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Liz's Café and Bakery team,
+
+I came across your café and bakery in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 251. One19 Coffee Shop
+
+- **Aan:** one19coffee@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for One19 Coffee Shop — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi One19 Coffee Shop team,
+
+I came across your coffee shop in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 252. Foley's Indian Cuisine
+
+- **Aan:** foleysindiancuisine@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 0504 32796
+- **Onderwerp:** Website for Foley's Indian Cuisine — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Foley's Indian Cuisine team,
+
+I came across your Indian cuisine in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 253. Tasty Bites
+
+- **Aan:** tastybitestemplemore@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 089 232 6678
+- **Onderwerp:** Website for Tasty Bites — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tasty Bites team,
+
+I came across your takeaway and restaurant in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 254. Nino's Takeaway Cafe
+
+- **Aan:** susaniannelli409@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 089 277 6357
+- **Onderwerp:** Website for Nino's Takeaway Cafe — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Nino's Takeaway Cafe team,
+
+I came across your takeaway cafe in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 260. The Courthouse
+
+- **Aan:** thcourthouserest@eircom.net
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 071 984 2391
+- **Onderwerp:** Website for The Courthouse — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Courthouse team,
+
+I came across your restaurant in Kinlough and noticed you don't have a website yet. That means every day, people in Kinlough, Co. Leitrim search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 261. Riverbank
+
+- **Aan:** johnkelly17@live.ie
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 071 916 4934
+- **Onderwerp:** Website for Riverbank — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Riverbank team,
+
+I came across your restaurant in Dromahair and noticed you don't have a website yet. That means every day, people in Dromahair, Co. Leitrim search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6362,6 +7214,37 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 256. Zina's Cakes
+
+- **Aan:** zinakelly@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 085 151 0475
+- **Onderwerp:** Website for Zina's Cakes — veyca.dev
+- **Categorie:** Bakkerijen & zoet · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Zina's Cakes team,
+
+I came across your cakes business in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6393,6 +7276,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6422,6 +7306,127 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 255. Peter's Fruit & Veg
+
+- **Aan:** peterstemplemore@yahoo.ie
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 0504 32023
+- **Onderwerp:** Website for Peter's Fruit & Veg — veyca.dev
+- **Categorie:** Winkels · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Peter's Fruit & Veg team,
+
+I came across your fruit and veg shop in Templemore and noticed you don't have a website yet. That means every day, people in Templemore, Co. Tipperary search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 258. Seamus Keenan
+
+- **Aan:** joannekeenan72@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 087 217 9780
+- **Onderwerp:** Website for Seamus Keenan — veyca.dev
+- **Categorie:** Winkels · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Seamus Keenan team,
+
+I came across your butcher in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton, Co. Leitrim search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 259. Thornton Butchers
+
+- **Aan:** babethornton@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 071 985 5239
+- **Onderwerp:** Website for Thornton Butchers — veyca.dev
+- **Categorie:** Winkels · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Thornton Butchers team,
+
+I came across your butcher shop in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton, Co. Leitrim search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 262. Manorhamilton Mart
+
+- **Aan:** mhls@eircom.net
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 087 239 5189
+- **Onderwerp:** Website for Manorhamilton Mart — veyca.dev
+- **Categorie:** Winkels · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Manorhamilton Mart team,
+
+I came across your mart in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton, Co. Leitrim search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -6435,4 +7440,4 @@ https://veyca.dev
 
 ---
 
-**Einde document — 234 concepten — NIETS VERSTUURD.**
+**Einde document — 263 concepten — NIETS VERSTUURD.**

@@ -211,6 +211,45 @@ NEW_LEADS = [
     ("Fruit Fayre", "Krfinn@icloud.com", "Fruit Fayre", "Hartlepool", "your greengrocer at 145 Oxford Rd, Hartlepool", "Winkels", "UK", "01429 233919"),
     ("Iboski African Shop", "iboskiafricanshop@gmail.com", "Iboski African Shop", "Hartlepool", "your African food shop at 113 Raby Rd, Hartlepool", "Winkels", "UK", "07438 687597"),
     ("Makola and Beyond Ltd", "makolaandbeyond@gmail.com", "Makola and Beyond", "Hartlepool", "your African and Caribbean food shop at 122 Stockton Rd, Hartlepool", "Winkels", "UK", "07944 621694"),
+
+    # --- Vijfde zoekronde: CAMRA-pubs (UK) ---
+    ("New Plough", "thenewplough@gmail.com", "New Plough", "Sturton By Stow", "your family-run village pub at 2 Till Bridge Lane, Sturton By Stow (LN1 2BP)", "Cafés & horeca", "UK", "01427 787234"),
+    ("Plough", "ploughshenstone@yahoo.co.uk", "Plough", "Shenstone", "your traditional village pub at Shenstone Village, Shenstone (DY10 4DL)", "Cafés & horeca", "UK", "01562 777340"),
+    ("Carpenters Arms", "carpenters.arms@outlook.com", "Carpenters Arms", "Coldred", "your historic 18th-century pub at The Green, Coldred (CT15 5AJ)", "Cafés & horeca", "UK", "01304 830190"),
+    ("Grapes Inn", "thegrapesinngoosnargh@gmail.com", "Grapes Inn", "Goosnargh", "your historic village pub at Mill Lane, Goosnargh (PR3 2BJ)", "Cafés & horeca", "UK", "01772 973980"),
+    ("Swan Hotel", "swanbrewood@hotmail.com", "Swan Hotel", "Brewood", "your traditional coaching inn at 15 Market Place, Brewood (ST19 9BS)", "Cafés & horeca", "UK", "01902 850330"),
+    ("Manvers Arms", "themanversarmscotgrave@gmail.com", "Manvers Arms", "Cotgrave", "your large village pub at The Cross, Cotgrave (NG12 3HS)", "Cafés & horeca", "UK", "0115 989 3049"),
+    ("Six Bells", "sixbellsfelsham@gmail.com", "Six Bells", "Felsham", "your village pub opposite the church at Church Rd, Felsham (IP30 0PJ)", "Cafés & horeca", "UK", "01449 258216"),
+    ("Windmill", "windmillpubewshot@gmail.com", "Windmill", "Ewshot", "your village pub with a real fire at Church Lane, Ewshot (GU10 5BJ)", "Cafés & horeca", "UK", "01252 850439"),
+
+    # --- Vijfde zoekronde: Norfolk, Cambridgeshire, West Sussex (UK) ---
+    ("Amy's Sweet Shop", "amyssweetshop@gmail.com", "Amy's Sweet Shop", "Cromer, Norfolk", "your sweet shop at 11b West St, Cromer (NR27 9HZ)", "Bakkerijen & zoet", "UK", "01263 511418"),
+    ("Penney's Flowers & Craft Centre", "penneysflowersandcrafts@gmail.com", "Penney's Flowers & Craft Centre", "Hoveton, Norfolk", "your flowers and craft centre at Wroxham Barns, Hoveton", "Winkels", "UK", "07789 863555"),
+    ("Mindful Atelier", "mindfulatelier@gmail.com", "Mindful Atelier", "Holt, Norfolk", "your handmade craft studio at 3 Pound House, Market Place, Holt (NR25 6BW)", "Winkels", "UK", "07522 800011"),
+    ("Miss Madeleines Giftware Emporium", "missmadeleines@icloud.com", "Miss Madeleines Giftware Emporium", "Sheringham, Norfolk", "your giftware shop at 32 Station Road, Sheringham (NR26 8RF)", "Winkels", "UK", "01263 821990"),
+    ("Hindon Village Stores", "hindonvillagestores@gmail.com", "Hindon Village Stores", "Hindon, West Sussex", "your community village shop at High St, Hindon (SP3 6DJ)", "Winkels", "UK", "01747 820366"),
+    ("Blades and Spades", "glenchesterton@gmail.com", "Blades and Spades", "Ely, Cambridgeshire", "your handyman service based in Ely", "Trades & diensten", "UK", "07792 934686"),
+    ("Tangled – Hair by Laura", "tangledlor@gmail.com", "Tangled – Hair by Laura", "Willingham, Cambridgeshire", "your hair salon based in Willingham", "Kappers & schoonheid", "UK", "07784 835239"),
+
+    # --- Vijfde zoekronde: Templemore, Co. Tipperary (Ierland) ---
+    ("Liz's Café and Bakery", "lizscafetemplemore@gmail.com", "Liz's Café and Bakery", "Templemore, Co. Tipperary", "your café and bakery in Templemore", "Cafés & horeca", "Ierland", "0504 56654"),
+    ("One19 Coffee Shop", "one19coffee@gmail.com", "One19 Coffee Shop", "Templemore, Co. Tipperary", "your coffee shop in Templemore", "Cafés & horeca", "Ierland", ""),
+    ("Foley's Indian Cuisine", "foleysindiancuisine@gmail.com", "Foley's Indian Cuisine", "Templemore, Co. Tipperary", "your Indian cuisine in Templemore", "Cafés & horeca", "Ierland", "0504 32796"),
+    ("Tasty Bites", "tastybitestemplemore@gmail.com", "Tasty Bites", "Templemore, Co. Tipperary", "your takeaway and restaurant in Templemore", "Cafés & horeca", "Ierland", "089 232 6678"),
+    ("Nino's Takeaway Cafe", "susaniannelli409@gmail.com", "Nino's Takeaway Cafe", "Templemore, Co. Tipperary", "your takeaway cafe in Templemore", "Cafés & horeca", "Ierland", "089 277 6357"),
+    ("Peter's Fruit & Veg", "peterstemplemore@yahoo.ie", "Peter's Fruit & Veg", "Templemore, Co. Tipperary", "your fruit and veg shop in Templemore", "Winkels", "Ierland", "0504 32023"),
+    ("Zina's Cakes", "zinakelly@hotmail.com", "Zina's Cakes", "Templemore, Co. Tipperary", "your cakes business in Templemore", "Bakkerijen & zoet", "Ierland", "085 151 0475"),
+    ("The Hair and Beauty Suite", "catherineryan1@live.ie", "The Hair and Beauty Suite", "Templemore, Co. Tipperary", "your hair and beauty salon in Templemore", "Kappers & schoonheid", "Ierland", "0504 68910"),
+
+    # --- Vijfde zoekronde: Manorhamilton, Kinlough, Dromahair (Ierland) ---
+    ("Seamus Keenan", "joannekeenan72@gmail.com", "Seamus Keenan", "Manorhamilton, Co. Leitrim", "your butcher in Manorhamilton", "Winkels", "Ierland", "087 217 9780"),
+    ("Thornton Butchers", "babethornton@gmail.com", "Thornton Butchers", "Manorhamilton, Co. Leitrim", "your butcher shop in Manorhamilton", "Winkels", "Ierland", "071 985 5239"),
+    ("The Courthouse", "thcourthouserest@eircom.net", "The Courthouse", "Kinlough, Co. Leitrim", "your restaurant in Kinlough", "Cafés & horeca", "Ierland", "071 984 2391"),
+    ("Riverbank", "johnkelly17@live.ie", "Riverbank", "Dromahair, Co. Leitrim", "your restaurant in Dromahair", "Cafés & horeca", "Ierland", "071 916 4934"),
+    ("Manorhamilton Mart", "mhls@eircom.net", "Manorhamilton Mart", "Manorhamilton, Co. Leitrim", "your mart in Manorhamilton", "Winkels", "Ierland", "087 239 5189"),
+
+    # --- Vijfde zoekronde: Myddfai, Llangadog (Wales, onderdeel van UK) ---
+    ("Greyhound", "lewisandfoster@hotmail.co.uk", "Greyhound", "Myddfai, Carmarthenshire", "your bar in Myddfai", "Cafés & horeca", "UK", "07727 682295"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -302,7 +341,6 @@ PHONE_ONLY = [
     ("Zig Zag", "Manorhamilton", "087 251 7439", "Kapper", "Ierland"),
     ("Claudio's Café", "Kinlough", "071 984 3840", "Café", "Ierland"),
     ("Little Bean Cafe", "Manorhamilton", "071 984 0002", "Café", "Ierland"),
-    ("Riverbank", "Dromahair", "071 916 4934", "Restaurant", "Ierland"),
     # Derde zoekronde
     ("Sharon's Hair & Nails", "Delabole, Cornwall", "07960 612362", "Kapper", "UK"),
     ("Shona Marie's Hair Studio", "Thornton-le-Dale", "01751 476359", "Kapper", "UK"),
@@ -346,6 +384,17 @@ PHONE_ONLY = [
     ("Rodzynek", "31-33 Murray St, Hartlepool", "07824 506805", "Winkel", "UK"),
     ("G Watson Fruiterers", "Middleton Grange, Hartlepool", "geen telefoon gepubliceerd", "Groenteboer", "UK"),
     ("Fruit Boy", "414 Catcote Rd, Hartlepool", "01429 891129", "Groenteboer", "UK"),
+    # Vijfde zoekronde: telefon-only
+    ("Gegyn Fach y Wlad", "Myddfai, Carmarthenshire", "07901 716966", "Caterers", "UK"),
+    ("Elinor Thomas", "Llangadog, Carmarthenshire", "07834 485699", "Hair stylist", "UK"),
+    ("Daffy's Pub", "Croom, Co. Cork", "087 982 3415", "Pub", "Ierland"),
+    ("Purple Rain Hair Salon", "Croom, Co. Cork", "(061) 600 785", "Hair salon", "Ierland"),
+    ("Tara Lynch Beauty Salon", "Croom, Co. Cork", "087 7371130", "Hair salon", "Ierland"),
+    ("Mary Ryan Hair Salon", "Croom, Co. Cork", "086 8059826", "Hair salon", "Ierland"),
+    ("Hairy Babies Dog Grooming", "Croom, Co. Cork", "087 903 0188", "Dog grooming", "Ierland"),
+    ("Barry's Butchers", "Croom, Co. Cork", "(061) 397 261", "Butcher", "Ierland"),
+    ("Handcross Village Butchers", "Handcross, West Sussex", "01444 400396", "Butcher", "UK"),
+    ("Spar in Handcross", "Handcross, West Sussex", "01444 400201", "Winkel/Post Office", "UK"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -360,6 +409,7 @@ A professional website would let you:
 - Show your products, services and prices online, 24/7
 - Appear in Google when local customers search for you
 - Take enquiries, orders or bookings without answering the phone all day
+- Get more real customers from local searches and online orders, without you chasing them all day
 
 I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
 
@@ -446,7 +496,7 @@ def build():
     lines.append("1. Persoonlijke opening met naam en locatie")
     lines.append("2. Probleem: geen website = klanten mislopen aan concurrenten")
     lines.append("3. Oplossing: veyca.dev bouwt snelle, mobiele websites")
-    lines.append("4. Voordelen: online zichtbaar, Google, boekingen/orders")
+    lines.append("4. Voordelen: online zichtbaar, Google, boekingen/orders, meer echte klanten")
     lines.append("5. Lage-drempel CTA: kort voorstel, geen verplichting")
     lines.append("6. Eenmalige prijs, geen abonnement, geen verborgen kosten")
     lines.append("")

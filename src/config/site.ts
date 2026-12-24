@@ -333,7 +333,7 @@ export const contact = {
   email: "hello@veyca.dev",
   phone: "+32 456 53 87 60",
   location: "Remote — worldwide",
-  // Form endpoint: Cloudflare Worker at dayfive.veyca.dev/api/contact sends via Resend API
+  // Form endpoint: de bestaande Cloudflare Worker (/api/contact) stuurt de berichten via Resend API
   formEndpoint: "https://dayfive.veyca.dev/api/contact",
   enabled: true,
   headline: "Have a project in mind?",

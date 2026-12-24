@@ -4,7 +4,7 @@
 Op verzoek van de gebruiker wordt hier GEEN contact via telefoon opgenomen —
 deze lijst wordt enkel bijgehouden als administratie.
 
-Totaal: **126** bedrijven
+Totaal: **135** bedrijven
 
 | # | Bedrijf | Plaats / adres | Telefoon | Type | Land |
 |---|---------|----------------|----------|------|------|
@@ -91,49 +91,58 @@ Totaal: **126** bedrijven
 | 81 | Zig Zag | Manorhamilton | 087 251 7439 | Kapper | Ierland |
 | 82 | Claudio's Café | Kinlough | 071 984 3840 | Café | Ierland |
 | 83 | Little Bean Cafe | Manorhamilton | 071 984 0002 | Café | Ierland |
-| 84 | Riverbank | Dromahair | 071 916 4934 | Restaurant | Ierland |
-| 85 | Sharon's Hair & Nails | Delabole, Cornwall | 07960 612362 | Kapper | UK |
-| 86 | Shona Marie's Hair Studio | Thornton-le-Dale | 01751 476359 | Kapper | UK |
-| 87 | Wardill Bros | Thornton-le-Dale | 01751 474335 | Dorpswinkel | UK |
-| 88 | Nisa Local Thornton-le-Dale | Thornton-le-Dale | 01751 474275 | Winkel | UK |
-| 89 | Gray's Emporium | Thornton-le-Dale | geen telefoon gepubliceerd | Winkel | UK |
-| 90 | Lavenders Tea Rooms & Gifts | Thornton-le-Dale | geen telefoon gepubliceerd | Theehuis | UK |
-| 91 | Baldersons Bakery, Cafe & Tea Garden | Thornton-le-Dale | 01751 474272 | Bakkerij | UK |
-| 92 | Stanley's Pet Store | Thornton-le-Dale | geen telefoon gepubliceerd | Winkel | UK |
-| 93 | Munch | Thornton-le-Dale | geen telefoon gepubliceerd | Café | UK |
-| 94 | Hilltop Farm Shop & Cafe | Camelford, Cornwall | 01840 211518 | Boerderijwinkel | UK |
-| 95 | The Flower Shop (Sedbergh) | 49 Main Street, Sedbergh | 015396 21605 | Bloemist | UK |
-| 96 | The Silver Workshop Gallery | 75 Main Street, Sedbergh | 07772 015160 | Winkel | UK |
-| 97 | Mug Story | 73 Main Street, Sedbergh | geen telefoon gepubliceerd | Coffee shop | UK |
-| 98 | David Mumford Butchers Ltd | The Green, Culworth | 01295 760212 | Slager | UK |
-| 99 | Forge Coffee Shop | High Street, Culworth | 01295 768356 | Coffee shop | UK |
-| 100 | Meg's Farm Shop | Ipswich Road, Rougham | 01359 9270577 | Boerderijwinkel | UK |
-| 101 | Brannock's Bakery | Dumfries | 07359 251261 | Bakkerij | UK |
-| 102 | Glasgow Street Bakery | 21 Glasgow Street, Dumfries | 01387 403349 | Bakkerij | UK |
-| 103 | Marchbanks (Castle Street) | Dumfries | geen telefoon gepubliceerd | Bakkerij | UK |
-| 104 | Mogerleys | 46 Friars Vennel, Dumfries | 01387 253590 | Slager | UK |
-| 105 | J B Houston | Greenbrae Loaning, Dumfries | 01387 255528 | Slager | UK |
-| 106 | Kilnford Farm Shop | The Glen, Dumfries | 01387 253087 | Boerderijwinkel | UK |
-| 107 | Plum Boutique | 166 St. Michael Street, Dumfries | 01387 261296 | Winkel | UK |
-| 108 | Night Angel Gifts | 157 Irish Street, Dumfries | geen telefoon gepubliceerd | Winkel | UK |
-| 109 | Thomas the Baker | 15 Market Place, Kirkbymoorside | 01751 432641 | Bakkerij | UK |
-| 110 | Moorside Stores | 21 Market Place, Kirkbymoorside | 01751 432324 | Winkel | UK |
-| 111 | Looking Glass | 12 Market Place, Kirkbymoorside | 01751 432985 | Winkel | UK |
-| 112 | David Shacklock Books | 27 High Street, Debenham | 01728 861286 | Boekwinkel | UK |
-| 113 | Bikeman | Gracechurch Street, Debenham | 01728 860508 | Fietsenmaker | UK |
-| 114 | Tickety Boo Bakery | 136-140 Northgate, Hartlepool | 01429 597680 | Bakkerij | UK |
-| 115 | Victoria's Bakery | 408 Catcote Road, Hartlepool | 01429 894418 | Bakkerij | UK |
-| 116 | Kev the Butcher's Direct Meats | Hartlepool | 07544 542454 | Slager | UK |
-| 117 | Robert Moore Butcher | 65 King Oswy Dr, Hartlepool | 01429 268641 | Slager | UK |
-| 118 | The Chop Shop Butchers | 58A Owton Manor Ln, Hartlepool | 07522 429069 | Slager | UK |
-| 119 | M.W. Nowell | 72 Elwick Rd, Hartlepool | 01429 274869 | Slager | UK |
-| 120 | Morrell and Sons | 171 York Rd, Hartlepool | 01429 272923 | Slager | UK |
-| 121 | The Farm Shop (Hartlepool) | 42 Murray St, Hartlepool | 01429 272209 | Winkel | UK |
-| 122 | R King and Sons | 26 Thornton St, Hartlepool | 01429 269805 | Visboer | UK |
-| 123 | Spice Bazaar | 1 Murray St, Hartlepool | 07865 590015 | Winkel | UK |
-| 124 | Rodzynek | 31-33 Murray St, Hartlepool | 07824 506805 | Winkel | UK |
-| 125 | G Watson Fruiterers | Middleton Grange, Hartlepool | geen telefoon gepubliceerd | Groenteboer | UK |
-| 126 | Fruit Boy | 414 Catcote Rd, Hartlepool | 01429 891129 | Groenteboer | UK |
+| 84 | Sharon's Hair & Nails | Delabole, Cornwall | 07960 612362 | Kapper | UK |
+| 85 | Shona Marie's Hair Studio | Thornton-le-Dale | 01751 476359 | Kapper | UK |
+| 86 | Wardill Bros | Thornton-le-Dale | 01751 474335 | Dorpswinkel | UK |
+| 87 | Nisa Local Thornton-le-Dale | Thornton-le-Dale | 01751 474275 | Winkel | UK |
+| 88 | Gray's Emporium | Thornton-le-Dale | geen telefoon gepubliceerd | Winkel | UK |
+| 89 | Lavenders Tea Rooms & Gifts | Thornton-le-Dale | geen telefoon gepubliceerd | Theehuis | UK |
+| 90 | Baldersons Bakery, Cafe & Tea Garden | Thornton-le-Dale | 01751 474272 | Bakkerij | UK |
+| 91 | Stanley's Pet Store | Thornton-le-Dale | geen telefoon gepubliceerd | Winkel | UK |
+| 92 | Munch | Thornton-le-Dale | geen telefoon gepubliceerd | Café | UK |
+| 93 | Hilltop Farm Shop & Cafe | Camelford, Cornwall | 01840 211518 | Boerderijwinkel | UK |
+| 94 | The Flower Shop (Sedbergh) | 49 Main Street, Sedbergh | 015396 21605 | Bloemist | UK |
+| 95 | The Silver Workshop Gallery | 75 Main Street, Sedbergh | 07772 015160 | Winkel | UK |
+| 96 | Mug Story | 73 Main Street, Sedbergh | geen telefoon gepubliceerd | Coffee shop | UK |
+| 97 | David Mumford Butchers Ltd | The Green, Culworth | 01295 760212 | Slager | UK |
+| 98 | Forge Coffee Shop | High Street, Culworth | 01295 768356 | Coffee shop | UK |
+| 99 | Meg's Farm Shop | Ipswich Road, Rougham | 01359 9270577 | Boerderijwinkel | UK |
+| 100 | Brannock's Bakery | Dumfries | 07359 251261 | Bakkerij | UK |
+| 101 | Glasgow Street Bakery | 21 Glasgow Street, Dumfries | 01387 403349 | Bakkerij | UK |
+| 102 | Marchbanks (Castle Street) | Dumfries | geen telefoon gepubliceerd | Bakkerij | UK |
+| 103 | Mogerleys | 46 Friars Vennel, Dumfries | 01387 253590 | Slager | UK |
+| 104 | J B Houston | Greenbrae Loaning, Dumfries | 01387 255528 | Slager | UK |
+| 105 | Kilnford Farm Shop | The Glen, Dumfries | 01387 253087 | Boerderijwinkel | UK |
+| 106 | Plum Boutique | 166 St. Michael Street, Dumfries | 01387 261296 | Winkel | UK |
+| 107 | Night Angel Gifts | 157 Irish Street, Dumfries | geen telefoon gepubliceerd | Winkel | UK |
+| 108 | Thomas the Baker | 15 Market Place, Kirkbymoorside | 01751 432641 | Bakkerij | UK |
+| 109 | Moorside Stores | 21 Market Place, Kirkbymoorside | 01751 432324 | Winkel | UK |
+| 110 | Looking Glass | 12 Market Place, Kirkbymoorside | 01751 432985 | Winkel | UK |
+| 111 | David Shacklock Books | 27 High Street, Debenham | 01728 861286 | Boekwinkel | UK |
+| 112 | Bikeman | Gracechurch Street, Debenham | 01728 860508 | Fietsenmaker | UK |
+| 113 | Tickety Boo Bakery | 136-140 Northgate, Hartlepool | 01429 597680 | Bakkerij | UK |
+| 114 | Victoria's Bakery | 408 Catcote Road, Hartlepool | 01429 894418 | Bakkerij | UK |
+| 115 | Kev the Butcher's Direct Meats | Hartlepool | 07544 542454 | Slager | UK |
+| 116 | Robert Moore Butcher | 65 King Oswy Dr, Hartlepool | 01429 268641 | Slager | UK |
+| 117 | The Chop Shop Butchers | 58A Owton Manor Ln, Hartlepool | 07522 429069 | Slager | UK |
+| 118 | M.W. Nowell | 72 Elwick Rd, Hartlepool | 01429 274869 | Slager | UK |
+| 119 | Morrell and Sons | 171 York Rd, Hartlepool | 01429 272923 | Slager | UK |
+| 120 | The Farm Shop (Hartlepool) | 42 Murray St, Hartlepool | 01429 272209 | Winkel | UK |
+| 121 | R King and Sons | 26 Thornton St, Hartlepool | 01429 269805 | Visboer | UK |
+| 122 | Spice Bazaar | 1 Murray St, Hartlepool | 07865 590015 | Winkel | UK |
+| 123 | Rodzynek | 31-33 Murray St, Hartlepool | 07824 506805 | Winkel | UK |
+| 124 | G Watson Fruiterers | Middleton Grange, Hartlepool | geen telefoon gepubliceerd | Groenteboer | UK |
+| 125 | Fruit Boy | 414 Catcote Rd, Hartlepool | 01429 891129 | Groenteboer | UK |
+| 126 | Gegyn Fach y Wlad | Myddfai, Carmarthenshire | 07901 716966 | Caterers | UK |
+| 127 | Elinor Thomas | Llangadog, Carmarthenshire | 07834 485699 | Hair stylist | UK |
+| 128 | Daffy's Pub | Croom, Co. Cork | 087 982 3415 | Pub | Ierland |
+| 129 | Purple Rain Hair Salon | Croom, Co. Cork | (061) 600 785 | Hair salon | Ierland |
+| 130 | Tara Lynch Beauty Salon | Croom, Co. Cork | 087 7371130 | Hair salon | Ierland |
+| 131 | Mary Ryan Hair Salon | Croom, Co. Cork | 086 8059826 | Hair salon | Ierland |
+| 132 | Hairy Babies Dog Grooming | Croom, Co. Cork | 087 903 0188 | Dog grooming | Ierland |
+| 133 | Barry's Butchers | Croom, Co. Cork | (061) 397 261 | Butcher | Ierland |
+| 134 | Handcross Village Butchers | Handcross, West Sussex | 01444 400396 | Butcher | UK |
+| 135 | Spar in Handcross | Handcross, West Sussex | 01444 400201 | Winkel/Post Office | UK |
 
 ---
 
