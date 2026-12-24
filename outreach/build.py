@@ -20,6 +20,15 @@ OUT = ROOT / "outreach"
 SOURCE = ROOT / "UK_OUTREACH_CONCEPTEN.txt"
 
 FROM = "hello@veyca.dev"
+
+# E-mails die al verstuurd zijn (niet opnieuw in het document)
+ALREADY_VERSEND = {
+    "sweethair@outlook.be",
+    "jamiepickstock@btinternet.com",
+    "sandraleem88@gmail.com",
+    "deniselouisehair@gmail.com",
+    "collywestoncommunityshop@gmail.com",
+}
 CC = "hello@veyca.dev"
 
 # ---------------------------------------------------------------------------
@@ -433,7 +442,7 @@ def build():
         if key:
             seen_existing.add(key)
         deduped.append(l)
-    leads = deduped
+    leads = [l for l in deduped if l["email"].lower() not in ALREADY_VERSEND]
     # Normaliseer categorieën van bestaande leads
     cat_map = {
         "HAARSALONS / KAPPERS": "Kappers & schoonheid",
@@ -464,7 +473,7 @@ def build():
     seen = {l["email"] for l in leads if l["email"]}
     new = []
     for (naam, email, subject_naam, plaats, wat, cat, land, tel) in NEW_LEADS:
-        if email in seen:
+        if email in seen or email.lower() in ALREADY_VERSEND:
             continue
         seen.add(email)
         new.append({
