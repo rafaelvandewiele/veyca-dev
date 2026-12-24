@@ -155,7 +155,7 @@ export const projects: Project[] = [
     description: "Unlock your wardrobe's full potential with Swatchwell. Get personalized outfit combinations that let your unique style shine every day.",
     category: "Web Application",
     year: "2026",
-    image: "/images/projects/swatchwell-logo.png",
+    image: "/images/projects/swatchwell.jpg",
     technologies: ["TypeScript", "CSS", "SQL"],
     liveUrl: "https://swatchwell.veyca.dev",
     githubUrl: "https://github.com/rafaelvandewiele/Swatchwell",
