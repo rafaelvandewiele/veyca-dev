@@ -294,6 +294,18 @@ NEW_LEADS = [
 
     # --- Vijfde zoekronde: meer Crawley Online Directory (UK) ---
     ("Diane Holman Counselling Service", "dianejaneholman@live.co.uk", "Diane Holman Counselling Service", "Billingshurst, West Sussex", "your counselling and psychotherapy services in Billingshurst", "Schoonheid & verzorging", "UK", "01403 786347"),
+
+    # --- Vijfde zoekronde: muziekleren (Tring Together directory, UK) ---
+    ("Stella Woodman", "Stella.woodman@btinternet.com", "Stella Woodman", "Tring, Hertfordshire", "your singing teacher services in Tring", "Overig", "UK", "07718788120"),
+    ("Jane Glover", "jane_glover@rocketmail.com", "Jane Glover", "Tring, Hertfordshire", "your piano teacher services in Tring", "Overig", "UK", ""),
+    ("Lesley Vincent", "lesley_vincent@yahoo.com", "Lesley Vincent", "Tring, Hertfordshire", "your piano, double bass and cello teacher services in Tring", "Overig", "UK", "07931927750"),
+    ("Penny Harrison", "penny.harrison@waitrose.com", "Penny Harrison", "Tring, Hertfordshire", "your piano and percussion teacher services in Tring", "Overig", "UK", ""),
+    ("Helen Godbolt", "helengodbolt@hotmail.com", "Helen Godbolt", "Tring, Hertfordshire", "your cello and piano teacher services in Tring", "Overig", "UK", "07947 007976"),
+    ("Sarah James", "sarahjameswoodwind@hotmail.com", "Sarah James", "Tring, Hertfordshire", "your saxophone teacher services in Tring", "Overig", "UK", "07941 666790"),
+    ("Patrick Garrett", "g.wgarrett3@ntworld.com", "Patrick Garrett", "Tring, Hertfordshire", "your oboe and cor anglais teacher services in Tring", "Overig", "UK", ""),
+    ("Jo Eccles", "jo.eccles1@btinternet.com", "Jo Eccles", "Tring, Hertfordshire", "your flute and piano teacher services in Tring", "Overig", "UK", ""),
+    ("Penny Bradshaw", "pennyabradshaw@googlemail.com", "Penny Bradshaw", "Tring, Hertfordshire", "your cello and piano teacher services in Tring", "Overig", "UK", ""),
+    ("Gillian Brightwell", "Gillianbrightwell@gmail.com", "Gillian Brightwell", "Tring, Hertfordshire", "your violin teacher services in Tring", "Overig", "UK", "07759 323262"),
 ]
 
 # ---------------------------------------------------------------------------
