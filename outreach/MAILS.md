@@ -1,0 +1,6438 @@
+# veyca.dev — Outreach e-mailconcepten
+
+**STATUS: NIET VERSTUREN.** Alle concepten staan hier ter controle.
+
+- Van: `hello@veyca.dev`
+- CC (elke mail): `hello@veyca.dev`
+- Taal: Engels (UK + Ierland)
+- Formaat: normale tekst, geen HTML, geen opmaak
+- Aantal concepten: **234**
+- Bedrijven zonder e-mail (alleen telefoon): **126** → zie `ALLEEN_TELEFOON.md`
+
+## Verkoopstructuur (elke mail)
+
+1. Persoonlijke opening met naam en locatie
+2. Probleem: geen website = klanten mislopen aan concurrenten
+3. Oplossing: veyca.dev bouwt snelle, mobiele websites
+4. Voordelen: online zichtbaar, Google, boekingen/orders
+5. Lage-drempel CTA: kort voorstel, geen verplichting
+6. Eenmalige prijs, geen abonnement, geen verborgen kosten
+
+## Inhoudsopgave
+
+### UK (217)
+
+- **Kappers & schoonheid** (34): 1. Jamie Pickstock Hairdressers, 2. The Hair Haven, 3. Endless Hair, 4. LA Hair & Beauty, 5. Transform Hair & Beauty, 6. Sarah-Jane's Beauty Salon, 7. Practically Perfect In Every Way, 8. 31 Hair Salon, 9. Blaker's Blades (Mobile Hair Service), 10. Village Hair (Home Service), 11. Cut n Curl (Hair Salon), 12. Goode Care & Aesthetics, 13. Beauty By Loretta, 14. Nailed it by Esther, 136. Goldilox Hair Salon, 137. Jade Jones Hairstylists, 138. Lasting Impressions, 139. Ace of Blades, 140. Aesthetics Beauty by Martina Mackay, 141. Alanna's Beauty Houz, 143. Belle Marie, 144. Cushty Cut Barber, 145. Dainty Doll Beauty Studio, 146. Grade A Barbers, 147. Inverurie Nails & Spa, 148. Jolie Nails & Spa, 149. Kasa Hair Studio, 150. Loxx + Toxx, 151. Nail Avenue, 152. Paula Garrow Beauty, 153. RM Hair Studio, 154. The Hair Bothy, 155. GLOW BEAUTY, 207. Kreations Hair Salon
+- **Cafés & horeca** (30): 16. Hopeman Sands Café/Takeaway, 17. The Chippy, 24. The Happy Bap, 25. Herbies Cafe, 28. The Lyric Café and Takeaway, 29. Doreen's Cafe, 30. By The Quayside, 31. Smallsticks Café, 32. Fat Ted's Streat Food, 33. The Old Rock Shop Bistro, 34. Madeleines of Aylsham, 35. Holt Fish Bar, 36. The Galley Cafe & Deli, 37. Dave's Fish Bar & Restaurant, 99. The Village Cafe, 100. The Tic Tocory, 102. Braemou Inn, 103. The Duffus Inn, 104. The Station Hotel, 107. The Sandwich Bar, 108. Leo's Café Bar and Bistro, 110. Great Whyte Cafe, 111. Farmer's Coffee Shop, 127. Caffi Banc, 129. Middle House Kitchen & Deli, 132. The Nomadic Kitchen, 179. Val Kirkham & Alison Coe (Catering4Parwich), 205. Kings Cafe Shipdham, 206. Greyhound Inn Hickling, 216. Bijou by the Sea
+- **Bakkerijen & zoet** (12): 18. Stew 'n' Drew's Ice Cream, 22. Dawnies Sweetie Cone Treats, 23. Mellyn Bakes, 94. Laura's Kitchen, 109. Loades of Cakes, 112. Windmill Bakery, 122. Tutti Frutti, 130. Bliss Cakes by Hannah, 133. Good for a Pud, 134. Lisa @thecakecreator_, 208. Kelly's Sweet Treats, 219. Unique Sweets
+- **Winkels** (44): 19. The Harbour (Arts, Crafts and Gallery), 20. W. Reid Butchers, 21. Harbours Blooms, 26. Harvest Wholefoods, 27. Weaver Potatoes, 98. Mark Harman Antiques, 101. Cottage Store & Post Office, 105. Costcutter Hopeman, 106. Hopeman Post Office Stores, 113. The Little Fenland Eco Shop, 114. Wades Hardware Store, 115. 7 Days Convenience Store, 116. Harlequin Party Shop, 117. Adorn Boutique, 118. Best Wishes Cards and Gifts, 119. Edwards of Upwood Farm Shop, 121. Pet Havens, 123. Sinclair Cycles Loch Leven, 124. Marian's of Perth, 125. McCash's Country Store, 126. The Card Gallery, 128. Cemaes Village Venture, 131. Whites Gardens, 142. Aleca Style Collective, 169. Peter H Gammons Home Furnishing, 214. Thurston Butchers, 215. Petrichorcharms, 217. Craftworkshop Sedbergh, 218. The Meat Hook, 220. Carol Craig Wooden Toys, 221. Gorse & Hare, 222. Cresswell Candles and Melts, 223. Solway Scents, 224. White Hare Crafts, 225. Dumfries Farmers' Market, 226. S. Waind & Sons Ltd, 227. Home Decorating Centre, 228. Palfrey & Hall, 229. Robbins Flowers, 230. A. Teasdale Family Butchers, 231. J G Jones Butchers, 232. Fruit Fayre, 233. Iboski African Shop, 234. Makola and Beyond Ltd
+- **Schoonheid & verzorging** (4): 15. Jana Twinney Mobile Foot Clinic, 120. Fallen Moon Tattoo Shop, 156. Sue Quinton Earwax Removal & Foot Clinic, 212. Sole Care Mobile Foot Service
+- **Trades & diensten** (93): 38. D.A.C. Heating Ltd, 39. Peter Hodges Kitchen Fitter, 40. L Burt Plumbing Services, 41. R2 Electrical, 42. Nera Electrical Services, 43. Pure Electric Solutions, 44. Frome Heating and Plumbing, 45. J L Knight & Son Ltd, 46. Chris Seviour Building Services, 47. CMP Complete Ltd, 48. Mark Crabbe Carpentry, 49. David Taylor Electrical Services Limited, 50. City Bright Electrics, 51. Rob Cassettari (North Hinksey Construction), 52. Leo Eastley (Cabinet Maker/Carpenter), 53. Jonathan Everett (Lockwood Carpentry), 54. Carlos Pereira (Carpenter), 55. Rory Whelehan (Gardener), 56. Dan Driscoll, 57. Jimi the Handyman, 58. Michael Keane, 59. Thomas Trayhorn, 60. Dale Pallett Helping Hand, 61. Joe the Handyman, 62. Gareth Noyes Painter & Decorator, 63. Paul Bonner (Plumbing and Heating), 64. Colin Conti (Carpenter & Joiner), 65. Joe Grice (Property Maintenance), 66. KFZM Electrical, 67. MGA Electrical, 68. Moray Coast Window Cleaning, 69. N King Joinery, 70. Brodie Decoration, 71. Bruce Stewart Builders, 72. Jim Moore (Building & Joinery), 73. Antony Bates Flooring, 74. Gibsons Electrical, 75. Smithson Carpentry Services Ltd, 76. AJW Carpentry, 77. Bradburn Joinery, 78. Roberts Carpentry, 79. Seymour Carpentry & Property Services, 80. DC Electrical Contractors Ltd, 81. GDM Electrical, 82. Howse Electrical, 83. Simon Frankum, 84. Dale Hudd, 85. N&M Builders, 86. Steve Wood, 87. Gary See (Electrical), 88. Geoff Bowman (Handyman), 89. J.A. Electrical, 90. SPH Gardening Services, 91. Andrew Whitaker (Painter & Decorator), 92. Oven Maid, 93. Tony Holloway (Decorator), 95. J.Harvey Gardens & Stonework, 96. Keeping Klean (Window Cleaning), 97. Kaye Sowden (Family Tree Research), 135. Culworth Garage, 157. SC Garden Care, 158. Thirteen Hammers, 159. Tullochs of Cummingston, 160. Sandy Lane Motor Services, 161. Dan's Garden Services, 162. Callowhill Traditional Windows, 163. Ben Anthony Welding and Fabrication, 164. Bishop's Castle Building Supplies, 165. Furniture from the Oaks, 166. Norman Jones Domestic Appliances, 167. Ramsey Motors, 168. Ramsey Self Store, 170. Steve Breed Motor Engineers, 171. G Tinkler Ltd, 172. Christopher Pring, 173. LX Electrical, 174. Mayfield Locks and Carpentry, 175. The Plumber (Mayfield), 176. Jules Jones Plumbing, 177. A & J Builders, 178. P Beaney Property Services, 180. Delia Pegg (Dog Walking & Florist), 181. M Mumford Electrical Ltd, 182. Wingrave Garage, 183. Graham Blease, 184. Mark Bowman, 185. Adrian Bystra, 186. Painted Earth, 187. L J Waring, 209. Cornish Mole Control, 210. Mel Ensor Plumbing & Heating, 211. Hamwell Builders, 213. Kay Luck Psychotherapy
+
+### Ierland (17)
+
+- **Kappers & schoonheid** (4): 191. LA Beauty Clinic, 192. Crudge's Barber Shop, 203. Gabriel Flynn Barber, 204. Tracey Keaney
+- **Cafés & horeca** (10): 190. Café on the Lane, 193. Fig & Olive Café, 194. Brew With A View, 195. 84 Woodfire Pizza, 196. Sweeney's Of Greystones, 197. Hot Stuff (Manorhamilton), 198. Tuck Inn (Manorhamilton), 199. Gurns Restaurant, 200. Village Tea Rooms, 201. Tea Shed Glencar
+- **Bakkerijen & zoet** (1): 189. Clonakilty Ice Cream Parlour
+- **Winkels** (2): 188. Revel Clonakilty, 202. Manor Fashions
+
+---
+
+# UK
+
+## Kappers & schoonheid
+
+### 1. Jamie Pickstock Hairdressers
+
+- **Aan:** jamiepickstock@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Jamie Pickstock Hairdressers — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Jamie,
+
+I walked past your salon on 2A Whitechapel St, Manchester (M20 6UB) recently and noticed you don't have a website. That means every day, potential customers search "hairdresser Manchester M20" and find your competitors instead of you.
+
+A simple, professional website would let you:
+- Show your prices and services online
+- Appear in Google when people search for a hairdresser near them
+- Take bookings without answering the phone all day
+
+I'm Rafael, developer and owner of veyca.dev. I build fast, mobile-friendly websites for local businesses — one-off price, no monthly subscriptions.
+
+Can I send over a quick proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 2. The Hair Haven
+
+- **Aan:** sandraleem88@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Hair Haven — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Sandra,
+
+The Hair Haven on 588 Burnage Lane, Manchester (M19 1NA) doesn't have a website yet. That's a lot of missed Google searches from people looking for a hairdresser in Burnage.
+
+With a website, you could show your services, prices, and opening hours 24/7 — and let customers book online instead of calling.
+
+I'm Rafael from veyca.dev. I build clean, fast websites for salons and small businesses. One-off price, no subscriptions.
+
+Want to see what it could look like?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 3. Endless Hair
+
+- **Aan:** deniselouisehair@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Endless Hair — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Denise,
+
+Endless Hair on 209 Lower House Lane, Liverpool (L11 2SF) has no website. That means when someone in Liverpool searches for a hairdresser, they find someone else.
+
+A website fixes that. You can display your services, prices, and contact details — and take bookings online while you sleep.
+
+I'm Rafael, owner of veyca.dev. I build simple, fast websites for hair salons. One-off payment, no ongoing fees.
+
+Interested in a quick chat?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 4. LA Hair & Beauty
+
+- **Aan:** lahairbeauty20@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for LA Hair & Beauty — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi LA Hair & Beauty team,
+
+Your salon in Bishops Castle doesn't have a website. Local customers searching for "hairdresser Bishops Castle" are finding competitors who do.
+
+A website lets you show your menu, prices, and availability — and take bookings online. No more missed calls.
+
+I'm Rafael from veyca.dev. I build mobile-friendly websites for beauty salons. One-off price, no monthly contract.
+
+Can I send you a short proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 5. Transform Hair & Beauty
+
+- **Aan:** shspeke_27@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Transform Hair & Beauty — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Transform Hair & Beauty,
+
+Your salon in Bishops Castle (01588 630036) has no website. That means Google searches for hairdressers in your area are going to competitors.
+
+With a website, you can show your full service list, prices, and let customers book online — even when the salon is closed.
+
+I'm Rafael from veyca.dev. I build fast, professional websites for salons. One-off price, no subscriptions.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 6. Sarah-Jane's Beauty Salon
+
+- **Aan:** sarah-janes@ntlworld.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Sarah-Jane's Beauty Salon — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Sarah-Jane,
+
+Your beauty salon in Tewin (AL6 0LL) doesn't have a website. Local customers searching for beauty treatments nearby are finding businesses that do.
+
+A website lets you showcase your treatments — facials, manicures, waxing, gel polish — and take bookings online.
+
+I'm Rafael from veyca.dev. I build simple, fast websites for beauty salons. One-off price, no monthly fees.
+
+Interested in a chat?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 7. Practically Perfect In Every Way
+
+- **Aan:** ppineveryway@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Practically Perfect In Every Way — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Kelly,
+
+Your mobile beauty therapy service in Tewin doesn't have a website. That means people searching for mobile pedicures, waxing, or gel nails in your area can't find you online.
+
+A simple website lets you list your treatments, prices, and service area — and take bookings 24/7.
+
+I'm Rafael from veyca.dev. I build fast websites for mobile therapists. One-off price, no ongoing fees.
+
+Can I send over a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 8. 31 Hair Salon
+
+- **Aan:** jackgray@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for 31 Hair Salon — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Jack,
+
+31 Hair Salon on 31 Harbour St, Hopeman doesn't have a website. People searching for a hairdresser in Hopeman are finding competitors who do.
+
+A website shows your prices, services, and opening hours — and lets customers book online.
+
+I'm Rafael from veyca.dev. I build clean, fast websites for hair salons. One-off price, no subscriptions.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 9. Blaker's Blades (Mobile Hair Service)
+
+- **Aan:** atko.2001@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Blaker's Blades — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Holly,
+
+Your mobile hairdressing service doesn't have a website. That means customers searching for mobile haircuts in Wingrave can't find you online.
+
+A website lets you list your services, prices, and coverage area — and take bookings directly.
+
+I'm Rafael from veyca.dev. I build simple websites for mobile hairdressers. One-off price, no monthly contract.
+
+Want to see what I can do?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 10. Village Hair (Home Service)
+
+- **Aan:** wendy_apdrecruit@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Village Hair — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Wendy,
+
+Your home hair service in Wingrave doesn't have a website. Local customers searching for a mobile hairdresser are going to competitors with an online presence.
+
+A website shows your prices, availability, and lets people book online.
+
+I'm Rafael from veyca.dev. I build fast, simple websites for mobile hairdressers. One-off price, no subscriptions.
+
+Can I send you a short proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 11. Cut n Curl (Hair Salon)
+
+- **Aan:** allicundell@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Cut n Curl — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Allison,
+
+Cut n Curl on 10 Gotham Road, East Leake doesn't have a website. Customers searching for a hairdresser in East Leake are finding businesses that do.
+
+A website shows your prices, opening hours, and services — and lets people book online.
+
+I'm Rafael from veyca.dev. I build clean websites for hair salons. One-off price, no monthly fees.
+
+Interested in a chat?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 12. Goode Care & Aesthetics
+
+- **Aan:** charlotte.goode-bond@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Goode Care & Aesthetics — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Charlie,
+
+Goode Care & Aesthetics in East Leake doesn't have a website. People searching for beauty treatments in your area are finding competitors who do.
+
+A website lets you showcase your services, prices, and take bookings online — even outside your working hours.
+
+I'm Rafael from veyca.dev. I build mobile-friendly websites for beauty salons. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 13. Beauty By Loretta
+
+- **Aan:** l.clarkfryer@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Beauty By Loretta — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Loretta,
+
+Your beauty service in Wingrave doesn't have a website. Local customers searching for beauty treatments nearby are finding businesses with an online presence.
+
+A website lets you list your treatments, prices, and take bookings 24/7.
+
+I'm Rafael from veyca.dev. I build simple, fast websites for beauty therapists. One-off price, no ongoing fees.
+
+Want to see what I can build for you?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 14. Nailed it by Esther
+
+- **Aan:** naileditbyesther@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Nailed it by Esther — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Esther,
+
+Your nail service in Long Marston doesn't have a website. Customers searching for nail treatments in your area are finding businesses with an online presence.
+
+A website lets you show your nail designs, prices, and take bookings online.
+
+I'm Rafael from veyca.dev. I build simple websites for nail technicians. One-off price, no monthly contract.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 136. Goldilox Hair Salon
+
+- **Aan:** Goldiloxhairsalonramsey@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01487 814838
+- **Onderwerp:** Website for Goldilox Hair Salon — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Goldilox Hair Salon team,
+
+I came across your unisex hair salon at 34 High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 137. Jade Jones Hairstylists
+
+- **Aan:** Jjhairdressing@icloud.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Jade Jones Hairstylists — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Jade Jones Hairstylists team,
+
+I came across your hair, nails, tans and beauty salon at 13 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 138. Lasting Impressions
+
+- **Aan:** Lastingimpressionsramsey@yahoo.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01487 815457
+- **Onderwerp:** Website for Lasting Impressions — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Lasting Impressions team,
+
+I came across your nails and beauty salon at 108a High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 139. Ace of Blades
+
+- **Aan:** dogan511@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01467 268847
+- **Onderwerp:** Website for Ace of Blades — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Ace of Blades team,
+
+I came across your barbers at 21 West High Street, Inverurie (AB51 3SA) and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 140. Aesthetics Beauty by Martina Mackay
+
+- **Aan:** martina@aestheticsbeautyinverurie.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07885 760084
+- **Onderwerp:** Website for Aesthetics Beauty by Martina Mackay — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Aesthetics Beauty by Martina Mackay team,
+
+I came across your aesthetics and skin clinic on Garioch Road, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 141. Alanna's Beauty Houz
+
+- **Aan:** alannasbeautyhouz@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07881 094752
+- **Onderwerp:** Website for Alanna's Beauty Houz — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Alanna's Beauty Houz team,
+
+I came across your beauty therapy studio at The Hub, 66 Market Place, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 143. Belle Marie
+
+- **Aan:** rhea@bellemarie.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Belle Marie — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Belle Marie team,
+
+I came across your nail and beauty salon at The Hub, 66 Market Place, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 144. Cushty Cut Barber
+
+- **Aan:** cushtycut.barbershop@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07596 193497
+- **Onderwerp:** Website for Cushty Cut Barber — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Cushty Cut Barber team,
+
+I came across your hairdressing salon at 77 High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 145. Dainty Doll Beauty Studio
+
+- **Aan:** daintydollaberdeen@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07545 310092
+- **Onderwerp:** Website for Dainty Doll Beauty Studio — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Dainty Doll Beauty Studio team,
+
+I came across your beauty studio at Chelsea House Clinic, 30 West High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 146. Grade A Barbers
+
+- **Aan:** gradeabarbers@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07763 855999
+- **Onderwerp:** Website for Grade A Barbers — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Grade A Barbers team,
+
+I came across your gents barbers at 16 High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 147. Inverurie Nails & Spa
+
+- **Aan:** inverurie.nails8@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07881 066789
+- **Onderwerp:** Website for Inverurie Nails & Spa — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Inverurie Nails & Spa team,
+
+I came across your beauty salon at 2 Constitution Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 148. Jolie Nails & Spa
+
+- **Aan:** jolienail2025@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07507 386688
+- **Onderwerp:** Website for Jolie Nails & Spa — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Jolie Nails & Spa team,
+
+I came across your professional nail care salon at 2 Burn Lane, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 149. Kasa Hair Studio
+
+- **Aan:** kasahairstudio@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01467 626038
+- **Onderwerp:** Website for Kasa Hair Studio — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Kasa Hair Studio team,
+
+I came across your hair salon at Shop 3 Falconer Court, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 150. Loxx + Toxx
+
+- **Aan:** melaniebventurini@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07802 489531
+- **Onderwerp:** Website for Loxx + Toxx — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Loxx + Toxx team,
+
+I came across your beauty salon at Office 10, 30 West High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 151. Nail Avenue
+
+- **Aan:** nailavenue.lynn@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07966 341377
+- **Onderwerp:** Website for Nail Avenue — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Nail Avenue team,
+
+I came across your nail and beauty salon at The Hub, Market Place, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 152. Paula Garrow Beauty
+
+- **Aan:** paula.garrow@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01467 991453
+- **Onderwerp:** Website for Paula Garrow Beauty — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Paula Garrow Beauty team,
+
+I came across your beauty salon at 39A West High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 153. RM Hair Studio
+
+- **Aan:** rmhairstudio16@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01467 670000
+- **Onderwerp:** Website for RM Hair Studio — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi RM Hair Studio team,
+
+I came across your hair salon at 49C Market Place, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 154. The Hair Bothy
+
+- **Aan:** thehairbothy@mail.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01467 460311
+- **Onderwerp:** Website for The Hair Bothy — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Hair Bothy team,
+
+I came across your hair salon at 46a West High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 155. GLOW BEAUTY
+
+- **Aan:** glowbeauty141@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01492 473949
+- **Onderwerp:** Website for GLOW BEAUTY — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi GLOW BEAUTY team,
+
+I came across your beauty salon at 141 Station Road, Deganwy and noticed you don't have a website yet. That means every day, people in Deganwy search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 207. Kreations Hair Salon
+
+- **Aan:** Kreations200@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01840 214706
+- **Onderwerp:** Website for Kreations Hair Salon — veyca.dev
+- **Categorie:** Kappers & schoonheid · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Kreations Hair Salon team,
+
+I came across your unisex hair salon at 69 High Street, Delabole (PL33 9AH) and noticed you don't have a website yet. That means every day, people in Delabole, Cornwall search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Cafés & horeca
+
+### 16. Hopeman Sands Café/Takeaway
+
+- **Aan:** bkwcafe@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Hopeman Sands — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Hopeman Sands team,
+
+Your café/takeaway on 27 Harbour St, Hopeman doesn't have a website. Tourists and locals searching for food in Hopeman are finding businesses that do.
+
+A website lets you show your menu, opening hours, and location — and take orders online.
+
+I'm Rafael from veyca.dev. I build fast websites for cafés and takeaways. One-off price, no monthly fees.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 17. The Chippy
+
+- **Aan:** shona.a.russell@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Chippy — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Shona,
+
+The Chippy on 29 Harbour St, Hopeman doesn't have a website. Locals searching for fish and chips in Hopeman are going to competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for takeaways. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 24. The Happy Bap
+
+- **Aan:** thehappybap@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Happy Bap — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi The Happy Bap team,
+
+Your café in Bishops Castle doesn't have a website. People searching for subs, soups, salads, and cakes in your area are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for cafés and takeaways. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 25. Herbies Cafe
+
+- **Aan:** secp28@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Herbies Cafe — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Herbies Cafe team,
+
+Your café in Bishops Castle doesn't have a website. Local customers searching for hot and cold food in your area are finding businesses that do.
+
+A website shows your menu, opening hours, and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for cafés. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 28. The Lyric Café and Takeaway
+
+- **Aan:** janelyric@hotmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Lyric Café — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Lyric Café team,
+
+Your café on 106 Victoria Street West, Grimsby (DN31 1BA) doesn't have a website. People searching for cafés in Grimsby are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for cafés and takeaways. One-off price, no monthly fees.
+
+Interested in a chat?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 29. Doreen's Cafe
+
+- **Aan:** doreenscornercafe@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Doreen's Cafe — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Doreen,
+
+Your cafe at 159 Fartown, Pudsey (LS28 8HN) doesn't have a website. People searching for breakfast and home-cooked food in Pudsey are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for cafés. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 30. By The Quayside
+
+- **Aan:** bythequayside.blakeney@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for By The Quayside — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi By The Quayside team,
+
+Your seafood takeaway on Blakeney Quay, Norfolk doesn't have a website. Tourists and locals searching for seafood in Blakeney are finding competitors who do.
+
+A website shows your menu, prices, and seasonal opening times — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for food businesses. One-off price, no monthly fees.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 31. Smallsticks Café
+
+- **Aan:** enquiries@smallstickscafe.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Smallsticks Café — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Smallsticks Café team,
+
+Your family farm café in Happisburgh doesn't have a website. People searching for home-cooked food near Cart Gap beach are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for cafés. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 32. Fat Ted's Streat Food
+
+- **Aan:** crew@fatteds.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Fat Ted's Streat Food — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Fat Ted's team,
+
+Your street food business in Sheringham doesn't have a website. Customers searching for street food in Sheringham are finding competitors who do.
+
+A website shows your menu, prices, and location — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for street food vendors. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 33. The Old Rock Shop Bistro
+
+- **Aan:** info@theoldrockshopbistro.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Old Rock Shop Bistro — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi The Old Rock Shop Bistro team,
+
+Your family-run café-bistro in Cromer doesn't have a website. People searching for homemade food in Cromer are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for bistros and cafés. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 34. Madeleines of Aylsham
+
+- **Aan:** madeleinesofaylsham@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Madeleines of Aylsham — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Madeleines team,
+
+Your coffee shop and ice cream parlour on Penfold Street, Aylsham doesn't have a website. People searching for coffee and gelato in Aylsham are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for cafés and parlours. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 35. Holt Fish Bar
+
+- **Aan:** mg48lg84@aol.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Holt Fish Bar — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Holt Fish Bar team,
+
+Your family-run fish and chip shop on 11 Shirehall Plain, Holt doesn't have a website. People searching for fish and chips in Holt are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for fish and chip shops. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 36. The Galley Cafe & Deli
+
+- **Aan:** info@thegalley-horning.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Galley Cafe & Deli — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi The Galley Cafe & Deli team,
+
+Your café and deli on 43 Lower Street, Horning doesn't have a website. People searching for coffee, cakes, and meals in Horning are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for cafés and delis. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 37. Dave's Fish Bar & Restaurant
+
+- **Aan:** daves.sheringham@btconnect.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Dave's Fish Bar — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Dave's Fish Bar team,
+
+Your award-winning fish and chip restaurant on 7-11 Co-operative Street, Sheringham doesn't have a website. People searching for fish and chips in Sheringham are finding competitors who do.
+
+A website shows your menu, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for restaurants and takeaways. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 99. The Village Cafe
+
+- **Aan:** villagecafeabbots@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01923 270093
+- **Onderwerp:** Website for The Village Cafe — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Village Cafe team,
+
+I came across your café on 32 High St, Abbots Langley (WD5 0AR) and noticed you don't have a website yet. That means every day, people in Abbots Langley search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 100. The Tic Tocory
+
+- **Aan:** marleyloulou@me.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01424 814554
+- **Onderwerp:** Website for The Tic Tocory — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Tic Tocory team,
+
+I came across your bespoke tearoom at 3 The Lyndens, Pett Rd, Hastings (TN35 4HD) and noticed you don't have a website yet. That means every day, people in Pett, Hastings search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 102. Braemou Inn
+
+- **Aan:** cyoung75@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01343 835186
+- **Onderwerp:** Website for Braemou Inn — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Braemou Inn team,
+
+I came across your pub on 1 Cooper St, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 103. The Duffus Inn
+
+- **Aan:** theduffusinn@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01343 835222
+- **Onderwerp:** Website for The Duffus Inn — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Duffus Inn team,
+
+I came across your bar and restaurant on 1 Hopeman Rd, Duffus and noticed you don't have a website yet. That means every day, people in Duffus search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 104. The Station Hotel
+
+- **Aan:** debstationhotel@aol.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01343 830258
+- **Onderwerp:** Website for The Station Hotel — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Station Hotel team,
+
+I came across your bar, restaurant and hotel on 36 Harbour St, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 107. The Sandwich Bar
+
+- **Aan:** ramseysbar@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Sandwich Bar — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Sandwich Bar team,
+
+I came across your breakfast and lunch spot at 84 High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 108. Leo's Café Bar and Bistro
+
+- **Aan:** leoscafebistrouk@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Leo's Café Bar and Bistro — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Leo's Café Bar and Bistro team,
+
+I came across your family-run restaurant at 4 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 110. Great Whyte Cafe
+
+- **Aan:** thegreatwhytecoffee@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01487 209334
+- **Onderwerp:** Website for Great Whyte Cafe — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Great Whyte Cafe team,
+
+I came across your family-owned café at 38 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 111. Farmer's Coffee Shop
+
+- **Aan:** farmerscs@yahoo.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Farmer's Coffee Shop — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Farmer's Coffee Shop team,
+
+I came across your local café at 18 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 127. Caffi Banc
+
+- **Aan:** cemaes@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01407 710004
+- **Onderwerp:** Website for Caffi Banc — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Caffi Banc team,
+
+I came across your vintage-style café at 36 High Street, Cemaes (LL67 0HL) and noticed you don't have a website yet. That means every day, people in Cemaes, Anglesey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 129. Middle House Kitchen & Deli
+
+- **Aan:** middlehousekitchen@yahoo.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01435 872993
+- **Onderwerp:** Website for Middle House Kitchen & Deli — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Middle House Kitchen & Deli team,
+
+I came across your delicatessen in Mayfield, East Sussex and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 132. The Nomadic Kitchen
+
+- **Aan:** sarahleary@sky.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07769 730946
+- **Onderwerp:** Website for The Nomadic Kitchen — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Nomadic Kitchen team,
+
+I came across your catering business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 179. Val Kirkham & Alison Coe (Catering4Parwich)
+
+- **Aan:** valandjohn.kirkham123@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01335 345921
+- **Onderwerp:** Website for Catering4Parwich — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Catering4Parwich team,
+
+I came across your catering business in Parwich and noticed you don't have a website yet. That means every day, people in Parwich search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 205. Kings Cafe Shipdham
+
+- **Aan:** kingscafeshipdham@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01362 820861
+- **Onderwerp:** Website for Kings Cafe Shipdham — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Kings Cafe Shipdham team,
+
+I came across your café at 2 Dereham Road, Shipdham (IP25 7NA) and noticed you don't have a website yet. That means every day, people in Shipdham, Norfolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 206. Greyhound Inn Hickling
+
+- **Aan:** greyhoundfrontofhouse@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01692 780709
+- **Onderwerp:** Website for Greyhound Inn Hickling — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Greyhound Inn Hickling team,
+
+I came across your traditional village pub at The Green, Hickling (NR12 0YA) and noticed you don't have a website yet. That means every day, people in Hickling, Norfolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 216. Bijou by the Sea
+
+- **Aan:** karen.bijoubythesea@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01542 833915
+- **Onderwerp:** Website for Bijou by the Sea — veyca.dev
+- **Categorie:** Cafés & horeca · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Bijou by the Sea team,
+
+I came across your coastal café and restaurant at Portessie, Buckie (AB56 4DJ) and noticed you don't have a website yet. That means every day, people in Buckie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Bakkerijen & zoet
+
+### 18. Stew 'n' Drew's Ice Cream
+
+- **Aan:** admin@stewndrews.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Stew 'n' Drew's — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Stew 'n' Drew's team,
+
+Your ice cream business on 25 Harbour St, Hopeman doesn't have a website. Customers searching for ice cream in Hopeman are finding competitors who do.
+
+A website shows your flavours, prices, and location — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for food businesses. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 22. Dawnies Sweetie Cone Treats
+
+- **Aan:** dawnforrester44.df@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Dawnies Sweetie Cone Treats — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Dawn,
+
+Your sweetie shop at 78 Farquhar St, Hopeman doesn't have a website. Customers searching for sweets in Hopeman are finding competitors who do.
+
+A website shows your products, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for small shops. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 23. Mellyn Bakes
+
+- **Aan:** mellynbakes@aol.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Mellyn Bakes — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Lynn,
+
+Mellyn Bakes in Tewin doesn't have a website. People searching for gluten-free cakes and pies in your area can't find you online.
+
+A website lets you showcase your products, take orders, and reach customers beyond word of mouth.
+
+I'm Rafael from veyca.dev. I build fast websites for bakeries. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 94. Laura's Kitchen
+
+- **Aan:** lauraskitchen1996@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Laura's Kitchen — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Laura,
+
+Your home baking business in Ash, Somerset doesn't have a website. People searching for celebration cakes, cheesecakes, and cookies online are finding competitors who do.
+
+A website lets you showcase your products, take postal orders, and reach customers across the UK.
+
+I'm Rafael from veyca.dev. I build clean websites for bakers. One-off price, no monthly fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 109. Loades of Cakes
+
+- **Aan:** loadesofcakes@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Loades of Cakes — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Loades of Cakes team,
+
+I came across your family-run cakery at 70 High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 112. Windmill Bakery
+
+- **Aan:** windmill_bakery@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Windmill Bakery — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Windmill Bakery team,
+
+I came across your mobile bakery at the Saturday market on Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 122. Tutti Frutti
+
+- **Aan:** tuttifrutti.inverurie@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Tutti Frutti — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tutti Frutti team,
+
+I came across your sweet shop at 10 West High Street, Inverurie (AB51 3SA) and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 130. Bliss Cakes by Hannah
+
+- **Aan:** Blisscakesbyhannah@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Bliss Cakes by Hannah — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Bliss Cakes by Hannah team,
+
+I came across your made-to-order cake business in Mayfield and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 133. Good for a Pud
+
+- **Aan:** goodforapud@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07510 999349
+- **Onderwerp:** Website for Good for a Pud — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Good for a Pud team,
+
+I came across your pudding business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 134. Lisa @thecakecreator_
+
+- **Aan:** lisatocher@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Lisa @thecakecreator_ — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Lisa @thecakecreator_ team,
+
+I came across your cake business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 208. Kelly's Sweet Treats
+
+- **Aan:** kellyssweets@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01840 213570
+- **Onderwerp:** Website for Kelly's Sweet Treats — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Kelly's Sweet Treats team,
+
+I came across your sweet and candy cart business in Cornwall and noticed you don't have a website yet. That means every day, people in Delabole, Cornwall search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 219. Unique Sweets
+
+- **Aan:** uniquesweetsnsavouries@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07980 995531
+- **Onderwerp:** Website for Unique Sweets — veyca.dev
+- **Categorie:** Bakkerijen & zoet · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Unique Sweets team,
+
+I came across your artisan baking and patisserie business in Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Winkels
+
+### 19. The Harbour (Arts, Crafts and Gallery)
+
+- **Aan:** carriehellyer@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Harbour — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Carrie,
+
+The Harbour gallery in Hopeman Harbour doesn't have a website. People searching for arts and crafts in Hopeman can't find you online.
+
+A website lets you showcase your gallery, artists, and opening hours — and sell online.
+
+I'm Rafael from veyca.dev. I build beautiful websites for galleries and craft shops. One-off price, no subscriptions.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 20. W. Reid Butchers
+
+- **Aan:** jprbutcher@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for W. Reid Butchers — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi W. Reid Butchers team,
+
+Your butcher shop on 16 Harbour St, Hopeman doesn't have a website. Customers searching for a local butcher in Hopeman are finding competitors who do.
+
+A website shows your products, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for butchers and food shops. One-off price, no monthly fees.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 21. Harbours Blooms
+
+- **Aan:** harbourblooms@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Harbours Blooms — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Harbours Blooms team,
+
+Your florist shop in Hopeman Harbour doesn't have a website. People searching for flowers in Hopeman are finding competitors who do.
+
+A website shows your arrangements, prices, and delivery options — and lets people order online.
+
+I'm Rafael from veyca.dev. I build simple websites for florists. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 26. Harvest Wholefoods
+
+- **Aan:** harvestwholefoods@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Harvest Wholefoods — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Harvest Wholefoods team,
+
+Your wholefoods shop in Bishops Castle doesn't have a website. People searching for organic and natural foods in your area are finding competitors who do.
+
+A website shows your products, prices, and opening hours — and lets people order online.
+
+I'm Rafael from veyca.dev. I build clean websites for independent shops. One-off price, no monthly fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 27. Weaver Potatoes
+
+- **Aan:** weaverpatch@aol.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Weaver Potatoes — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Weaver Potatoes team,
+
+Your potato business doesn't have a website. Farmers and customers searching for quality potatoes in 5kg to 25kg bags can't find you online.
+
+A website lets you list your products, prices, and contact details — and take orders directly.
+
+I'm Rafael from veyca.dev. I build simple websites for farm shops and producers. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 98. Mark Harman Antiques
+
+- **Aan:** mark@markharmanfurniture.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Mark Harman Antiques — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Mark,
+
+Your antique furniture business in Charing, Kent doesn't have a website. People searching for antique furniture and restoration services are finding competitors who do.
+
+A website shows your inventory, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for antique dealers. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 101. Cottage Store & Post Office
+
+- **Aan:** cottagestore12@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01905 620439
+- **Onderwerp:** Website for Cottage Store & Post Office — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Cottage Store & Post Office team,
+
+I came across your village convenience store and post office in Holt Heath, Worcester (WR6 6NA) and noticed you don't have a website yet. That means every day, people in Holt Heath, Worcester search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 105. Costcutter Hopeman
+
+- **Aan:** vktanugrah@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01343 835995
+- **Onderwerp:** Website for Costcutter Hopeman — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Costcutter Hopeman team,
+
+I came across your retail store on 19-21 Harbour St, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 106. Hopeman Post Office Stores
+
+- **Aan:** gardinerblyth@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01343 835325
+- **Onderwerp:** Website for Hopeman Post Office Stores — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Hopeman Post Office Stores team,
+
+I came across your post office and retail store on 51 Harbour St, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 113. The Little Fenland Eco Shop
+
+- **Aan:** LittleFenlandEco@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for The Little Fenland Eco Shop — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Little Fenland Eco Shop team,
+
+I came across your eco shop at 28a Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 114. Wades Hardware Store
+
+- **Aan:** shop@wades.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Wades Hardware Store — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Wades Hardware Store team,
+
+I came across your hardware store at 74-78 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 115. 7 Days Convenience Store
+
+- **Aan:** Ramsey7days@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for 7 Days Convenience Store — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi 7 Days Convenience Store team,
+
+I came across your convenience store at 50A Field Road, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 116. Harlequin Party Shop
+
+- **Aan:** kaylock51@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Harlequin Party Shop — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Harlequin Party Shop team,
+
+I came across your party shop at Unit 2, Bodsey Farm, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 117. Adorn Boutique
+
+- **Aan:** adorn_lifestylestore@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Adorn Boutique — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Adorn Boutique team,
+
+I came across your jewellery, clothing and gifts boutique at 10 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 118. Best Wishes Cards and Gifts
+
+- **Aan:** ramseybestwishes@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Best Wishes Cards and Gifts — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Best Wishes Cards and Gifts team,
+
+I came across your cards and gifts shop at 6-8 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 119. Edwards of Upwood Farm Shop
+
+- **Aan:** h.edwards629@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Edwards of Upwood Farm Shop — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Edwards of Upwood Farm Shop team,
+
+I came across your family-owned farm shop at 21 High Street, Upwood and noticed you don't have a website yet. That means every day, people in Upwood search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 121. Pet Havens
+
+- **Aan:** sales@pethavens.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Pet Havens — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Pet Havens team,
+
+I came across your pet supplies shop at Unit 1, Spring Court, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 123. Sinclair Cycles Loch Leven
+
+- **Aan:** sinclaircycles@yahoo.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07753 708934
+- **Onderwerp:** Website for Sinclair Cycles Loch Leven — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Sinclair Cycles Loch Leven team,
+
+I came across your e-bike shop at Channel Farm, Kinross (KY13 9HD) and noticed you don't have a website yet. That means every day, people in Kinross search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 124. Marian's of Perth
+
+- **Aan:** mariansofperth@aol.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01738 622884
+- **Onderwerp:** Website for Marian's of Perth — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Marian's of Perth team,
+
+I came across your independent fashion store at 2-10 North Methven Street, Perth and noticed you don't have a website yet. That means every day, people in Perth search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 125. McCash's Country Store
+
+- **Aan:** advicemccash@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01738 623245
+- **Onderwerp:** Website for McCash's Country Store — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi McCash's Country Store team,
+
+I came across your country store at 1 Feus Road, Perth (PH1 2AS) and noticed you don't have a website yet. That means every day, people in Perth search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 126. The Card Gallery
+
+- **Aan:** reidhouse@talktalk.net
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01250 876444
+- **Onderwerp:** Website for The Card Gallery — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Card Gallery team,
+
+I came across your card and Scottish-made gifts shop at 23 Allan Street, Blairgowrie and noticed you don't have a website yet. That means every day, people in Blairgowrie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 128. Cemaes Village Venture
+
+- **Aan:** villageventure@yahoo.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07837 398573
+- **Onderwerp:** Website for Cemaes Village Venture — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Cemaes Village Venture team,
+
+I came across your community shop at 20 High Street, Cemaes (LL67 0HH) and noticed you don't have a website yet. That means every day, people in Cemaes, Anglesey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 131. Whites Gardens
+
+- **Aan:** whitesgarden@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07718 317256
+- **Onderwerp:** Website for Whites Gardens — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Whites Gardens team,
+
+I came across your nursery and smallholding in Mayfield and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 142. Aleca Style Collective
+
+- **Aan:** aleca@alecastylecollective.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01467 460106
+- **Onderwerp:** Website for Aleca Style Collective — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Aleca Style Collective team,
+
+I came across your ladies clothing and gifts boutique at 34 High Street, Inverurie and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 169. Peter H Gammons Home Furnishing
+
+- **Aan:** chris@phgammons.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Peter H Gammons Home Furnishing — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Peter H Gammons Home Furnishing team,
+
+I came across your furniture and home furnishing store at 80-86 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 214. Thurston Butchers
+
+- **Aan:** thurstonbutchers@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01359 230933
+- **Onderwerp:** Website for Thurston Butchers — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Thurston Butchers team,
+
+I came across your butcher shop at 26 School Road, Thurston (IP31 3SR) and noticed you don't have a website yet. That means every day, people in Thurston, Suffolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 215. Petrichorcharms
+
+- **Aan:** petrichorcharms@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Petrichorcharms — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Petrichorcharms team,
+
+I came across your handmade polymer clay jewellery business and noticed you don't have a website yet. That means every day, people in Thurston, Suffolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 217. Craftworkshop Sedbergh
+
+- **Aan:** craftworkshop@yahoo.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07552 037888
+- **Onderwerp:** Website for Craftworkshop Sedbergh — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Craftworkshop Sedbergh team,
+
+I came across your handmade crafts co-operative at 61 Main Street, Sedbergh and noticed you don't have a website yet. That means every day, people in Sedbergh, Cumbria search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 218. The Meat Hook
+
+- **Aan:** themeathooksedbergh@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 015396 20431
+- **Onderwerp:** Website for The Meat Hook — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Meat Hook team,
+
+I came across your award-winning butchers shop at 2 Finkle Street, Sedbergh and noticed you don't have a website yet. That means every day, people in Sedbergh, Cumbria search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 220. Carol Craig Wooden Toys
+
+- **Aan:** carolcraigwoodentoys@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01387 249770
+- **Onderwerp:** Website for Carol Craig Wooden Toys — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Carol Craig Wooden Toys team,
+
+I came across your wooden toys shop at 16 Queensberry St, Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 221. Gorse & Hare
+
+- **Aan:** gorseandhare@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Gorse & Hare — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Gorse & Hare team,
+
+I came across your handmade pieces and workshops business in Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 222. Cresswell Candles and Melts
+
+- **Aan:** cresswellcandlesandmelts@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07540 491541
+- **Onderwerp:** Website for Cresswell Candles and Melts — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Cresswell Candles and Melts team,
+
+I came across your candle and melts business in Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 223. Solway Scents
+
+- **Aan:** l.mcharrie@aol.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07912 185359
+- **Onderwerp:** Website for Solway Scents — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Solway Scents team,
+
+I came across your scents shop in The Loreburne Shopping Centre, Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 224. White Hare Crafts
+
+- **Aan:** Whiteharecrafts@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for White Hare Crafts — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi White Hare Crafts team,
+
+I came across your independent gift shop at 19 Bank Street, Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 225. Dumfries Farmers' Market
+
+- **Aan:** dfsfarmersmarket@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Dumfries Farmers' Market — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Dumfries Farmers' Market team,
+
+I came across your farmers' market at the Railway Station, Dumfries and noticed you don't have a website yet. That means every day, people in Dumfries search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 226. S. Waind & Sons Ltd
+
+- **Aan:** Thewainds@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01751 431245
+- **Onderwerp:** Website for S. Waind & Sons — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi S. Waind & Sons team,
+
+I came across your 5th generation butchers at 2 Piercy End, Kirkbymoorside and noticed you don't have a website yet. That means every day, people in Kirkbymoorside search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 227. Home Decorating Centre
+
+- **Aan:** homedecoratingcentre@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01751 431187
+- **Onderwerp:** Website for Home Decorating Centre — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Home Decorating Centre team,
+
+I came across your home decorating showroom at 5 Market Place, Kirkbymoorside and noticed you don't have a website yet. That means every day, people in Kirkbymoorside search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 228. Palfrey & Hall
+
+- **Aan:** hello@palfreyandhall.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01728 861113
+- **Onderwerp:** Website for Palfrey & Hall — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Palfrey & Hall team,
+
+I came across your butcher shop on the High Street, Debenham and noticed you don't have a website yet. That means every day, people in Debenham, Suffolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 229. Robbins Flowers
+
+- **Aan:** robbinsbespokeflowers@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01728 860190
+- **Onderwerp:** Website for Robbins Flowers — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Robbins Flowers team,
+
+I came across your florist at 6 High Street, Debenham (IP14 6QJ) and noticed you don't have a website yet. That means every day, people in Debenham, Suffolk search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 230. A. Teasdale Family Butchers
+
+- **Aan:** ateasdalebutchers@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07887 583892
+- **Onderwerp:** Website for A. Teasdale Family Butchers — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi A. Teasdale Family Butchers team,
+
+I came across your butcher shop at Unit 5, Brierton Lane, Hartlepool and noticed you don't have a website yet. That means every day, people in Hartlepool search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 231. J G Jones Butchers
+
+- **Aan:** j.jones7071@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01429 866778
+- **Onderwerp:** Website for J G Jones Butchers — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi J G Jones Butchers team,
+
+I came across your butcher shop at 4 Wiltshire Way, Hartlepool and noticed you don't have a website yet. That means every day, people in Hartlepool search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 232. Fruit Fayre
+
+- **Aan:** Krfinn@icloud.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01429 233919
+- **Onderwerp:** Website for Fruit Fayre — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Fruit Fayre team,
+
+I came across your greengrocer at 145 Oxford Rd, Hartlepool and noticed you don't have a website yet. That means every day, people in Hartlepool search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 233. Iboski African Shop
+
+- **Aan:** iboskiafricanshop@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07438 687597
+- **Onderwerp:** Website for Iboski African Shop — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Iboski African Shop team,
+
+I came across your African food shop at 113 Raby Rd, Hartlepool and noticed you don't have a website yet. That means every day, people in Hartlepool search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 234. Makola and Beyond Ltd
+
+- **Aan:** makolaandbeyond@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07944 621694
+- **Onderwerp:** Website for Makola and Beyond — veyca.dev
+- **Categorie:** Winkels · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Makola and Beyond team,
+
+I came across your African and Caribbean food shop at 122 Stockton Rd, Hartlepool and noticed you don't have a website yet. That means every day, people in Hartlepool search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Schoonheid & verzorging
+
+### 15. Jana Twinney Mobile Foot Clinic
+
+- **Aan:** jana.twinney@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Jana Twinney Mobile Foot Clinic — veyca.dev
+- **Categorie:** Schoonheid & verzorging · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Jana,
+
+Your mobile foot clinic in Chapmanslade doesn't have a website. People searching for mobile chiropody services in Wiltshire can't find you online.
+
+A website lets you list your services, prices, and coverage area — and take bookings directly.
+
+I'm Rafael from veyca.dev. I build simple websites for mobile therapists. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 120. Fallen Moon Tattoo Shop
+
+- **Aan:** fallenmoontattoo@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Fallen Moon Tattoo Shop — veyca.dev
+- **Categorie:** Schoonheid & verzorging · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Fallen Moon Tattoo Shop team,
+
+I came across your tattoo shop at 72a High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 156. Sue Quinton Earwax Removal & Foot Clinic
+
+- **Aan:** susiequinton1@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07957 867516
+- **Onderwerp:** Website for Sue Quinton Foot Clinic — veyca.dev
+- **Categorie:** Schoonheid & verzorging · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Sue Quinton Foot Clinic team,
+
+I came across your foot clinic at 131 Station Road, Deganwy and noticed you don't have a website yet. That means every day, people in Deganwy search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 212. Sole Care Mobile Foot Service
+
+- **Aan:** katherinemonk@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07881 229691
+- **Onderwerp:** Website for Sole Care Mobile Foot Service — veyca.dev
+- **Categorie:** Schoonheid & verzorging · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Sole Care Mobile Foot Service team,
+
+I came across your mobile foot care service in Avonwick and noticed you don't have a website yet. That means every day, people in Avonwick, Devon search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Trades & diensten
+
+### 38. D.A.C. Heating Ltd
+
+- **Aan:** DAC_heating@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for D.A.C. Heating — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi David,
+
+D.A.C. Heating Ltd in Tewin doesn't have a website. Homeowners searching for heating and plumbing services nearby are finding competitors who do.
+
+A website lets you showcase your services, prices, and service area — and take job enquiries online.
+
+I'm Rafael from veyca.dev. I build clean, fast websites for tradespeople. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 39. Peter Hodges Kitchen Fitter
+
+- **Aan:** Peter.hodges49@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Peter Hodges Kitchen Fitter — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Peter,
+
+Your kitchen fitting, electrical, and carpentry business in Tewin doesn't have a website. People searching for kitchen fitters in your area are finding competitors who do.
+
+A website lets you showcase your work, prices, and service area — and take enquiries online.
+
+I'm Rafael from veyca.dev. I build simple websites for tradespeople. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 40. L Burt Plumbing Services
+
+- **Aan:** lburtplumbing@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for L Burt Plumbing Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi L Burt,
+
+Your plumbing service in Puddletown doesn't have a website. People searching for a local plumber are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for plumbers and tradespeople. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 41. R2 Electrical
+
+- **Aan:** R2electricalltd@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for R2 Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi R2 Electrical team,
+
+Your electrical business in Puddletown doesn't have a website. People searching for NICEIC-registered electricians nearby are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build fast websites for electricians. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 42. Nera Electrical Services
+
+- **Aan:** neraelectricalservices@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Nera Electrical Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Nicholas and Emily,
+
+Your electrical services business in Puddletown doesn't have a website. People searching for residential, commercial, and agricultural electrical work are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 43. Pure Electric Solutions
+
+- **Aan:** leewardmiet@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Pure Electric Solutions — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Lee,
+
+Your electrical and security services business in Bere Regis doesn't have a website. People searching for electricians in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build fast websites for electricians. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 44. Frome Heating and Plumbing
+
+- **Aan:** fromeheat@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Frome Heating and Plumbing — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Frome Heating and Plumbing team,
+
+Your heating and plumbing business in Corsley doesn't have a website. People searching for boiler maintenance and plumbing services in Wiltshire are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for heating and plumbing businesses. One-off price, no subscriptions.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 45. J L Knight & Son Ltd
+
+- **Aan:** jlknight23@yahoo.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for J L Knight & Son Ltd — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi J L Knight & Son team,
+
+Your plumbing and heating business in Corsley doesn't have a website. People searching for plumbers in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for plumbing businesses. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 46. Chris Seviour Building Services
+
+- **Aan:** cmseviour@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Chris Seviour Building Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Chris,
+
+Your building services business in Corsley doesn't have a website. People searching for builders in Wiltshire are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for builders. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 47. CMP Complete Ltd
+
+- **Aan:** cmpcompleteltd@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for CMP Complete Ltd — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi James and Rob,
+
+Your building services business in Corsley doesn't have a website. People searching for building services in Wiltshire are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for building companies. One-off price, no subscriptions.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 48. Mark Crabbe Carpentry
+
+- **Aan:** markcrabbe@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Mark Crabbe Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Mark,
+
+Your carpentry business in Corsley doesn't have a website. People searching for carpenters in Wiltshire are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for carpenters. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 49. David Taylor Electrical Services Limited
+
+- **Aan:** office.dtes@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for David Taylor Electrical Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi David,
+
+Your electrical contracting business in Bishops Castle doesn't have a website. People searching for domestic, commercial, and industrial electrical services are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electrical contractors. One-off price, no subscriptions.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 50. City Bright Electrics
+
+- **Aan:** citybrightelectrics@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for City Bright Electrics — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi City Bright Electrics team,
+
+Your electrical services business in London doesn't have a website. People searching for electricians in London are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 51. Rob Cassettari (North Hinksey Construction)
+
+- **Aan:** robnhc@virginmedia.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for North Hinksey Construction — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Rob,
+
+Your building and roof repair business in Osney Island doesn't have a website. People searching for builders in Oxford are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for builders. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 52. Leo Eastley (Cabinet Maker/Carpenter)
+
+- **Aan:** leoeastley@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Leo Eastley Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Leo,
+
+Your cabinet making and carpentry business in Osney Island doesn't have a website. People searching for cabinet makers in Oxford are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpenters. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 53. Jonathan Everett (Lockwood Carpentry)
+
+- **Aan:** j.everett.lwc@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Lockwood Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Jonathan,
+
+Your carpentry business in Osney Island doesn't have a website. People searching for carpenters in Oxford are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for carpenters. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 54. Carlos Pereira (Carpenter)
+
+- **Aan:** carpenteroxford22@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Carlos Pereira Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Carlos,
+
+Your carpentry business in Osney Island doesn't have a website. People searching for carpenters in Oxford are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpenters. One-off price, no subscriptions.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 55. Rory Whelehan (Gardener)
+
+- **Aan:** rory@rorlyn.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Rory Whelehan Gardening — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Rory,
+
+Your gardening business in Osney Island doesn't have a website. People searching for lawn and hedge cutting services in Oxford are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for gardeners. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 56. Dan Driscoll
+
+- **Aan:** danieldriscoll63@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Dan Driscoll Home Repairs — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Dan,
+
+Your home repair business in Osney Island doesn't have a website. People searching for handymen in Oxford are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for handymen. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 57. Jimi the Handyman
+
+- **Aan:** imi.thuri@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Jimi the Handyman — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Jimi,
+
+Your handyman business in Corby doesn't have a website. People searching for gardening, carpentry, painting, and tiling services in a 25-mile radius are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for handymen. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 58. Michael Keane
+
+- **Aan:** mickkeane3@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Michael Keane Building Repairs — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Michael,
+
+Your building repair business (45 years experience) doesn't have a website. People searching for tiling, painting, decorating, carpentry, and gardening services are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for tradespeople. One-off price, no subscriptions.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 59. Thomas Trayhorn
+
+- **Aan:** thomas.trayhorn@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Thomas Trayhorn Handyman — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Tom,
+
+Your handyman business in Harlow (CM19 5JB) doesn't have a website. People searching for carpentry, decorating, and small jobs in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for handymen. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 60. Dale Pallett Helping Hand
+
+- **Aan:** dalepallett1979@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Dale Pallett Helping Hand — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Dale,
+
+Your handyman and pet care business in York doesn't have a website. People searching for painting, decorating, gardening, and pet care services are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for handymen. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 61. Joe the Handyman
+
+- **Aan:** joe.booker20@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Joe the Handyman — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Joe,
+
+Your handyman business doesn't have a website. People searching for odd jobs, gardening, fencing, painting, and window cleaning services are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for handymen. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 62. Gareth Noyes Painter & Decorator
+
+- **Aan:** garethjnoyes@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Gareth Noyes Painting & Decorating — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Gareth,
+
+Your painting and decorating business in Cirencester doesn't have a website. People searching for painters and decorators in the Cotswolds are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for painters and decorators. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 63. Paul Bonner (Plumbing and Heating)
+
+- **Aan:** paul.bonner08@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Paul Bonner Plumbing — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Paul,
+
+Your plumbing and heating business in Hopeman doesn't have a website. People searching for plumbers in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for plumbers. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 64. Colin Conti (Carpenter & Joiner)
+
+- **Aan:** colin.conti@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Colin Conti Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Colin,
+
+Your carpentry and joinery business on 10 New St, Hopeman doesn't have a website. People searching for carpenters in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpenters. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 65. Joe Grice (Property Maintenance)
+
+- **Aan:** Jgrice160@googlemail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Joe Grice Property Maintenance — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Joe,
+
+Your property maintenance business on 5 Park St, Hopeman doesn't have a website. People searching for maintenance services in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for maintenance businesses. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 66. KFZM Electrical
+
+- **Aan:** kfzmlimited@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for KFZM Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi KFZM Electrical team,
+
+Your electrical services business on 1 Hutcheon Street doesn't have a website. People searching for electricians in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build fast websites for electricians. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 67. MGA Electrical
+
+- **Aan:** mgaelectrical.ltd@yahoo.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for MGA Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi MGA Electrical team,
+
+Your electrical services business on 24 Duff St, Hopeman doesn't have a website. People searching for electricians in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 68. Moray Coast Window Cleaning
+
+- **Aan:** moraycoastwindowcleaning@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Moray Coast Window Cleaning — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Moray Coast Window Cleaning team,
+
+Your window cleaning business on 43 Duff St, Hopeman doesn't have a website. People searching for window cleaners in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for window cleaners. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 69. N King Joinery
+
+- **Aan:** nicholasking001@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for N King Joinery — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Nick,
+
+Your joinery business in Seafield, Cummingston doesn't have a website. People searching for joiners in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for joiners. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 70. Brodie Decoration
+
+- **Aan:** enquiries@brodiedecoration.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Brodie Decoration — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Brodie Decoration team,
+
+Your painting and decorating business on 7 Golf Rd, Hopeman doesn't have a website. People searching for painters and decorators in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for painters and decorators. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 71. Bruce Stewart Builders
+
+- **Aan:** brucestewartbuilders@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Bruce Stewart Builders — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Bruce,
+
+Your building business on Collins Brae, Cooper St, Hopeman doesn't have a website. People searching for builders in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for builders. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 72. Jim Moore (Building & Joinery)
+
+- **Aan:** jim.moore1@btconnect.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Jim Moore Building — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Jim,
+
+Your building and bespoke joinery business doesn't have a website. People searching for builders and joiners in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for builders. One-off price, no subscriptions.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 73. Antony Bates Flooring
+
+- **Aan:** Tony
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Antony Bates Flooring — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Tony,
+
+Your flooring business doesn't have a website. People searching for wood floor sanding and sealing specialists are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for flooring specialists. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 74. Gibsons Electrical
+
+- **Aan:** andrewgibsonelectrical@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Gibsons Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Andrew,
+
+Your electrical business in Brooke doesn't have a website. People searching for NAPIT-registered electricians are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no subscriptions.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 75. Smithson Carpentry Services Ltd
+
+- **Aan:** iadesm@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Smithson Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Smithson Carpentry team,
+
+Your carpentry business doesn't have a website. People searching for flooring, roofs, kitchens, and loft conversions are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpentry businesses. One-off price, no monthly fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 76. AJW Carpentry
+
+- **Aan:** ajwcarpentry2@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for AJW Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi AJW Carpentry team,
+
+Your carpentry business in Wingrave doesn't have a website. People searching for carpenters in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpenters. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 77. Bradburn Joinery
+
+- **Aan:** bradburnw@AOL.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Bradburn Joinery — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Bradburn Joinery team,
+
+Your joinery business in Wingrave doesn't have a website. People searching for joiners in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for joiners. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 78. Roberts Carpentry
+
+- **Aan:** jonnyroberts81@hotmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Roberts Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Roberts Carpentry team,
+
+Your carpentry business in Wingrave doesn't have a website. People searching for carpenters in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpenters. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 79. Seymour Carpentry & Property Services
+
+- **Aan:** robseymour0001@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Seymour Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Seymour Carpentry team,
+
+Your carpentry and property services business in Wingrave doesn't have a website. People searching for carpenters in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for carpenters. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 80. DC Electrical Contractors Ltd
+
+- **Aan:** Dean4832@aol.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for DC Electrical Contractors — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi DC Electrical Contractors team,
+
+Your electrical business in Wingrave doesn't have a website. People searching for electrical contractors in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electrical contractors. One-off price, no subscriptions.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 81. GDM Electrical
+
+- **Aan:** gdmelectrical@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for GDM Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi GDM Electrical team,
+
+Your electrical business in Wingrave doesn't have a website. People searching for electricians in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no monthly fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 82. Howse Electrical
+
+- **Aan:** grahamhowse@hotmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Howse Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Graham,
+
+Your electrical business in Wingrave doesn't have a website. People searching for electricians in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 83. Simon Frankum
+
+- **Aan:** simon_g0wzh@btinternet.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Simon Frankum — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Simon,
+
+Your building and maintenance business on 39 Leighton Rd, Wingrave doesn't have a website. People searching for builders and maintenance services in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for maintenance businesses. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 84. Dale Hudd
+
+- **Aan:** dale@e-scapes.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Dale Hudd — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Dale,
+
+Your building business in Wingrave doesn't have a website. People searching for building services in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for builders. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 85. N&M Builders
+
+- **Aan:** neillaming@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for N&M Builders — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi N&M Builders team,
+
+Your building business in Wingrave doesn't have a website. People searching for builders in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for builders. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 86. Steve Wood
+
+- **Aan:** swood42@virginmedia.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Steve Wood — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Steve,
+
+Your building business in Wingrave doesn't have a website. People searching for builders in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for builders. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 87. Gary See (Electrical)
+
+- **Aan:** gary.see@virgin.net
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Gary See Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Gary,
+
+Your electrical business in Bibury doesn't have a website. People searching for domestic, commercial, and agricultural electrical work are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no ongoing fees.
+
+Want to see what I can build?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 88. Geoff Bowman (Handyman)
+
+- **Aan:** geoffbowman14@icloud.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Geoff Bowman Handyman — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Geoff,
+
+Your handyman business in Bibury doesn't have a website. People searching for odd jobs, carpentry, and built-in furniture services are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for handymen. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 89. J.A. Electrical
+
+- **Aan:** j.a.electical@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for J.A. Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi J.A. Electrical team,
+
+Your domestic electrical business in Caton-with-Littledale doesn't have a website. People searching for electricians in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for electricians. One-off price, no subscriptions.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 90. SPH Gardening Services
+
+- **Aan:** banjostu2018@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for SPH Gardening Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi SPH Gardening team,
+
+Your gardening service in Caton-with-Littledale doesn't have a website. People searching for lawn mowing, hedging, and garden maintenance are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for gardeners. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 91. Andrew Whitaker (Painter & Decorator)
+
+- **Aan:** awhitaker112@googlemail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Andrew Whitaker — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Andrew,
+
+Your painting, decorating, and gardening business in Caton-with-Littledale doesn't have a website. People searching for painters and decorators in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for painters and decorators. One-off price, no monthly fees.
+
+Want to see a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 92. Oven Maid
+
+- **Aan:** angela@theovenmaid.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Oven Maid — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Angela,
+
+Your oven, hob, and AGA cleaning business in Caton-with-Littledale doesn't have a website. People searching for oven cleaning services are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for cleaning businesses. One-off price, no ongoing fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 93. Tony Holloway (Decorator)
+
+- **Aan:** Tonyholloway6@outlook.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Tony Holloway Decorator — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Tony,
+
+Your painting and decorating business in Caton-with-Littledale doesn't have a website. People searching for City and Guilds qualified decorators are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for decorators. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 95. J.Harvey Gardens & Stonework
+
+- **Aan:** jharveystonework@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for J.Harvey Gardens & Stonework — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Joshua,
+
+Your landscaping and dry stone walling business in Ash, Somerset doesn't have a website. People searching for landscapers and stonemasons in your area are finding competitors who do.
+
+A website shows your work, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for landscapers. One-off price, no subscriptions.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 96. Keeping Klean (Window Cleaning)
+
+- **Aan:** Keepingklean22@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Keeping Klean — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Mark,
+
+Your window cleaning business in Ash, Somerset doesn't have a website. People searching for window cleaners in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build simple websites for window cleaners. One-off price, no monthly fees.
+
+Interested?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 97. Kaye Sowden (Family Tree Research)
+
+- **Aan:** kayesowden@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Kaye Sowden — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** UK_OUTREACH_CONCEPTEN.txt
+
+```text
+Hi Kaye,
+
+Your family tree research business in Charing, Kent doesn't have a website. People searching for genealogy services in your area are finding competitors who do.
+
+A website shows your services, prices, and coverage area — and lets people request a quote online.
+
+I'm Rafael from veyca.dev. I build clean websites for researchers. One-off price, no ongoing fees.
+
+Can I send you a proposal?
+
+Best,  
+Rafael  
+veyca.dev  
+https://veyca.dev
+```
+
+### 135. Culworth Garage
+
+- **Aan:** culworthgarage@aol.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01295 768976
+- **Onderwerp:** Website for Culworth Garage — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Culworth Garage team,
+
+I came across your garage on Banbury Lane, Culworth (OX17 2AY) and noticed you don't have a website yet. That means every day, people in Culworth, Banbury search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 157. SC Garden Care
+
+- **Aan:** scgardencare@putanota.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07979 927345
+- **Onderwerp:** Website for SC Garden Care — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi SC Garden Care team,
+
+I came across your garden services business at 22 East Rd, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 158. Thirteen Hammers
+
+- **Aan:** thirteenhammers@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07453 850905
+- **Onderwerp:** Website for Thirteen Hammers — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Thirteen Hammers team,
+
+I came across your blacksmith business at 1 Moray St, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 159. Tullochs of Cummingston
+
+- **Aan:** info@tullochofcummingston.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01343 835600
+- **Onderwerp:** Website for Tullochs of Cummingston — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tullochs of Cummingston team,
+
+I came across your building business on Forsyth St, Cummingston and noticed you don't have a website yet. That means every day, people in Cummingston search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 160. Sandy Lane Motor Services
+
+- **Aan:** sandylanemotorservices@btconnect.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01342 715247
+- **Onderwerp:** Website for Sandy Lane Motor Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Sandy Lane Motor Services team,
+
+I came across your garage services business in Crawley Down and noticed you don't have a website yet. That means every day, people in Crawley Down search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 161. Dan's Garden Services
+
+- **Aan:** Info@dansgardenservices.org.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07840 036407
+- **Onderwerp:** Website for Dan's Garden Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Dan's Garden Services team,
+
+I came across your garden services business in Crawley Down and noticed you don't have a website yet. That means every day, people in Crawley Down search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 162. Callowhill Traditional Windows
+
+- **Aan:** alayton7@hotmail.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07967 258649
+- **Onderwerp:** Website for Callowhill Traditional Windows — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Callowhill Traditional Windows team,
+
+I came across your bespoke hardwood window business near Bishops Castle and noticed you don't have a website yet. That means every day, people in Bishops Castle search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 163. Ben Anthony Welding and Fabrication
+
+- **Aan:** benanthony90@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07792 965553
+- **Onderwerp:** Website for Ben Anthony Welding — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Ben Anthony Welding team,
+
+I came across your on and off-site welding and fabrication service and noticed you don't have a website yet. That means every day, people in Bishops Castle search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 164. Bishop's Castle Building Supplies
+
+- **Aan:** bishopscastlebuildingsupplies@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01588 638666
+- **Onderwerp:** Website for Bishop's Castle Building Supplies — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Bishop's Castle Building Supplies team,
+
+I came across your independent family-run builders merchants in Bishops Castle and noticed you don't have a website yet. That means every day, people in Bishops Castle search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 165. Furniture from the Oaks
+
+- **Aan:** joe@furniturefromtheoaks.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07958 768810
+- **Onderwerp:** Website for Furniture from the Oaks — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Furniture from the Oaks team,
+
+I came across your handmade, made-to-measure furniture and bespoke joinery business and noticed you don't have a website yet. That means every day, people in Bishops Castle search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 166. Norman Jones Domestic Appliances
+
+- **Aan:** njdomestics@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01588 638677
+- **Onderwerp:** Website for Norman Jones Domestic Appliances — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Norman Jones Domestic Appliances team,
+
+I came across your appliance repairs and sales business in Bishops Castle and noticed you don't have a website yet. That means every day, people in Bishops Castle search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 167. Ramsey Motors
+
+- **Aan:** nick.ramseymotors@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Ramsey Motors — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Ramsey Motors team,
+
+I came across your vehicle repair and servicing business at 110-112 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 168. Ramsey Self Store
+
+- **Aan:** jade@ramseyselfstore.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Ramsey Self Store — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Ramsey Self Store team,
+
+I came across your self-storage business at School Farm Drove, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 170. Steve Breed Motor Engineers
+
+- **Aan:** stevebreeduk@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for Steve Breed Motor Engineers — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Steve Breed Motor Engineers team,
+
+I came across your garage on Ramsey Road, Ramsey Forty Foot and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 171. G Tinkler Ltd
+
+- **Aan:** g.tinkler.ltd@gmail.com
+- **CC:** hello@veyca.dev
+- **Onderwerp:** Website for G Tinkler Ltd — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi G Tinkler Ltd team,
+
+I came across your service, repairs and MOT business at 2 Old Station Road, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 172. Christopher Pring
+
+- **Aan:** mail@chrispring.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07768 841496
+- **Onderwerp:** Website for Christopher Pring — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Christopher Pring team,
+
+I came across your plumbing, heating and property maintenance business in Mayfield and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 173. LX Electrical
+
+- **Aan:** lxelectricalmaintenance@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07593 085486
+- **Onderwerp:** Website for LX Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi LX Electrical team,
+
+I came across your electrical maintenance, lawn mowing and fence repair business in Mayfield and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 174. Mayfield Locks and Carpentry
+
+- **Aan:** Mayfieldlocksandcarpentry@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07823 325724
+- **Onderwerp:** Website for Mayfield Locks and Carpentry — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Mayfield Locks and Carpentry team,
+
+I came across your locksmith, carpentry, plumbing and handyman business in Mayfield and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 175. The Plumber (Mayfield)
+
+- **Aan:** paul_theplumber@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01435 872059
+- **Onderwerp:** Website for The Plumber Mayfield — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi The Plumber Mayfield team,
+
+I came across your domestic plumbing, bathrooms and central heating business in Mayfield and noticed you don't have a website yet. That means every day, people in Mayfield search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 176. Jules Jones Plumbing
+
+- **Aan:** reallygoodplumbing@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07790 961395
+- **Onderwerp:** Website for Jules Jones Plumbing — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Jules Jones Plumbing team,
+
+I came across your plumbing business in Osney Island, Oxford and noticed you don't have a website yet. That means every day, people in Oxford search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 177. A & J Builders
+
+- **Aan:** andyrobertsanjbuilders@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07981 347429
+- **Onderwerp:** Website for A & J Builders — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi A & J Builders team,
+
+I came across your building business at 57 High Street, Hanslope and noticed you don't have a website yet. That means every day, people in Hanslope search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 178. P Beaney Property Services
+
+- **Aan:** Paulbeaney@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07376 372577
+- **Onderwerp:** Website for P Beaney Property Services — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi P Beaney Property Services team,
+
+I came across your household repairs, painting, decorating and garden maintenance business in Hanslope and noticed you don't have a website yet. That means every day, people in Hanslope search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 180. Delia Pegg (Dog Walking & Florist)
+
+- **Aan:** dee.pegg@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01335 390758
+- **Onderwerp:** Website for Delia Pegg Pet Care & Florist — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Delia Pegg Pet Care & Florist team,
+
+I came across your dog walking, dog grooming, pet care and florist business in Parwich and noticed you don't have a website yet. That means every day, people in Parwich search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 181. M Mumford Electrical Ltd
+
+- **Aan:** mathew.mumford@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07920 523662
+- **Onderwerp:** Website for M Mumford Electrical — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi M Mumford Electrical team,
+
+I came across your electrical business in Culworth, Banbury and noticed you don't have a website yet. That means every day, people in Culworth search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 182. Wingrave Garage
+
+- **Aan:** wingravegarage@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07340 520985
+- **Onderwerp:** Website for Wingrave Garage — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Wingrave Garage team,
+
+I came across your garage on The Green, Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 183. Graham Blease
+
+- **Aan:** grahamblease@yahoo.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07521 300724
+- **Onderwerp:** Website for Graham Blease Decorating — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Graham Blease Decorating team,
+
+I came across your painting and decorating business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 184. Mark Bowman
+
+- **Aan:** markbowman6619@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07802 369422
+- **Onderwerp:** Website for Mark Bowman Decorating — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Mark Bowman Decorating team,
+
+I came across your painting and decorating business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 185. Adrian Bystra
+
+- **Aan:** adrian.bystra@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07986 597013
+- **Onderwerp:** Website for Adrian Bystra Decorating — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Adrian Bystra Decorating team,
+
+I came across your painting and decorating business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 186. Painted Earth
+
+- **Aan:** steve.aladdin@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07846 804213
+- **Onderwerp:** Website for Painted Earth — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Painted Earth team,
+
+I came across your painting and decorating business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 187. L J Waring
+
+- **Aan:** leejwaring@btinternet.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07762 101932
+- **Onderwerp:** Website for L J Waring — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi L J Waring team,
+
+I came across your decorating business in Wingrave and noticed you don't have a website yet. That means every day, people in Wingrave search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 209. Cornish Mole Control
+
+- **Aan:** gilesdungey@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01840 211740
+- **Onderwerp:** Website for Cornish Mole Control — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Cornish Mole Control team,
+
+I came across your mole control service in Cornwall and noticed you don't have a website yet. That means every day, people in Delabole, Cornwall search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 210. Mel Ensor Plumbing & Heating
+
+- **Aan:** melensor1@aol.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01288 331367
+- **Onderwerp:** Website for Mel Ensor Plumbing & Heating — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Mel Ensor Plumbing & Heating team,
+
+I came across your plumbing and heating business in Welcombe and noticed you don't have a website yet. That means every day, people in Welcombe, Devon search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 211. Hamwell Builders
+
+- **Aan:** hamwellbuilders@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01364 73383
+- **Onderwerp:** Website for Hamwell Builders — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Hamwell Builders team,
+
+I came across your building business in Avonwick and noticed you don't have a website yet. That means every day, people in Avonwick, Devon search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 213. Kay Luck Psychotherapy
+
+- **Aan:** kay.luck@outlook.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 07875 955250
+- **Onderwerp:** Website for Kay Luck Psychotherapy — veyca.dev
+- **Categorie:** Trades & diensten · UK
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Kay Luck Psychotherapy team,
+
+I came across your psychotherapy and counselling practice and noticed you don't have a website yet. That means every day, people in Avonwick, Devon search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+---
+
+# Ierland
+
+## Kappers & schoonheid
+
+### 191. LA Beauty Clinic
+
+- **Aan:** labeautyclinic@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** +353 23 883 4565
+- **Onderwerp:** Website for LA Beauty Clinic — veyca.dev
+- **Categorie:** Kappers & schoonheid · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi LA Beauty Clinic team,
+
+I came across your beauty and aesthetic clinic at 29 Ashe Street, Clonakilty and noticed you don't have a website yet. That means every day, people in Clonakilty search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 192. Crudge's Barber Shop
+
+- **Aan:** crudgesbarbershop@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** +353 85 106 4280
+- **Onderwerp:** Website for Crudge's Barber Shop — veyca.dev
+- **Categorie:** Kappers & schoonheid · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Crudge's Barber Shop team,
+
+I came across your traditional barber shop at 21 Rossa Street, Clonakilty and noticed you don't have a website yet. That means every day, people in Clonakilty search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 203. Gabriel Flynn Barber
+
+- **Aan:** laragy1@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 086 172 3345
+- **Onderwerp:** Website for Gabriel Flynn Barber — veyca.dev
+- **Categorie:** Kappers & schoonheid · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Gabriel Flynn Barber team,
+
+I came across your barber shop in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 204. Tracey Keaney
+
+- **Aan:** tracy.keaney@hotmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 071 985 6970
+- **Onderwerp:** Website for Tracey Keaney — veyca.dev
+- **Categorie:** Kappers & schoonheid · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tracey Keaney team,
+
+I came across your barber service in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Cafés & horeca
+
+### 190. Café on the Lane
+
+- **Aan:** marieshayesard@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** +353 86 279 6322
+- **Onderwerp:** Website for Café on the Lane — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Café on the Lane team,
+
+I came across your café on Spillers Lane, Clonakilty and noticed you don't have a website yet. That means every day, people in Clonakilty search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 193. Fig & Olive Café
+
+- **Aan:** figandolivecafe@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** +353 23 882 1872
+- **Onderwerp:** Website for Fig & Olive Café — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Fig & Olive Café team,
+
+I came across your family-friendly café at Faxbridge, Clonakilty and noticed you don't have a website yet. That means every day, people in Clonakilty search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 194. Brew With A View
+
+- **Aan:** brewwithaview21@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 089 986 6492
+- **Onderwerp:** Website for Brew With A View — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Brew With A View team,
+
+I came across your coffee and pizza spot at La Touche Place, Greystones and noticed you don't have a website yet. That means every day, people in Greystones search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 195. 84 Woodfire Pizza
+
+- **Aan:** 84woodfire@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 086 034 6740
+- **Onderwerp:** Website for 84 Woodfire Pizza — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi 84 Woodfire Pizza team,
+
+I came across your wood-fired pizza business at the Boat Yard, Greystones Harbour and noticed you don't have a website yet. That means every day, people in Greystones search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 196. Sweeney's Of Greystones
+
+- **Aan:** sweenysgreystones@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 01 287 0923
+- **Onderwerp:** Website for Sweeney's Of Greystones — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Sweeney's Of Greystones team,
+
+I came across your harbour-side tea and drinks spot in Greystones and noticed you don't have a website yet. That means every day, people in Greystones search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 197. Hot Stuff (Manorhamilton)
+
+- **Aan:** sharondando12@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 071 985 6452
+- **Onderwerp:** Website for Hot Stuff — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Hot Stuff team,
+
+I came across your fast food business in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 198. Tuck Inn (Manorhamilton)
+
+- **Aan:** bneill38@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 087 141 2165
+- **Onderwerp:** Website for Tuck Inn — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tuck Inn team,
+
+I came across your fast food business in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 199. Gurns Restaurant
+
+- **Aan:** felimgurn@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 071 985 5322
+- **Onderwerp:** Website for Gurns — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Gurns team,
+
+I came across your restaurant in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 200. Village Tea Rooms
+
+- **Aan:** fergusmcgowan@yahoo.co.uk
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 086 254 2505
+- **Onderwerp:** Website for Village Tea Rooms — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Village Tea Rooms team,
+
+I came across your tea rooms in Dromahair and noticed you don't have a website yet. That means every day, people in Dromahair search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 201. Tea Shed Glencar
+
+- **Aan:** glencarteashed@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 086 818 3270
+- **Onderwerp:** Website for Tea Shed — veyca.dev
+- **Categorie:** Cafés & horeca · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Tea Shed team,
+
+I came across your tea shed in Glencar and noticed you don't have a website yet. That means every day, people in Glencar search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Bakkerijen & zoet
+
+### 189. Clonakilty Ice Cream Parlour
+
+- **Aan:** mkeohane@live.ie
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** +353 23 883 3699
+- **Onderwerp:** Website for Clonakilty Ice Cream Parlour — veyca.dev
+- **Categorie:** Bakkerijen & zoet · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Clonakilty Ice Cream Parlour team,
+
+I came across your homemade ice cream parlour at 4 McCurtain Hill, Clonakilty and noticed you don't have a website yet. That means every day, people in Clonakilty search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+## Winkels
+
+### 188. Revel Clonakilty
+
+- **Aan:** revelclonakilty@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** +353 85 860 5050
+- **Onderwerp:** Website for Revel — veyca.dev
+- **Categorie:** Winkels · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Revel team,
+
+I came across your creative independent business at 54 McCurtain Hill, Clonakilty and noticed you don't have a website yet. That means every day, people in Clonakilty search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+### 202. Manor Fashions
+
+- **Aan:** mawn.dympna@gmail.com
+- **CC:** hello@veyca.dev
+- **Telefoon (ter info, niet gebruiken):** 087 206 0015
+- **Onderwerp:** Website for Manor Fashions — veyca.dev
+- **Categorie:** Winkels · Ierland
+- **Bron:** nieuwe zoekronde
+
+```text
+Hi Manor Fashions team,
+
+I came across your ladies clothing shop in Manorhamilton and noticed you don't have a website yet. That means every day, people in Manorhamilton search Google for what you do — and find your competitors instead of you.
+
+A professional website would let you:
+- Show your products, services and prices online, 24/7
+- Appear in Google when local customers search for you
+- Take enquiries, orders or bookings without answering the phone all day
+
+I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
+
+Can I send you a short, no-obligation proposal showing what your site could look like?
+
+Best regards,
+Rafael
+veyca.dev
+https://veyca.dev
+```
+
+---
+
+**Einde document — 234 concepten — NIETS VERSTUURD.**
