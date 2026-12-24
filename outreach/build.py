@@ -291,6 +291,9 @@ NEW_LEADS = [
     ("Sussex Mobile Massage", "sussexmobilemassage@gmail.com", "Sussex Mobile Massage", "Crawley, West Sussex", "your massage services in Pound Hill / Three Bridges, Crawley", "Schoonheid & verzorging", "UK", "07949 224128"),
     ("Heart and Sole Foot Clinic", "heartandsolefootclinic@gmail.com", "Heart and Sole Foot Clinic", "Crawley, West Sussex", "your foot care services in Crawley", "Schoonheid & verzorging", "UK", "07503 127201"),
     ("Bello Beau Beauty", "info@bellobeaubeauty.co.uk", "Bello Beau Beauty", "Crawley, West Sussex", "your beauty treatments at K2 Leisure Centre, Pease Pottage Hill, Crawley", "Kappers & schoonheid", "UK", "07971 270123"),
+
+    # --- Vijfde zoekronde: meer Crawley Online Directory (UK) ---
+    ("Diane Holman Counselling Service", "dianejaneholman@live.co.uk", "Diane Holman Counselling Service", "Billingshurst, West Sussex", "your counselling and psychotherapy services in Billingshurst", "Schoonheid & verzorging", "UK", "01403 786347"),
 ]
 
 # ---------------------------------------------------------------------------
