@@ -4,7 +4,7 @@
 Op verzoek van de gebruiker wordt hier GEEN contact via telefoon opgenomen —
 deze lijst wordt enkel bijgehouden als administratie.
 
-Totaal: **135** bedrijven
+Totaal: **134** bedrijven
 
 | # | Bedrijf | Plaats / adres | Telefoon | Type | Land |
 |---|---------|----------------|----------|------|------|
@@ -141,8 +141,7 @@ Totaal: **135** bedrijven
 | 131 | Mary Ryan Hair Salon | Croom, Co. Cork | 086 8059826 | Hair salon | Ierland |
 | 132 | Hairy Babies Dog Grooming | Croom, Co. Cork | 087 903 0188 | Dog grooming | Ierland |
 | 133 | Barry's Butchers | Croom, Co. Cork | (061) 397 261 | Butcher | Ierland |
-| 134 | Handcross Village Butchers | Handcross, West Sussex | 01444 400396 | Butcher | UK |
-| 135 | Spar in Handcross | Handcross, West Sussex | 01444 400201 | Winkel/Post Office | UK |
+| 134 | Spar in Handcross | Handcross, West Sussex | 01444 400201 | Winkel/Post Office | UK |
 
 ---
 

@@ -259,6 +259,11 @@ NEW_LEADS = [
 
     # --- Vijfde zoekronde: Myddfai, Llangadog (Wales, onderdeel van UK) ---
     ("Greyhound", "lewisandfoster@hotmail.co.uk", "Greyhound", "Myddfai, Carmarthenshire", "your bar in Myddfai", "Cafés & horeca", "UK", "07727 682295"),
+
+    # --- Vijfde zoekronde: Handcross en Crawley, West Sussex (UK) ---
+    ("Handcross Village Butchers", "info@handcrossbutchers.co.uk", "Handcross Village Butchers", "Handcross, West Sussex", "your butcher shop at High Street, Handcross (RH17 6BN)", "Winkels", "UK", "01444 400396"),
+    ("Chit Chat Français", "odilelord@hotmail.com", "Chit Chat Français", "Crawley, West Sussex", "your French conversation café for intermediate and advanced students", "Cafés & horeca", "UK", ""),
+    ("Style and Serenity", "styleandserenity@gmail.com", "Style and Serenity", "Crawley, West Sussex", "your styling and wellbeing business in Crawley", "Overig", "UK", "07824 447152 / 01293 524817"),
 ]
 
 # ---------------------------------------------------------------------------
@@ -402,7 +407,6 @@ PHONE_ONLY = [
     ("Mary Ryan Hair Salon", "Croom, Co. Cork", "086 8059826", "Hair salon", "Ierland"),
     ("Hairy Babies Dog Grooming", "Croom, Co. Cork", "087 903 0188", "Dog grooming", "Ierland"),
     ("Barry's Butchers", "Croom, Co. Cork", "(061) 397 261", "Butcher", "Ierland"),
-    ("Handcross Village Butchers", "Handcross, West Sussex", "01444 400396", "Butcher", "UK"),
     ("Spar in Handcross", "Handcross, West Sussex", "01444 400201", "Winkel/Post Office", "UK"),
 ]
 
