@@ -295,6 +295,14 @@ NEW_LEADS = [
     # --- Vijfde zoekronde: meer Crawley Online Directory (UK) ---
     ("Diane Holman Counselling Service", "dianejaneholman@live.co.uk", "Diane Holman Counselling Service", "Billingshurst, West Sussex", "your counselling and psychotherapy services in Billingshurst", "Schoonheid & verzorging", "UK", "01403 786347"),
 
+    # --- Vijfde zoekronde: Just Billingshurst (UK) ---
+    ("Time For You Horsham", "horsham@uk.timeforyou.cleaning", "Time For You Horsham", "Horsham / Billingshurst area, West Sussex", "your domestic cleaning service in the Horsham and Billingshurst area", "Trades & diensten", "UK", "01403 371565"),
+    ("Blades Hair and Beauty", "blades.hair.beauty@btconnect.com", "Blades Hair and Beauty", "Broadfield, Crawley, West Sussex", "your hair and beauty salon at 36 Broadfield Barton, Crawley (RH11 9BA)", "Kappers & schoonheid", "UK", "01293 523473"),
+    ("Jade's Chemist", "jsp58uk@aol.com", "Jade's Chemist", "Northgate, Crawley, West Sussex", "your pharmacy at 19 The Parade, Northgate, Crawley (RH10 8DT)", "Winkels", "UK", "01293 526994"),
+    ("Lethal Auto Design", "lethalad@hotmail.com", "Lethal Auto Design", "Broadfield, Crawley, West Sussex", "your auto body and customisation shop at 3 Pelham Place, Broadfield, Crawley (RH11 9SH)", "Trades & diensten", "UK", "01293 427407 / 01293 427408"),
+    ("Man and Van Crawley Services", "manandvancrawley@hotmail.com", "Man and Van Crawley Services", "Crawley, West Sussex", "your removals, clearance and cleaning services at 8 Titmus Drive, Crawley (RH10 5EU)", "Trades & diensten", "UK", "07376 969138"),
+    ("Clean Cut Gardening Services", "clean.cut1995@hotmail.co.uk", "Clean Cut Gardening Services", "Pease Pottage / Crawley, West Sussex", "your gardening and landscaping services in the Crawley area", "Trades & diensten", "UK", "07850 526114 / 01293 532544"),
+
     # --- Vijfde zoekronde: muziekleren (Tring Together directory, UK) ---
     ("Stella Woodman", "Stella.woodman@btinternet.com", "Stella Woodman", "Tring, Hertfordshire", "your singing teacher services in Tring", "Overig", "UK", "07718788120"),
     ("Jane Glover", "jane_glover@rocketmail.com", "Jane Glover", "Tring, Hertfordshire", "your piano teacher services in Tring", "Overig", "UK", ""),
@@ -590,6 +598,7 @@ def build():
             for l in items:
                 lines.append(f"### {l['nr']}. {l['naam']}")
                 lines.append("")
+                lines.append(f"- **Van:** {FROM}")
                 lines.append(f"- **Aan:** {l['email']}")
                 lines.append(f"- **CC:** {CC}")
                 if l.get("telefoon"):
