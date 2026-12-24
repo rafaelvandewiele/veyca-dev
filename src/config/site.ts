@@ -333,9 +333,9 @@ export const contact = {
   email: "hello@veyca.dev",
   phone: "+32 456 53 87 60",
   location: "Remote — worldwide",
-  // Form endpoint: use mailto: link since static export doesn't support API routes
-  formEndpoint: "mailto:hello@veyca.dev?subject=New%20contact%20form%20submission&body=Name:%20%7C%20Email:%20%7C%20Message:%20%7C",
-  enabled: false, // Disabled — static export can't handle API routes. Use mailto instead.
+  // Form endpoint: Cloudflare Worker at dayfive.veyca.dev/api/contact sends via Resend API
+  formEndpoint: "https://dayfive.veyca.dev/api/contact",
+  enabled: true,
   headline: "Have a project in mind?",
   description: "Let's build something worth talking about.",
   ctaLabel: "Get in touch",

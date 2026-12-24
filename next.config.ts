@@ -8,9 +8,7 @@ import type { NextConfig } from "next";
 // For local development with API routes, remove the `output` line.
 // ============================================================================
 const nextConfig: NextConfig = {
-  // output: "export",  // Commented out to enable API routes on Vercel/other platforms
-  // But for Cloudflare Pages, we keep the default config and use
-  // Cloudflare Workers for API functionality.
+  output: "export",
 
   // next/image's default optimizer needs a server, which static export
   // doesn't have. Images are pre-optimized as files instead (see README).

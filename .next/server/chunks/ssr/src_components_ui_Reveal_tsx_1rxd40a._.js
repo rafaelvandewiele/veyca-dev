@@ -1,3 +1,0 @@
-module.exports=[659,a=>{"use strict";var b=a.i(87924),c=a.i(46271);a.s(["Reveal",0,function({children:a,delay:d=0,className:e,as:f="div"}){let g=c.motion[f];return(0,b.jsx)(g,{initial:{opacity:0,y:16},whileInView:{opacity:1,y:0},viewport:{once:!0,margin:"-80px"},transition:{duration:.6,delay:d,ease:[.22,1,.36,1]},className:e,children:a})}])}];
-
-//# sourceMappingURL=src_components_ui_Reveal_tsx_1rxd40a._.js.map

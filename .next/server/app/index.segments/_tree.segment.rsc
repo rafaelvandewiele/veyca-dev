@@ -1,3 +1,0 @@
-:HL["/_next/static/chunks/11ga7do-rqpzv.css","style"]
-:HC["/",""]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"RwD5z_aZZjb_f9O3Vk6Tl"}
