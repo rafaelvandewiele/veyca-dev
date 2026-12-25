@@ -48,7 +48,12 @@ export function ContactForm() {
       const res = await fetch(contact.formEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({
+          ...form,
+          // Compat: the Day Five worker expects business/budget; Pages function expects company/projectType.
+          business: form.company,
+          budget: form.projectType,
+        }),
       });
       if (!res.ok) throw new Error("Request failed");
       setStatus("success");

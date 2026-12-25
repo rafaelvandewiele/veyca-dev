@@ -13,7 +13,9 @@ export async function onRequestPost(context: any) {
   try {
     const body = (await context.request.json()) as FormData;
 
-    const { name, email, company, projectType, message } = body;
+    const { name, email, company, projectType, message } = body as any;
+    const business = (body as any).business || company;
+    const budget = (body as any).budget || projectType;
 
     // Validate required fields
     if (!name || !email || !message) {
@@ -53,10 +55,10 @@ export async function onRequestPost(context: any) {
       },
       body: JSON.stringify({
         from: contactFrom,
-        to: contactTo,
-        subject: `New contact form submission from ${name}`,
+        to: [contactTo],
+        subject: `New contact form submission from ${name}${business ? ` - ${business}` : ""}`,
         reply_to: email,
-        text: `Message from ${name} (${email})${company ? `\nCompany: ${company}` : ""}\n\n${message}`,
+        text: `Name: ${name}\nEmail: ${email}${business ? `\nCompany/Business: ${business}` : ""}${budget ? `\nProject type/Budget: ${budget}` : ""}\n\nMessage:\n${message}`,
       }),
     });
 
