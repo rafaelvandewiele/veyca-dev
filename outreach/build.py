@@ -28,6 +28,22 @@ ALREADY_VERSEND = {
     "sandraleem88@gmail.com",
     "deniselouisehair@gmail.com",
     "collywestoncommunityshop@gmail.com",
+    # Verzonden 2026-12-25 (eerste TOP15 batch)
+    "cleancutcanines@gmail.com",
+    "nashlandscaping@hotmail.co.uk",
+    "lethalad@hotmail.com",
+    "info@handcrossbutchers.co.uk",
+    "clean.cut1995@hotmail.co.uk",
+    "manandvancrawley@hotmail.com",
+    "blades.hair.beauty@btconnect.com",
+    "amysnails@hotmail.co.uk",
+    "luxbeautyclinic@icloud.com",
+    "seanmachillicuddy@hotmail.com",
+    "marclandscapes@hotmail.com",
+    "leezaf9029@gmail.com",
+    "mobiledoggroomercork@gmail.com",
+    "mirrorfinishprovaleting@gmail.com",
+    "dfowlercounselling@hotmail.com",
 }
 CC = "hello@veyca.dev"
 

@@ -259,58 +259,43 @@ nr,naam,email,onderwerp,categorie,land,telefoon,bron,status
 258,Riverbank,johnkelly17@live.ie,Website for Riverbank — veyca.dev,Cafés & horeca,Ierland,071 916 4934,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
 259,Manorhamilton Mart,mhls@eircom.net,Website for Manorhamilton Mart — veyca.dev,Winkels,Ierland,087 239 5189,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
 260,Greyhound,lewisandfoster@hotmail.co.uk,Website for Greyhound — veyca.dev,Cafés & horeca,UK,07727 682295,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-261,Handcross Village Butchers,info@handcrossbutchers.co.uk,Website for Handcross Village Butchers — veyca.dev,Winkels,UK,01444 400396,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-262,Chit Chat Français,odilelord@hotmail.com,Website for Chit Chat Français — veyca.dev,Cafés & horeca,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-263,Style and Serenity,styleandserenity@gmail.com,Website for Style and Serenity — veyca.dev,Overig,UK,07824 447152 / 01293 524817,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-264,Nash Landscaping,nashlandscaping@hotmail.co.uk,Website for Nash Landscaping — veyca.dev,Trades & diensten,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-265,Cuti-Calls,michelle.brackpool@live.com,Website for Cuti-Calls — veyca.dev,Overig,UK,01293 883650 / 07717 311019,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-266,Crombie and Sadler,crombieandsadler@googlemail.com,Website for Crombie and Sadler — veyca.dev,Overig,UK,01293 527206,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-267,Clean Cut Canines,cleancutcanines@gmail.com,Website for Clean Cut Canines — veyca.dev,Schoonheid & verzorging,UK,07583 410068,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-268,The Will Writing Group,kelly@willwritinggroup.co.uk,Website for The Will Writing Group — veyca.dev,Overig,UK,0845 3270715,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-269,T R Decorating,tony.rothwell@live.co.uk,Website for T R Decorating — veyca.dev,Trades & diensten,UK,07413 575577 / 01293 971391,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-270,SPW Wealth Protection Services,spwwealthprotection@gmail.com,Website for SPW Wealth Protection Services — veyca.dev,Overig,UK,07986 324316,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-271,Georgielocks Irish Dance Shop,carrie@georgielocksirishdanceshop.com,Website for Georgielocks Irish Dance Shop — veyca.dev,Overig,UK,01293 552109,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-272,O'Brien School of Irish Dancing,obrien_irishdancing@hotmail.co.uk,Website for O'Brien School of Irish Dancing — veyca.dev,Overig,UK,07793 444770,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-273,Jackie Ray Automatic Driving Lessons,jackie.ray@btinternet.com,Website for Jackie Ray Automatic Driving Lessons — veyca.dev,Overig,UK,07876 807775,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-274,Graham West Driver Training,grahamrwest@outlook.com,Website for Graham West Driver Training — veyca.dev,Overig,UK,07511 958834,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-275,Total Clearance,waynebeale@ymail.com,Website for Total Clearance — veyca.dev,Overig,UK,07951 700345,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-276,Lux Beauty Clinic,luxbeautyclinic@icloud.com,Website for Lux Beauty Clinic — veyca.dev,Kappers & schoonheid,UK,07470 218345,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-277,Niki Headlam,headlamfamily@mac.com,Website for Niki Headlam — veyca.dev,Schoonheid & verzorging,UK,07976 308 795,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-278,Ewan Clayton,ewanclayton@btinternet.com,Website for Ewan Clayton — veyca.dev,Schoonheid & verzorging,UK,+44 (0)1273 321 465,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-279,Donna Fowler Counselling and Psychotherapy,dfowlercounselling@hotmail.com,Website for Donna Fowler Counselling and Psychotherapy — veyca.dev,Schoonheid & verzorging,UK,07724 875 596,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-280,Sussex Mobile Massage,sussexmobilemassage@gmail.com,Website for Sussex Mobile Massage — veyca.dev,Schoonheid & verzorging,UK,07949 224128,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-281,Heart and Sole Foot Clinic,heartandsolefootclinic@gmail.com,Website for Heart and Sole Foot Clinic — veyca.dev,Schoonheid & verzorging,UK,07503 127201,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-282,Bello Beau Beauty,info@bellobeaubeauty.co.uk,Website for Bello Beau Beauty — veyca.dev,Kappers & schoonheid,UK,07971 270123,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-283,Diane Holman Counselling Service,dianejaneholman@live.co.uk,Website for Diane Holman Counselling Service — veyca.dev,Schoonheid & verzorging,UK,01403 786347,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-284,Time For You Horsham,horsham@uk.timeforyou.cleaning,Website for Time For You Horsham — veyca.dev,Trades & diensten,UK,01403 371565,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-285,Blades Hair and Beauty,blades.hair.beauty@btconnect.com,Website for Blades Hair and Beauty — veyca.dev,Kappers & schoonheid,UK,01293 523473,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-286,Jade's Chemist,jsp58uk@aol.com,Website for Jade's Chemist — veyca.dev,Winkels,UK,01293 526994,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-287,Lethal Auto Design,lethalad@hotmail.com,Website for Lethal Auto Design — veyca.dev,Trades & diensten,UK,01293 427407 / 01293 427408,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-288,Man and Van Crawley Services,manandvancrawley@hotmail.com,Website for Man and Van Crawley Services — veyca.dev,Trades & diensten,UK,07376 969138,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-289,Clean Cut Gardening Services,clean.cut1995@hotmail.co.uk,Website for Clean Cut Gardening Services — veyca.dev,Trades & diensten,UK,07850 526114 / 01293 532544,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-290,Amy's Nails Crawley,amysnails@hotmail.co.uk,Website for Amy's Nails Crawley — veyca.dev,Schoonheid & verzorging,UK,07889 718358,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-291,Caroline Diviney Mobile Hair,cdsmobilehairdressing@gmail.com,Website for Caroline Diviney Mobile Hair — veyca.dev,Kappers & schoonheid,Ierland,(085)1586391,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-292,Hair From Home - Denise Mooney,denisemooney90@gmail.com,Website for Hair From Home - Denise Mooney — veyca.dev,Kappers & schoonheid,Ierland,+353 87 784 3241,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-293,Kingdom Gardening,seanmachillicuddy@hotmail.com,Website for Kingdom Gardening — veyca.dev,Trades & diensten,Ierland,(087)4642180,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-294,Moran Gerard,gerardmoran100@gmail.com,Website for Moran Gerard — veyca.dev,Trades & diensten,Ierland,(086)6022626,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-295,Marc Landscapes,marclandscapes@hotmail.com,Website for Marc Landscapes — veyca.dev,Trades & diensten,Ierland,(086)3803968,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-296,Pampered Paws Mobile Dog Grooming by Leeza,leezaf9029@gmail.com,Website for Pampered Paws Mobile Dog Grooming by Leeza — veyca.dev,Schoonheid & verzorging,Ierland,(086) 366 5102,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-297,Mobile Dog Grooming Cork,mobiledoggroomercork@gmail.com,Website for Mobile Dog Grooming Cork — veyca.dev,Schoonheid & verzorging,Ierland,(087)9641115,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-298,Style4Paws,s4pgrooming@gmail.com,Website for Style4Paws — veyca.dev,Schoonheid & verzorging,Ierland,(089) 940 534 9,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-299,Mirror Finish Mobile Car Valeting,mirrorfinishprovaleting@gmail.com,Website for Mirror Finish Mobile Car Valeting — veyca.dev,Trades & diensten,UK,+44 7858 240090,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-300,MJM Professional Car Valeting,mjmprofessionalcarvaleting@duck.com,Website for MJM Professional Car Valeting — veyca.dev,Trades & diensten,UK,+44 7904 622862,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-301,AB Mobile Valeting & Detailing,abmobilevaleting@gmail.com,Website for AB Mobile Valeting & Detailing — veyca.dev,Trades & diensten,UK,+44 7874 297648,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-302,Monkman Mobile Valeting,monkmanvaleting@gmail.com,Website for Monkman Mobile Valeting — veyca.dev,Trades & diensten,UK,+44 7493 849681,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-303,Stella Woodman,Stella.woodman@btinternet.com,Website for Stella Woodman — veyca.dev,Overig,UK,07718788120,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-304,Jane Glover,jane_glover@rocketmail.com,Website for Jane Glover — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-305,Lesley Vincent,lesley_vincent@yahoo.com,Website for Lesley Vincent — veyca.dev,Overig,UK,07931927750,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-306,Penny Harrison,penny.harrison@waitrose.com,Website for Penny Harrison — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-307,Helen Godbolt,helengodbolt@hotmail.com,Website for Helen Godbolt — veyca.dev,Overig,UK,07947 007976,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-308,Sarah James,sarahjameswoodwind@hotmail.com,Website for Sarah James — veyca.dev,Overig,UK,07941 666790,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-309,Patrick Garrett,g.wgarrett3@ntworld.com,Website for Patrick Garrett — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-310,Jo Eccles,jo.eccles1@btinternet.com,Website for Jo Eccles — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-311,Penny Bradshaw,pennyabradshaw@googlemail.com,Website for Penny Bradshaw — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
-312,Gillian Brightwell,Gillianbrightwell@gmail.com,Website for Gillian Brightwell — veyca.dev,Overig,UK,07759 323262,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+261,Chit Chat Français,odilelord@hotmail.com,Website for Chit Chat Français — veyca.dev,Cafés & horeca,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+262,Style and Serenity,styleandserenity@gmail.com,Website for Style and Serenity — veyca.dev,Overig,UK,07824 447152 / 01293 524817,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+263,Cuti-Calls,michelle.brackpool@live.com,Website for Cuti-Calls — veyca.dev,Overig,UK,01293 883650 / 07717 311019,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+264,Crombie and Sadler,crombieandsadler@googlemail.com,Website for Crombie and Sadler — veyca.dev,Overig,UK,01293 527206,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+265,The Will Writing Group,kelly@willwritinggroup.co.uk,Website for The Will Writing Group — veyca.dev,Overig,UK,0845 3270715,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+266,T R Decorating,tony.rothwell@live.co.uk,Website for T R Decorating — veyca.dev,Trades & diensten,UK,07413 575577 / 01293 971391,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+267,SPW Wealth Protection Services,spwwealthprotection@gmail.com,Website for SPW Wealth Protection Services — veyca.dev,Overig,UK,07986 324316,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+268,Georgielocks Irish Dance Shop,carrie@georgielocksirishdanceshop.com,Website for Georgielocks Irish Dance Shop — veyca.dev,Overig,UK,01293 552109,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+269,O'Brien School of Irish Dancing,obrien_irishdancing@hotmail.co.uk,Website for O'Brien School of Irish Dancing — veyca.dev,Overig,UK,07793 444770,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+270,Jackie Ray Automatic Driving Lessons,jackie.ray@btinternet.com,Website for Jackie Ray Automatic Driving Lessons — veyca.dev,Overig,UK,07876 807775,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+271,Graham West Driver Training,grahamrwest@outlook.com,Website for Graham West Driver Training — veyca.dev,Overig,UK,07511 958834,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+272,Total Clearance,waynebeale@ymail.com,Website for Total Clearance — veyca.dev,Overig,UK,07951 700345,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+273,Niki Headlam,headlamfamily@mac.com,Website for Niki Headlam — veyca.dev,Schoonheid & verzorging,UK,07976 308 795,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+274,Ewan Clayton,ewanclayton@btinternet.com,Website for Ewan Clayton — veyca.dev,Schoonheid & verzorging,UK,+44 (0)1273 321 465,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+275,Sussex Mobile Massage,sussexmobilemassage@gmail.com,Website for Sussex Mobile Massage — veyca.dev,Schoonheid & verzorging,UK,07949 224128,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+276,Heart and Sole Foot Clinic,heartandsolefootclinic@gmail.com,Website for Heart and Sole Foot Clinic — veyca.dev,Schoonheid & verzorging,UK,07503 127201,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+277,Bello Beau Beauty,info@bellobeaubeauty.co.uk,Website for Bello Beau Beauty — veyca.dev,Kappers & schoonheid,UK,07971 270123,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+278,Diane Holman Counselling Service,dianejaneholman@live.co.uk,Website for Diane Holman Counselling Service — veyca.dev,Schoonheid & verzorging,UK,01403 786347,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+279,Time For You Horsham,horsham@uk.timeforyou.cleaning,Website for Time For You Horsham — veyca.dev,Trades & diensten,UK,01403 371565,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+280,Jade's Chemist,jsp58uk@aol.com,Website for Jade's Chemist — veyca.dev,Winkels,UK,01293 526994,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+281,Caroline Diviney Mobile Hair,cdsmobilehairdressing@gmail.com,Website for Caroline Diviney Mobile Hair — veyca.dev,Kappers & schoonheid,Ierland,(085)1586391,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+282,Hair From Home - Denise Mooney,denisemooney90@gmail.com,Website for Hair From Home - Denise Mooney — veyca.dev,Kappers & schoonheid,Ierland,+353 87 784 3241,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+283,Moran Gerard,gerardmoran100@gmail.com,Website for Moran Gerard — veyca.dev,Trades & diensten,Ierland,(086)6022626,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+284,Style4Paws,s4pgrooming@gmail.com,Website for Style4Paws — veyca.dev,Schoonheid & verzorging,Ierland,(089) 940 534 9,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+285,MJM Professional Car Valeting,mjmprofessionalcarvaleting@duck.com,Website for MJM Professional Car Valeting — veyca.dev,Trades & diensten,UK,+44 7904 622862,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+286,AB Mobile Valeting & Detailing,abmobilevaleting@gmail.com,Website for AB Mobile Valeting & Detailing — veyca.dev,Trades & diensten,UK,+44 7874 297648,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+287,Monkman Mobile Valeting,monkmanvaleting@gmail.com,Website for Monkman Mobile Valeting — veyca.dev,Trades & diensten,UK,+44 7493 849681,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+288,Stella Woodman,Stella.woodman@btinternet.com,Website for Stella Woodman — veyca.dev,Overig,UK,07718788120,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+289,Jane Glover,jane_glover@rocketmail.com,Website for Jane Glover — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+290,Lesley Vincent,lesley_vincent@yahoo.com,Website for Lesley Vincent — veyca.dev,Overig,UK,07931927750,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+291,Penny Harrison,penny.harrison@waitrose.com,Website for Penny Harrison — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+292,Helen Godbolt,helengodbolt@hotmail.com,Website for Helen Godbolt — veyca.dev,Overig,UK,07947 007976,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+293,Sarah James,sarahjameswoodwind@hotmail.com,Website for Sarah James — veyca.dev,Overig,UK,07941 666790,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+294,Patrick Garrett,g.wgarrett3@ntworld.com,Website for Patrick Garrett — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+295,Jo Eccles,jo.eccles1@btinternet.com,Website for Jo Eccles — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+296,Penny Bradshaw,pennyabradshaw@googlemail.com,Website for Penny Bradshaw — veyca.dev,Overig,UK,,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
+297,Gillian Brightwell,Gillianbrightwell@gmail.com,Website for Gillian Brightwell — veyca.dev,Overig,UK,07759 323262,nieuwe zoekronde,CONCEPT - NIET VERSTUURD
 ,L'Atelier de Frédéric.H,,,Kapper,België,+32 2 520 78 40,alleen telefoon,GEEN EMAIL - NIET CONTACTEREN
 ,Coiffure Nizar Kapsalon,,,Kapper,België,+32 487 27 66 67,alleen telefoon,GEEN EMAIL - NIET CONTACTEREN
 ,Coiffure Tetik,,,Kapper,België,+32 487 18 59 01,alleen telefoon,GEEN EMAIL - NIET CONTACTEREN

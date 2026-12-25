@@ -6,7 +6,7 @@
 - CC (elke mail): `hello@veyca.dev`
 - Taal: Engels (UK + Ierland)
 - Formaat: normale tekst, geen HTML, geen opmaak
-- Aantal concepten: **312**
+- Aantal concepten: **297**
 - Bedrijven zonder e-mail (alleen telefoon): **134** → zie `ALLEEN_TELEFOON.md`
 
 ## Verkoopstructuur (elke mail)
@@ -20,24 +20,24 @@
 
 ## Inhoudsopgave
 
-### UK (274)
+### UK (263)
 
-- **Kappers & schoonheid** (35): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 9. Goode Care & Aesthetics, 10. Beauty By Loretta, 11. Nailed it by Esther, 133. Goldilox Hair Salon, 134. Jade Jones Hairstylists, 135. Lasting Impressions, 136. Ace of Blades, 137. Aesthetics Beauty by Martina Mackay, 138. Alanna's Beauty Houz, 140. Belle Marie, 141. Cushty Cut Barber, 142. Dainty Doll Beauty Studio, 143. Grade A Barbers, 144. Inverurie Nails & Spa, 145. Jolie Nails & Spa, 146. Kasa Hair Studio, 147. Loxx + Toxx, 148. Nail Avenue, 149. Paula Garrow Beauty, 150. RM Hair Studio, 151. The Hair Bothy, 152. GLOW BEAUTY, 204. Kreations Hair Salon, 246. Tangled – Hair by Laura, 276. Lux Beauty Clinic, 282. Bello Beau Beauty, 285. Blades Hair and Beauty
-- **Cafés & horeca** (40): 13. Hopeman Sands Café/Takeaway, 14. The Chippy, 21. The Happy Bap, 22. Herbies Cafe, 25. The Lyric Café and Takeaway, 26. Doreen's Cafe, 27. By The Quayside, 28. Smallsticks Café, 29. Fat Ted's Streat Food, 30. The Old Rock Shop Bistro, 31. Madeleines of Aylsham, 32. Holt Fish Bar, 33. The Galley Cafe & Deli, 34. Dave's Fish Bar & Restaurant, 96. The Village Cafe, 97. The Tic Tocory, 99. Braemou Inn, 100. The Duffus Inn, 101. The Station Hotel, 104. The Sandwich Bar, 105. Leo's Café Bar and Bistro, 107. Great Whyte Cafe, 108. Farmer's Coffee Shop, 124. Caffi Banc, 126. Middle House Kitchen & Deli, 129. The Nomadic Kitchen, 176. Val Kirkham & Alison Coe (Catering4Parwich), 202. Kings Cafe Shipdham, 203. Greyhound Inn Hickling, 213. Bijou by the Sea, 232. New Plough, 233. Plough, 234. Carpenters Arms, 235. Grapes Inn, 236. Swan Hotel, 237. Manvers Arms, 238. Six Bells, 239. Windmill, 260. Greyhound, 262. Chit Chat Français
+- **Kappers & schoonheid** (33): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 9. Goode Care & Aesthetics, 10. Beauty By Loretta, 11. Nailed it by Esther, 133. Goldilox Hair Salon, 134. Jade Jones Hairstylists, 135. Lasting Impressions, 136. Ace of Blades, 137. Aesthetics Beauty by Martina Mackay, 138. Alanna's Beauty Houz, 140. Belle Marie, 141. Cushty Cut Barber, 142. Dainty Doll Beauty Studio, 143. Grade A Barbers, 144. Inverurie Nails & Spa, 145. Jolie Nails & Spa, 146. Kasa Hair Studio, 147. Loxx + Toxx, 148. Nail Avenue, 149. Paula Garrow Beauty, 150. RM Hair Studio, 151. The Hair Bothy, 152. GLOW BEAUTY, 204. Kreations Hair Salon, 246. Tangled – Hair by Laura, 277. Bello Beau Beauty
+- **Cafés & horeca** (40): 13. Hopeman Sands Café/Takeaway, 14. The Chippy, 21. The Happy Bap, 22. Herbies Cafe, 25. The Lyric Café and Takeaway, 26. Doreen's Cafe, 27. By The Quayside, 28. Smallsticks Café, 29. Fat Ted's Streat Food, 30. The Old Rock Shop Bistro, 31. Madeleines of Aylsham, 32. Holt Fish Bar, 33. The Galley Cafe & Deli, 34. Dave's Fish Bar & Restaurant, 96. The Village Cafe, 97. The Tic Tocory, 99. Braemou Inn, 100. The Duffus Inn, 101. The Station Hotel, 104. The Sandwich Bar, 105. Leo's Café Bar and Bistro, 107. Great Whyte Cafe, 108. Farmer's Coffee Shop, 124. Caffi Banc, 126. Middle House Kitchen & Deli, 129. The Nomadic Kitchen, 176. Val Kirkham & Alison Coe (Catering4Parwich), 202. Kings Cafe Shipdham, 203. Greyhound Inn Hickling, 213. Bijou by the Sea, 232. New Plough, 233. Plough, 234. Carpenters Arms, 235. Grapes Inn, 236. Swan Hotel, 237. Manvers Arms, 238. Six Bells, 239. Windmill, 260. Greyhound, 261. Chit Chat Français
 - **Bakkerijen & zoet** (13): 15. Stew 'n' Drew's Ice Cream, 19. Dawnies Sweetie Cone Treats, 20. Mellyn Bakes, 91. Laura's Kitchen, 106. Loades of Cakes, 109. Windmill Bakery, 119. Tutti Frutti, 127. Bliss Cakes by Hannah, 130. Good for a Pud, 131. Lisa @thecakecreator_, 205. Kelly's Sweet Treats, 216. Unique Sweets, 240. Amy's Sweet Shop
-- **Winkels** (50): 16. The Harbour (Arts, Crafts and Gallery), 17. W. Reid Butchers, 18. Harbours Blooms, 23. Harvest Wholefoods, 24. Weaver Potatoes, 95. Mark Harman Antiques, 98. Cottage Store & Post Office, 102. Costcutter Hopeman, 103. Hopeman Post Office Stores, 110. The Little Fenland Eco Shop, 111. Wades Hardware Store, 112. 7 Days Convenience Store, 113. Harlequin Party Shop, 114. Adorn Boutique, 115. Best Wishes Cards and Gifts, 116. Edwards of Upwood Farm Shop, 118. Pet Havens, 120. Sinclair Cycles Loch Leven, 121. Marian's of Perth, 122. McCash's Country Store, 123. The Card Gallery, 125. Cemaes Village Venture, 128. Whites Gardens, 139. Aleca Style Collective, 166. Peter H Gammons Home Furnishing, 211. Thurston Butchers, 212. Petrichorcharms, 214. Craftworkshop Sedbergh, 215. The Meat Hook, 217. Carol Craig Wooden Toys, 218. Gorse & Hare, 219. Cresswell Candles and Melts, 220. Solway Scents, 221. White Hare Crafts, 222. Dumfries Farmers' Market, 223. S. Waind & Sons Ltd, 224. Home Decorating Centre, 225. Palfrey & Hall, 226. Robbins Flowers, 227. A. Teasdale Family Butchers, 228. J G Jones Butchers, 229. Fruit Fayre, 230. Iboski African Shop, 231. Makola and Beyond Ltd, 241. Penney's Flowers & Craft Centre, 242. Mindful Atelier, 243. Miss Madeleines Giftware Emporium, 244. Hindon Village Stores, 261. Handcross Village Butchers, 286. Jade's Chemist
-- **Schoonheid & verzorging** (12): 12. Jana Twinney Mobile Foot Clinic, 117. Fallen Moon Tattoo Shop, 153. Sue Quinton Earwax Removal & Foot Clinic, 209. Sole Care Mobile Foot Service, 267. Clean Cut Canines, 277. Niki Headlam, 278. Ewan Clayton, 279. Donna Fowler Counselling and Psychotherapy, 280. Sussex Mobile Massage, 281. Heart and Sole Foot Clinic, 283. Diane Holman Counselling Service, 290. Amy's Nails Crawley
-- **Trades & diensten** (104): 35. D.A.C. Heating Ltd, 36. Peter Hodges Kitchen Fitter, 37. L Burt Plumbing Services, 38. R2 Electrical, 39. Nera Electrical Services, 40. Pure Electric Solutions, 41. Frome Heating and Plumbing, 42. J L Knight & Son Ltd, 43. Chris Seviour Building Services, 44. CMP Complete Ltd, 45. Mark Crabbe Carpentry, 46. David Taylor Electrical Services Limited, 47. City Bright Electrics, 48. Rob Cassettari (North Hinksey Construction), 49. Leo Eastley (Cabinet Maker/Carpenter), 50. Jonathan Everett (Lockwood Carpentry), 51. Carlos Pereira (Carpenter), 52. Rory Whelehan (Gardener), 53. Dan Driscoll, 54. Jimi the Handyman, 55. Michael Keane, 56. Thomas Trayhorn, 57. Dale Pallett Helping Hand, 58. Joe the Handyman, 59. Gareth Noyes Painter & Decorator, 60. Paul Bonner (Plumbing and Heating), 61. Colin Conti (Carpenter & Joiner), 62. Joe Grice (Property Maintenance), 63. KFZM Electrical, 64. MGA Electrical, 65. Moray Coast Window Cleaning, 66. N King Joinery, 67. Brodie Decoration, 68. Bruce Stewart Builders, 69. Jim Moore (Building & Joinery), 70. Antony Bates Flooring, 71. Gibsons Electrical, 72. Smithson Carpentry Services Ltd, 73. AJW Carpentry, 74. Bradburn Joinery, 75. Roberts Carpentry, 76. Seymour Carpentry & Property Services, 77. DC Electrical Contractors Ltd, 78. GDM Electrical, 79. Howse Electrical, 80. Simon Frankum, 81. Dale Hudd, 82. N&M Builders, 83. Steve Wood, 84. Gary See (Electrical), 85. Geoff Bowman (Handyman), 86. J.A. Electrical, 87. SPH Gardening Services, 88. Andrew Whitaker (Painter & Decorator), 89. Oven Maid, 90. Tony Holloway (Decorator), 92. J.Harvey Gardens & Stonework, 93. Keeping Klean (Window Cleaning), 94. Kaye Sowden (Family Tree Research), 132. Culworth Garage, 154. SC Garden Care, 155. Thirteen Hammers, 156. Tullochs of Cummingston, 157. Sandy Lane Motor Services, 158. Dan's Garden Services, 159. Callowhill Traditional Windows, 160. Ben Anthony Welding and Fabrication, 161. Bishop's Castle Building Supplies, 162. Furniture from the Oaks, 163. Norman Jones Domestic Appliances, 164. Ramsey Motors, 165. Ramsey Self Store, 167. Steve Breed Motor Engineers, 168. G Tinkler Ltd, 169. Christopher Pring, 170. LX Electrical, 171. Mayfield Locks and Carpentry, 172. The Plumber (Mayfield), 173. Jules Jones Plumbing, 174. A & J Builders, 175. P Beaney Property Services, 177. Delia Pegg (Dog Walking & Florist), 178. M Mumford Electrical Ltd, 179. Wingrave Garage, 180. Graham Blease, 181. Mark Bowman, 182. Adrian Bystra, 183. Painted Earth, 184. L J Waring, 206. Cornish Mole Control, 207. Mel Ensor Plumbing & Heating, 208. Hamwell Builders, 210. Kay Luck Psychotherapy, 245. Blades and Spades, 264. Nash Landscaping, 269. T R Decorating, 284. Time For You Horsham, 287. Lethal Auto Design, 288. Man and Van Crawley Services, 289. Clean Cut Gardening Services, 299. Mirror Finish Mobile Car Valeting, 300. MJM Professional Car Valeting, 301. AB Mobile Valeting & Detailing, 302. Monkman Mobile Valeting
-- **Overig** (20): 263. Style and Serenity, 265. Cuti-Calls, 266. Crombie and Sadler, 268. The Will Writing Group, 270. SPW Wealth Protection Services, 271. Georgielocks Irish Dance Shop, 272. O'Brien School of Irish Dancing, 273. Jackie Ray Automatic Driving Lessons, 274. Graham West Driver Training, 275. Total Clearance, 303. Stella Woodman, 304. Jane Glover, 305. Lesley Vincent, 306. Penny Harrison, 307. Helen Godbolt, 308. Sarah James, 309. Patrick Garrett, 310. Jo Eccles, 311. Penny Bradshaw, 312. Gillian Brightwell
+- **Winkels** (49): 16. The Harbour (Arts, Crafts and Gallery), 17. W. Reid Butchers, 18. Harbours Blooms, 23. Harvest Wholefoods, 24. Weaver Potatoes, 95. Mark Harman Antiques, 98. Cottage Store & Post Office, 102. Costcutter Hopeman, 103. Hopeman Post Office Stores, 110. The Little Fenland Eco Shop, 111. Wades Hardware Store, 112. 7 Days Convenience Store, 113. Harlequin Party Shop, 114. Adorn Boutique, 115. Best Wishes Cards and Gifts, 116. Edwards of Upwood Farm Shop, 118. Pet Havens, 120. Sinclair Cycles Loch Leven, 121. Marian's of Perth, 122. McCash's Country Store, 123. The Card Gallery, 125. Cemaes Village Venture, 128. Whites Gardens, 139. Aleca Style Collective, 166. Peter H Gammons Home Furnishing, 211. Thurston Butchers, 212. Petrichorcharms, 214. Craftworkshop Sedbergh, 215. The Meat Hook, 217. Carol Craig Wooden Toys, 218. Gorse & Hare, 219. Cresswell Candles and Melts, 220. Solway Scents, 221. White Hare Crafts, 222. Dumfries Farmers' Market, 223. S. Waind & Sons Ltd, 224. Home Decorating Centre, 225. Palfrey & Hall, 226. Robbins Flowers, 227. A. Teasdale Family Butchers, 228. J G Jones Butchers, 229. Fruit Fayre, 230. Iboski African Shop, 231. Makola and Beyond Ltd, 241. Penney's Flowers & Craft Centre, 242. Mindful Atelier, 243. Miss Madeleines Giftware Emporium, 244. Hindon Village Stores, 280. Jade's Chemist
+- **Schoonheid & verzorging** (9): 12. Jana Twinney Mobile Foot Clinic, 117. Fallen Moon Tattoo Shop, 153. Sue Quinton Earwax Removal & Foot Clinic, 209. Sole Care Mobile Foot Service, 273. Niki Headlam, 274. Ewan Clayton, 275. Sussex Mobile Massage, 276. Heart and Sole Foot Clinic, 278. Diane Holman Counselling Service
+- **Trades & diensten** (99): 35. D.A.C. Heating Ltd, 36. Peter Hodges Kitchen Fitter, 37. L Burt Plumbing Services, 38. R2 Electrical, 39. Nera Electrical Services, 40. Pure Electric Solutions, 41. Frome Heating and Plumbing, 42. J L Knight & Son Ltd, 43. Chris Seviour Building Services, 44. CMP Complete Ltd, 45. Mark Crabbe Carpentry, 46. David Taylor Electrical Services Limited, 47. City Bright Electrics, 48. Rob Cassettari (North Hinksey Construction), 49. Leo Eastley (Cabinet Maker/Carpenter), 50. Jonathan Everett (Lockwood Carpentry), 51. Carlos Pereira (Carpenter), 52. Rory Whelehan (Gardener), 53. Dan Driscoll, 54. Jimi the Handyman, 55. Michael Keane, 56. Thomas Trayhorn, 57. Dale Pallett Helping Hand, 58. Joe the Handyman, 59. Gareth Noyes Painter & Decorator, 60. Paul Bonner (Plumbing and Heating), 61. Colin Conti (Carpenter & Joiner), 62. Joe Grice (Property Maintenance), 63. KFZM Electrical, 64. MGA Electrical, 65. Moray Coast Window Cleaning, 66. N King Joinery, 67. Brodie Decoration, 68. Bruce Stewart Builders, 69. Jim Moore (Building & Joinery), 70. Antony Bates Flooring, 71. Gibsons Electrical, 72. Smithson Carpentry Services Ltd, 73. AJW Carpentry, 74. Bradburn Joinery, 75. Roberts Carpentry, 76. Seymour Carpentry & Property Services, 77. DC Electrical Contractors Ltd, 78. GDM Electrical, 79. Howse Electrical, 80. Simon Frankum, 81. Dale Hudd, 82. N&M Builders, 83. Steve Wood, 84. Gary See (Electrical), 85. Geoff Bowman (Handyman), 86. J.A. Electrical, 87. SPH Gardening Services, 88. Andrew Whitaker (Painter & Decorator), 89. Oven Maid, 90. Tony Holloway (Decorator), 92. J.Harvey Gardens & Stonework, 93. Keeping Klean (Window Cleaning), 94. Kaye Sowden (Family Tree Research), 132. Culworth Garage, 154. SC Garden Care, 155. Thirteen Hammers, 156. Tullochs of Cummingston, 157. Sandy Lane Motor Services, 158. Dan's Garden Services, 159. Callowhill Traditional Windows, 160. Ben Anthony Welding and Fabrication, 161. Bishop's Castle Building Supplies, 162. Furniture from the Oaks, 163. Norman Jones Domestic Appliances, 164. Ramsey Motors, 165. Ramsey Self Store, 167. Steve Breed Motor Engineers, 168. G Tinkler Ltd, 169. Christopher Pring, 170. LX Electrical, 171. Mayfield Locks and Carpentry, 172. The Plumber (Mayfield), 173. Jules Jones Plumbing, 174. A & J Builders, 175. P Beaney Property Services, 177. Delia Pegg (Dog Walking & Florist), 178. M Mumford Electrical Ltd, 179. Wingrave Garage, 180. Graham Blease, 181. Mark Bowman, 182. Adrian Bystra, 183. Painted Earth, 184. L J Waring, 206. Cornish Mole Control, 207. Mel Ensor Plumbing & Heating, 208. Hamwell Builders, 210. Kay Luck Psychotherapy, 245. Blades and Spades, 266. T R Decorating, 279. Time For You Horsham, 285. MJM Professional Car Valeting, 286. AB Mobile Valeting & Detailing, 287. Monkman Mobile Valeting
+- **Overig** (20): 262. Style and Serenity, 263. Cuti-Calls, 264. Crombie and Sadler, 265. The Will Writing Group, 267. SPW Wealth Protection Services, 268. Georgielocks Irish Dance Shop, 269. O'Brien School of Irish Dancing, 270. Jackie Ray Automatic Driving Lessons, 271. Graham West Driver Training, 272. Total Clearance, 288. Stella Woodman, 289. Jane Glover, 290. Lesley Vincent, 291. Penny Harrison, 292. Helen Godbolt, 293. Sarah James, 294. Patrick Garrett, 295. Jo Eccles, 296. Penny Bradshaw, 297. Gillian Brightwell
 
-### Ierland (38)
+### Ierland (34)
 
-- **Kappers & schoonheid** (7): 188. LA Beauty Clinic, 189. Crudge's Barber Shop, 200. Gabriel Flynn Barber, 201. Tracey Keaney, 254. The Hair and Beauty Suite, 291. Caroline Diviney Mobile Hair, 292. Hair From Home - Denise Mooney
+- **Kappers & schoonheid** (7): 188. LA Beauty Clinic, 189. Crudge's Barber Shop, 200. Gabriel Flynn Barber, 201. Tracey Keaney, 254. The Hair and Beauty Suite, 281. Caroline Diviney Mobile Hair, 282. Hair From Home - Denise Mooney
 - **Cafés & horeca** (17): 187. Café on the Lane, 190. Fig & Olive Café, 191. Brew With A View, 192. 84 Woodfire Pizza, 193. Sweeney's Of Greystones, 194. Hot Stuff (Manorhamilton), 195. Tuck Inn (Manorhamilton), 196. Gurns Restaurant, 197. Village Tea Rooms, 198. Tea Shed Glencar, 247. Liz's Café and Bakery, 248. One19 Coffee Shop, 249. Foley's Indian Cuisine, 250. Tasty Bites, 251. Nino's Takeaway Cafe, 257. The Courthouse, 258. Riverbank
 - **Bakkerijen & zoet** (2): 186. Clonakilty Ice Cream Parlour, 253. Zina's Cakes
 - **Winkels** (6): 185. Revel Clonakilty, 199. Manor Fashions, 252. Peter's Fruit & Veg, 255. Seamus Keenan, 256. Thornton Butchers, 259. Manorhamilton Mart
-- **Schoonheid & verzorging** (3): 296. Pampered Paws Mobile Dog Grooming by Leeza, 297. Mobile Dog Grooming Cork, 298. Style4Paws
-- **Trades & diensten** (3): 293. Kingdom Gardening, 294. Moran Gerard, 295. Marc Landscapes
+- **Schoonheid & verzorging** (1): 284. Style4Paws
+- **Trades & diensten** (1): 283. Moran Gerard
 
 ---
 
@@ -980,38 +980,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 276. Lux Beauty Clinic
-
-- **Van:** hello@veyca.dev
-- **Aan:** luxbeautyclinic@icloud.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07470 218345
-- **Onderwerp:** Website for Lux Beauty Clinic — veyca.dev
-- **Categorie:** Kappers & schoonheid · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Lux Beauty Clinic team,
-
-I came across your beauty and aesthetic clinic at 14a Springfield Road, Southgate, Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 282. Bello Beau Beauty
+### 277. Bello Beau Beauty
 
 - **Van:** hello@veyca.dev
 - **Aan:** info@bellobeaubeauty.co.uk
@@ -1025,37 +994,6 @@ https://veyca.dev
 Hi Bello Beau Beauty team,
 
 I came across your beauty treatments at K2 Leisure Centre, Pease Pottage Hill, Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 285. Blades Hair and Beauty
-
-- **Van:** hello@veyca.dev
-- **Aan:** blades.hair.beauty@btconnect.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01293 523473
-- **Onderwerp:** Website for Blades Hair and Beauty — veyca.dev
-- **Categorie:** Kappers & schoonheid · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Blades Hair and Beauty team,
-
-I came across your hair and beauty salon at 36 Broadfield Barton, Crawley (RH11 9BA) and noticed you don't have a website yet. That means every day, people in Broadfield, Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
 
 A professional website would let you:
 - Show your products, services and prices online, 24/7
@@ -2211,7 +2149,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 262. Chit Chat Français
+### 261. Chit Chat Français
 
 - **Van:** hello@veyca.dev
 - **Aan:** odilelord@hotmail.com
@@ -4068,38 +4006,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 261. Handcross Village Butchers
-
-- **Van:** hello@veyca.dev
-- **Aan:** info@handcrossbutchers.co.uk
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01444 400396
-- **Onderwerp:** Website for Handcross Village Butchers — veyca.dev
-- **Categorie:** Winkels · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Handcross Village Butchers team,
-
-I came across your butcher shop at High Street, Handcross (RH17 6BN) and noticed you don't have a website yet. That means every day, people in Handcross, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 286. Jade's Chemist
+### 280. Jade's Chemist
 
 - **Van:** hello@veyca.dev
 - **Aan:** jsp58uk@aol.com
@@ -4250,38 +4157,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 267. Clean Cut Canines
-
-- **Van:** hello@veyca.dev
-- **Aan:** cleancutcanines@gmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07583 410068
-- **Onderwerp:** Website for Clean Cut Canines — veyca.dev
-- **Categorie:** Schoonheid & verzorging · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Clean Cut Canines team,
-
-I came across your dog grooming business at Enfield Road, Broadfield, Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 277. Niki Headlam
+### 273. Niki Headlam
 
 - **Van:** hello@veyca.dev
 - **Aan:** headlamfamily@mac.com
@@ -4312,7 +4188,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 278. Ewan Clayton
+### 274. Ewan Clayton
 
 - **Van:** hello@veyca.dev
 - **Aan:** ewanclayton@btinternet.com
@@ -4343,38 +4219,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 279. Donna Fowler Counselling and Psychotherapy
-
-- **Van:** hello@veyca.dev
-- **Aan:** dfowlercounselling@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07724 875 596
-- **Onderwerp:** Website for Donna Fowler Counselling and Psychotherapy — veyca.dev
-- **Categorie:** Schoonheid & verzorging · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Donna Fowler Counselling and Psychotherapy team,
-
-I came across your counselling and psychotherapy services in Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 280. Sussex Mobile Massage
+### 275. Sussex Mobile Massage
 
 - **Van:** hello@veyca.dev
 - **Aan:** sussexmobilemassage@gmail.com
@@ -4405,7 +4250,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 281. Heart and Sole Foot Clinic
+### 276. Heart and Sole Foot Clinic
 
 - **Van:** hello@veyca.dev
 - **Aan:** heartandsolefootclinic@gmail.com
@@ -4436,7 +4281,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 283. Diane Holman Counselling Service
+### 278. Diane Holman Counselling Service
 
 - **Van:** hello@veyca.dev
 - **Aan:** dianejaneholman@live.co.uk
@@ -4450,37 +4295,6 @@ https://veyca.dev
 Hi Diane Holman Counselling Service team,
 
 I came across your counselling and psychotherapy services in Billingshurst and noticed you don't have a website yet. That means every day, people in Billingshurst, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 290. Amy's Nails Crawley
-
-- **Van:** hello@veyca.dev
-- **Aan:** amysnails@hotmail.co.uk
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07889 718358
-- **Onderwerp:** Website for Amy's Nails Crawley — veyca.dev
-- **Categorie:** Schoonheid & verzorging · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Amy's Nails Crawley team,
-
-I came across your nail salon at 33 Lingfield Drive, Crawley (RH10 7XQ) and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
 
 A professional website would let you:
 - Show your products, services and prices online, 24/7
@@ -7115,37 +6929,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 264. Nash Landscaping
-
-- **Van:** hello@veyca.dev
-- **Aan:** nashlandscaping@hotmail.co.uk
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Nash Landscaping — veyca.dev
-- **Categorie:** Trades & diensten · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Nash Landscaping team,
-
-I came across your landscaping business in Crawley and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 269. T R Decorating
+### 266. T R Decorating
 
 - **Van:** hello@veyca.dev
 - **Aan:** tony.rothwell@live.co.uk
@@ -7176,7 +6960,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 284. Time For You Horsham
+### 279. Time For You Horsham
 
 - **Van:** hello@veyca.dev
 - **Aan:** horsham@uk.timeforyou.cleaning
@@ -7207,131 +6991,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 287. Lethal Auto Design
-
-- **Van:** hello@veyca.dev
-- **Aan:** lethalad@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01293 427407 / 01293 427408
-- **Onderwerp:** Website for Lethal Auto Design — veyca.dev
-- **Categorie:** Trades & diensten · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Lethal Auto Design team,
-
-I came across your auto body and customisation shop at 3 Pelham Place, Broadfield, Crawley (RH11 9SH) and noticed you don't have a website yet. That means every day, people in Broadfield, Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 288. Man and Van Crawley Services
-
-- **Van:** hello@veyca.dev
-- **Aan:** manandvancrawley@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07376 969138
-- **Onderwerp:** Website for Man and Van Crawley Services — veyca.dev
-- **Categorie:** Trades & diensten · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Man and Van Crawley Services team,
-
-I came across your removals, clearance and cleaning services at 8 Titmus Drive, Crawley (RH10 5EU) and noticed you don't have a website yet. That means every day, people in Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 289. Clean Cut Gardening Services
-
-- **Van:** hello@veyca.dev
-- **Aan:** clean.cut1995@hotmail.co.uk
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07850 526114 / 01293 532544
-- **Onderwerp:** Website for Clean Cut Gardening Services — veyca.dev
-- **Categorie:** Trades & diensten · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Clean Cut Gardening Services team,
-
-I came across your gardening and landscaping services in the Crawley area and noticed you don't have a website yet. That means every day, people in Pease Pottage / Crawley, West Sussex search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 299. Mirror Finish Mobile Car Valeting
-
-- **Van:** hello@veyca.dev
-- **Aan:** mirrorfinishprovaleting@gmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** +44 7858 240090
-- **Onderwerp:** Website for Mirror Finish Mobile Car Valeting — veyca.dev
-- **Categorie:** Trades & diensten · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Mirror Finish Mobile Car Valeting team,
-
-I came across your mobile car valeting service in Bristol and the surrounding areas and noticed you don't have a website yet. That means every day, people in Bristol search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 300. MJM Professional Car Valeting
+### 285. MJM Professional Car Valeting
 
 - **Van:** hello@veyca.dev
 - **Aan:** mjmprofessionalcarvaleting@duck.com
@@ -7362,7 +7022,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 301. AB Mobile Valeting & Detailing
+### 286. AB Mobile Valeting & Detailing
 
 - **Van:** hello@veyca.dev
 - **Aan:** abmobilevaleting@gmail.com
@@ -7393,7 +7053,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 302. Monkman Mobile Valeting
+### 287. Monkman Mobile Valeting
 
 - **Van:** hello@veyca.dev
 - **Aan:** monkmanvaleting@gmail.com
@@ -7426,7 +7086,7 @@ https://veyca.dev
 
 ## Overig
 
-### 263. Style and Serenity
+### 262. Style and Serenity
 
 - **Van:** hello@veyca.dev
 - **Aan:** styleandserenity@gmail.com
@@ -7457,7 +7117,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 265. Cuti-Calls
+### 263. Cuti-Calls
 
 - **Van:** hello@veyca.dev
 - **Aan:** michelle.brackpool@live.com
@@ -7488,7 +7148,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 266. Crombie and Sadler
+### 264. Crombie and Sadler
 
 - **Van:** hello@veyca.dev
 - **Aan:** crombieandsadler@googlemail.com
@@ -7519,7 +7179,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 268. The Will Writing Group
+### 265. The Will Writing Group
 
 - **Van:** hello@veyca.dev
 - **Aan:** kelly@willwritinggroup.co.uk
@@ -7550,7 +7210,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 270. SPW Wealth Protection Services
+### 267. SPW Wealth Protection Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** spwwealthprotection@gmail.com
@@ -7581,7 +7241,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 271. Georgielocks Irish Dance Shop
+### 268. Georgielocks Irish Dance Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** carrie@georgielocksirishdanceshop.com
@@ -7612,7 +7272,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 272. O'Brien School of Irish Dancing
+### 269. O'Brien School of Irish Dancing
 
 - **Van:** hello@veyca.dev
 - **Aan:** obrien_irishdancing@hotmail.co.uk
@@ -7643,7 +7303,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 273. Jackie Ray Automatic Driving Lessons
+### 270. Jackie Ray Automatic Driving Lessons
 
 - **Van:** hello@veyca.dev
 - **Aan:** jackie.ray@btinternet.com
@@ -7674,7 +7334,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 274. Graham West Driver Training
+### 271. Graham West Driver Training
 
 - **Van:** hello@veyca.dev
 - **Aan:** grahamrwest@outlook.com
@@ -7705,7 +7365,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 275. Total Clearance
+### 272. Total Clearance
 
 - **Van:** hello@veyca.dev
 - **Aan:** waynebeale@ymail.com
@@ -7736,7 +7396,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 303. Stella Woodman
+### 288. Stella Woodman
 
 - **Van:** hello@veyca.dev
 - **Aan:** Stella.woodman@btinternet.com
@@ -7767,7 +7427,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 304. Jane Glover
+### 289. Jane Glover
 
 - **Van:** hello@veyca.dev
 - **Aan:** jane_glover@rocketmail.com
@@ -7797,7 +7457,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 305. Lesley Vincent
+### 290. Lesley Vincent
 
 - **Van:** hello@veyca.dev
 - **Aan:** lesley_vincent@yahoo.com
@@ -7828,7 +7488,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 306. Penny Harrison
+### 291. Penny Harrison
 
 - **Van:** hello@veyca.dev
 - **Aan:** penny.harrison@waitrose.com
@@ -7858,7 +7518,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 307. Helen Godbolt
+### 292. Helen Godbolt
 
 - **Van:** hello@veyca.dev
 - **Aan:** helengodbolt@hotmail.com
@@ -7889,7 +7549,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 308. Sarah James
+### 293. Sarah James
 
 - **Van:** hello@veyca.dev
 - **Aan:** sarahjameswoodwind@hotmail.com
@@ -7920,7 +7580,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 309. Patrick Garrett
+### 294. Patrick Garrett
 
 - **Van:** hello@veyca.dev
 - **Aan:** g.wgarrett3@ntworld.com
@@ -7950,7 +7610,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 310. Jo Eccles
+### 295. Jo Eccles
 
 - **Van:** hello@veyca.dev
 - **Aan:** jo.eccles1@btinternet.com
@@ -7980,7 +7640,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 311. Penny Bradshaw
+### 296. Penny Bradshaw
 
 - **Van:** hello@veyca.dev
 - **Aan:** pennyabradshaw@googlemail.com
@@ -8010,7 +7670,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 312. Gillian Brightwell
+### 297. Gillian Brightwell
 
 - **Van:** hello@veyca.dev
 - **Aan:** Gillianbrightwell@gmail.com
@@ -8202,7 +7862,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 291. Caroline Diviney Mobile Hair
+### 281. Caroline Diviney Mobile Hair
 
 - **Van:** hello@veyca.dev
 - **Aan:** cdsmobilehairdressing@gmail.com
@@ -8233,7 +7893,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 292. Hair From Home - Denise Mooney
+### 282. Hair From Home - Denise Mooney
 
 - **Van:** hello@veyca.dev
 - **Aan:** denisemooney90@gmail.com
@@ -9046,69 +8706,7 @@ https://veyca.dev
 
 ## Schoonheid & verzorging
 
-### 296. Pampered Paws Mobile Dog Grooming by Leeza
-
-- **Van:** hello@veyca.dev
-- **Aan:** leezaf9029@gmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** (086) 366 5102
-- **Onderwerp:** Website for Pampered Paws Mobile Dog Grooming by Leeza — veyca.dev
-- **Categorie:** Schoonheid & verzorging · Ierland
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Pampered Paws Mobile Dog Grooming by Leeza team,
-
-I came across your mobile dog grooming service in Portlaoise, Co. Laois and noticed you don't have a website yet. That means every day, people in Portlaoise, Co. Laois search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 297. Mobile Dog Grooming Cork
-
-- **Van:** hello@veyca.dev
-- **Aan:** mobiledoggroomercork@gmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** (087)9641115
-- **Onderwerp:** Website for Mobile Dog Grooming Cork — veyca.dev
-- **Categorie:** Schoonheid & verzorging · Ierland
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Mobile Dog Grooming Cork team,
-
-I came across your mobile dog grooming service covering Cork city and county and noticed you don't have a website yet. That means every day, people in Cork City & County, Cork search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 298. Style4Paws
+### 284. Style4Paws
 
 - **Van:** hello@veyca.dev
 - **Aan:** s4pgrooming@gmail.com
@@ -9141,38 +8739,7 @@ https://veyca.dev
 
 ## Trades & diensten
 
-### 293. Kingdom Gardening
-
-- **Van:** hello@veyca.dev
-- **Aan:** seanmachillicuddy@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** (087)4642180
-- **Onderwerp:** Website for Kingdom Gardening — veyca.dev
-- **Categorie:** Trades & diensten · Ierland
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Kingdom Gardening team,
-
-I came across your gardening service in Ballycasheen, Killarney, Co. Kerry and noticed you don't have a website yet. That means every day, people in Killarney, Co. Kerry search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 294. Moran Gerard
+### 283. Moran Gerard
 
 - **Van:** hello@veyca.dev
 - **Aan:** gerardmoran100@gmail.com
@@ -9203,37 +8770,6 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 295. Marc Landscapes
-
-- **Van:** hello@veyca.dev
-- **Aan:** marclandscapes@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** (086)3803968
-- **Onderwerp:** Website for Marc Landscapes — veyca.dev
-- **Categorie:** Trades & diensten · Ierland
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Marc Landscapes team,
-
-I came across your paving and landscaping business in Clondalkin, Co. Dublin and noticed you don't have a website yet. That means every day, people in Clondalkin, Co. Dublin search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
 ---
 
-**Einde document — 312 concepten — NIETS VERSTUURD.**
+**Einde document — 297 concepten — NIETS VERSTUURD.**
