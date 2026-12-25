@@ -44,6 +44,23 @@ ALREADY_VERSEND = {
     "mobiledoggroomercork@gmail.com",
     "mirrorfinishprovaleting@gmail.com",
     "dfowlercounselling@hotmail.com",
+    # Verzonden 2026-12-25 (TOP15 V2 batch)
+    "jprbutcher@hotmail.co.uk",
+    "harbourblooms@hotmail.co.uk",
+    "mellynbakes@aol.com",
+    "enquiries@smallstickscafe.co.uk",
+    "info@thegalley-horning.co.uk",
+    "lburtplumbing@gmail.com",
+    "R2electricalltd@gmail.com",
+    "r2electricalltd@gmail.com",
+    "markcrabbe@hotmail.co.uk",
+    "garethjnoyes@gmail.com",
+    "joe.booker20@outlook.com",
+    "charlotte.goode-bond@outlook.com",
+    "l.clarkfryer@gmail.com",
+    "naileditbyesther@gmail.com",
+    "jana.twinney@gmail.com",
+    "jlknight23@yahoo.com",
 }
 CC = "hello@veyca.dev"
 
