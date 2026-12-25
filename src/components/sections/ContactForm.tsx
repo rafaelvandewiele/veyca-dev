@@ -1,153 +1,122 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { contact } from "@/config/site";
 
-type FormState = {
+type FormData = {
   name: string;
   email: string;
   company: string;
-  projectType: string;
   message: string;
+  website: string; // honeypot
 };
 
-const initialState: FormState = { name: "", email: "", company: "", projectType: "", message: "" };
-
-type Status = "idle" | "submitting" | "success" | "error";
-
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const initial: FormData = { name: "", email: "", company: "", message: "", website: "" };
 
 export function ContactForm() {
-  const [form, setForm] = useState<FormState>(initialState);
-  const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
-  const [status, setStatus] = useState<Status>("idle");
+  const [form, setForm] = useState<FormData>(initial);
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [error, setError] = useState("");
 
-  function validate(values: FormState) {
-    const next: Partial<Record<keyof FormState, string>> = {};
-    if (!values.name.trim()) next.name = "Please enter your name.";
-    if (!values.email.trim()) next.email = "Please enter your email.";
-    else if (!EMAIL_RE.test(values.email)) next.email = "Please enter a valid email address.";
-    if (!values.message.trim()) next.message = "Please add a short message.";
-    return next;
+  function set<K extends keyof FormData>(key: K, value: string) {
+    setForm((f) => ({ ...f, [key]: value }));
   }
 
-  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const validationErrors = validate(form);
-    setErrors(validationErrors);
-    if (Object.keys(validationErrors).length > 0) return;
+    setError("");
 
-    // Ensure a form endpoint is configured
-    if (!contact.enabled || !contact.formEndpoint) {
-      setStatus("error");
-      return;
-    }
+    if (form.name.trim().length < 2) { setError("Please add your name."); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) { setError("Please enter a valid email address."); return; }
+    if (form.message.trim().length < 10) { setError("Please add a short message (at least 10 characters)."); return; }
 
-    setStatus("submitting");
+    setStatus("sending");
     try {
-      const res = await fetch(contact.formEndpoint, {
+      const res = await fetch("/api/contact", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          ...form,
-          // Compat: the Day Five worker expects business/budget; Pages function expects company/projectType.
-          business: form.company,
-          budget: form.projectType,
+          name: form.name,
+          email: form.email,
+          company: form.company,
+          message: form.message,
+          website: form.website,
         }),
       });
-      if (!res.ok) throw new Error("Request failed");
-      setStatus("success");
-      setForm(initialState);
-    } catch {
-      setStatus("error");
-    }
-  }
 
-  function field<K extends keyof FormState>(key: K) {
-    return {
-      value: form[key],
-      onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
-        setForm((f) => ({ ...f, [key]: e.target.value })),
-    };
+      const data = await res.json().catch(() => ({} as any));
+      if (!res.ok || data?.error) {
+        throw new Error(data?.error || "Could not send your message.");
+      }
+
+      setStatus("success");
+      setForm(initial);
+    } catch (err: any) {
+      setStatus("error");
+      setError(err?.message || "Something went wrong. Please email hello@veyca.dev directly.");
+    }
   }
 
   if (status === "success") {
     return (
-      <div className="rounded-2xl border border-brand/40 bg-surface p-8 text-center">
-        <p className="font-display text-lg text-ink">Message sent.</p>
-        <p className="mt-2 text-sm text-muted">Thanks for reaching out — I'll get back to you soon.</p>
+      <div className="rounded-2xl border border-brand/40 bg-base/40 p-8 text-center">
+        <p className="font-display text-xl text-ink">Message sent.</p>
+        <p className="mt-2 text-sm text-muted">Thanks for reaching out — I’ll get back to you by email soon.</p>
+        <button
+          type="button"
+          onClick={() => { setStatus("idle"); setError(""); }}
+          className="mt-6 text-sm text-brand-glow underline underline-offset-4"
+        >
+          Send another message
+        </button>
       </div>
     );
   }
 
-  const inputClasses =
-    "w-full rounded-lg border border-line bg-base px-4 py-3 text-sm text-ink placeholder:text-muted/60 transition-colors focus:border-brand focus-visible:outline-none";
+  const input = "w-full rounded-lg border border-line bg-base px-4 py-3 text-sm text-ink placeholder:text-muted/60 transition-colors focus:border-brand focus-visible:outline-none";
+  const label = "mb-2 block font-mono text-xs uppercase tracking-widest text-muted";
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5">
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-        <div>
-          <label htmlFor="name" className="mb-2 block font-mono text-xs uppercase tracking-widest text-muted">
-            Name
-          </label>
-          <input id="name" type="text" autoComplete="name" className={inputClasses} {...field("name")} aria-invalid={!!errors.name} aria-describedby={errors.name ? "name-error" : undefined} />
-          {errors.name && (
-            <p id="name-error" className="mt-1.5 text-xs text-brand-glow">
-              {errors.name}
-            </p>
-          )}
-        </div>
-        <div>
-          <label htmlFor="email" className="mb-2 block font-mono text-xs uppercase tracking-widest text-muted">
-            Email
-          </label>
-          <input id="email" type="email" autoComplete="email" className={inputClasses} {...field("email")} aria-invalid={!!errors.email} aria-describedby={errors.email ? "email-error" : undefined} />
-          {errors.email && (
-            <p id="email-error" className="mt-1.5 text-xs text-brand-glow">
-              {errors.email}
-            </p>
-          )}
-        </div>
+    <form onSubmit={onSubmit} className="flex flex-col gap-5" noValidate>
+      {/* Honeypot */}
+      <div className="absolute left-[-9999px] top-auto h-0 w-0 overflow-hidden" aria-hidden="true">
+        <label htmlFor="website">Website</label>
+        <input id="website" name="website" tabIndex={-1} autoComplete="off" value={form.website} onChange={(e) => set("website", e.target.value)} />
       </div>
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="company" className="mb-2 block font-mono text-xs uppercase tracking-widest text-muted">
-            Company <span className="normal-case text-muted/60">(optional)</span>
-          </label>
-          <input id="company" type="text" autoComplete="organization" className={inputClasses} {...field("company")} />
+          <label htmlFor="name" className={label}>Name</label>
+          <input id="name" name="name" type="text" autoComplete="name" required className={input} value={form.name} onChange={(e) => set("name", e.target.value)} placeholder="Your name" />
         </div>
         <div>
-          <label htmlFor="projectType" className="mb-2 block font-mono text-xs uppercase tracking-widest text-muted">
-            Project type <span className="normal-case text-muted/60">(optional)</span>
-          </label>
-          <input id="projectType" type="text" placeholder="Website, web app, automation…" className={inputClasses} {...field("projectType")} />
+          <label htmlFor="email" className={label}>Email</label>
+          <input id="email" name="email" type="email" autoComplete="email" required className={input} value={form.email} onChange={(e) => set("email", e.target.value)} placeholder="you@example.com" />
         </div>
       </div>
 
       <div>
-        <label htmlFor="message" className="mb-2 block font-mono text-xs uppercase tracking-widest text-muted">
-          Message
-        </label>
-        <textarea id="message" rows={5} className={inputClasses} {...field("message")} aria-invalid={!!errors.message} aria-describedby={errors.message ? "message-error" : undefined} />
-        {errors.message && (
-          <p id="message-error" className="mt-1.5 text-xs text-brand-glow">
-            {errors.message}
-          </p>
-        )}
+        <label htmlFor="company" className={label}>Company <span className="normal-case text-muted/60">(optional)</span></label>
+        <input id="company" name="company" type="text" autoComplete="organization" className={input} value={form.company} onChange={(e) => set("company", e.target.value)} placeholder="Your business name" />
       </div>
 
-      {status === "error" && (
-        <p className="text-sm text-brand-glow">Something went wrong sending that — please try again or email directly.</p>
-      )}
+      <div>
+        <label htmlFor="message" className={label}>Message</label>
+        <textarea id="message" name="message" rows={6} required className={input} value={form.message} onChange={(e) => set("message", e.target.value)} placeholder="Tell me a bit about your project..." />
+      </div>
+
+      {error && <p className="text-sm text-red-400" role="alert">{error}</p>}
 
       <button
         type="submit"
-        disabled={status === "submitting"}
-        className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 text-sm font-medium text-white transition-all duration-200 hover:bg-brand-light disabled:opacity-50"
+        disabled={status === "sending"}
+        className="mt-2 inline-flex items-center justify-center rounded-full bg-brand px-6 py-3.5 text-sm font-medium text-white transition-all duration-200 hover:bg-brand-light disabled:opacity-60"
       >
-        {status === "submitting" ? "Sending…" : "Send message"}
+        {status === "sending" ? "Sending..." : "Send message"}
       </button>
+
+      <p className="text-xs text-muted">
+        Prefer email? Write directly to <a href="mailto:hello@veyca.dev" className="text-brand-glow underline underline-offset-4">hello@veyca.dev</a>.
+      </p>
     </form>
   );
 }
