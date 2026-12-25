@@ -6,7 +6,7 @@
 - CC (elke mail): `hello@veyca.dev`
 - Taal: Engels (UK + Ierland)
 - Formaat: normale tekst, geen HTML, geen opmaak
-- Aantal concepten: **282**
+- Aantal concepten: **267**
 - Bedrijven zonder e-mail (alleen telefoon): **134** → zie `ALLEEN_TELEFOON.md`
 
 ## Verkoopstructuur (elke mail)
@@ -20,24 +20,24 @@
 
 ## Inhoudsopgave
 
-### UK (248)
+### UK (233)
 
-- **Kappers & schoonheid** (30): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 118. Goldilox Hair Salon, 119. Jade Jones Hairstylists, 120. Lasting Impressions, 121. Ace of Blades, 122. Aesthetics Beauty by Martina Mackay, 123. Alanna's Beauty Houz, 125. Belle Marie, 126. Cushty Cut Barber, 127. Dainty Doll Beauty Studio, 128. Grade A Barbers, 129. Inverurie Nails & Spa, 130. Jolie Nails & Spa, 131. Kasa Hair Studio, 132. Loxx + Toxx, 133. Nail Avenue, 134. Paula Garrow Beauty, 135. RM Hair Studio, 136. The Hair Bothy, 137. GLOW BEAUTY, 189. Kreations Hair Salon, 231. Tangled – Hair by Laura, 262. Bello Beau Beauty
-- **Cafés & horeca** (38): 9. Hopeman Sands Café/Takeaway, 10. The Chippy, 14. The Happy Bap, 15. Herbies Cafe, 18. The Lyric Café and Takeaway, 19. Doreen's Cafe, 20. By The Quayside, 21. Fat Ted's Streat Food, 22. The Old Rock Shop Bistro, 23. Madeleines of Aylsham, 24. Holt Fish Bar, 25. Dave's Fish Bar & Restaurant, 81. The Village Cafe, 82. The Tic Tocory, 84. Braemou Inn, 85. The Duffus Inn, 86. The Station Hotel, 89. The Sandwich Bar, 90. Leo's Café Bar and Bistro, 92. Great Whyte Cafe, 93. Farmer's Coffee Shop, 109. Caffi Banc, 111. Middle House Kitchen & Deli, 114. The Nomadic Kitchen, 161. Val Kirkham & Alison Coe (Catering4Parwich), 187. Kings Cafe Shipdham, 188. Greyhound Inn Hickling, 198. Bijou by the Sea, 217. New Plough, 218. Plough, 219. Carpenters Arms, 220. Grapes Inn, 221. Swan Hotel, 222. Manvers Arms, 223. Six Bells, 224. Windmill, 245. Greyhound, 246. Chit Chat Français
-- **Bakkerijen & zoet** (12): 11. Stew 'n' Drew's Ice Cream, 13. Dawnies Sweetie Cone Treats, 76. Laura's Kitchen, 91. Loades of Cakes, 94. Windmill Bakery, 104. Tutti Frutti, 112. Bliss Cakes by Hannah, 115. Good for a Pud, 116. Lisa @thecakecreator_, 190. Kelly's Sweet Treats, 201. Unique Sweets, 225. Amy's Sweet Shop
-- **Winkels** (47): 12. The Harbour (Arts, Crafts and Gallery), 16. Harvest Wholefoods, 17. Weaver Potatoes, 80. Mark Harman Antiques, 83. Cottage Store & Post Office, 87. Costcutter Hopeman, 88. Hopeman Post Office Stores, 95. The Little Fenland Eco Shop, 96. Wades Hardware Store, 97. 7 Days Convenience Store, 98. Harlequin Party Shop, 99. Adorn Boutique, 100. Best Wishes Cards and Gifts, 101. Edwards of Upwood Farm Shop, 103. Pet Havens, 105. Sinclair Cycles Loch Leven, 106. Marian's of Perth, 107. McCash's Country Store, 108. The Card Gallery, 110. Cemaes Village Venture, 113. Whites Gardens, 124. Aleca Style Collective, 151. Peter H Gammons Home Furnishing, 196. Thurston Butchers, 197. Petrichorcharms, 199. Craftworkshop Sedbergh, 200. The Meat Hook, 202. Carol Craig Wooden Toys, 203. Gorse & Hare, 204. Cresswell Candles and Melts, 205. Solway Scents, 206. White Hare Crafts, 207. Dumfries Farmers' Market, 208. S. Waind & Sons Ltd, 209. Home Decorating Centre, 210. Palfrey & Hall, 211. Robbins Flowers, 212. A. Teasdale Family Butchers, 213. J G Jones Butchers, 214. Fruit Fayre, 215. Iboski African Shop, 216. Makola and Beyond Ltd, 226. Penney's Flowers & Craft Centre, 227. Mindful Atelier, 228. Miss Madeleines Giftware Emporium, 229. Hindon Village Stores, 265. Jade's Chemist
-- **Schoonheid & verzorging** (8): 102. Fallen Moon Tattoo Shop, 138. Sue Quinton Earwax Removal & Foot Clinic, 194. Sole Care Mobile Foot Service, 258. Niki Headlam, 259. Ewan Clayton, 260. Sussex Mobile Massage, 261. Heart and Sole Foot Clinic, 263. Diane Holman Counselling Service
-- **Trades & diensten** (93): 26. D.A.C. Heating Ltd, 27. Peter Hodges Kitchen Fitter, 28. Nera Electrical Services, 29. Pure Electric Solutions, 30. Frome Heating and Plumbing, 31. Chris Seviour Building Services, 32. CMP Complete Ltd, 33. David Taylor Electrical Services Limited, 34. City Bright Electrics, 35. Rob Cassettari (North Hinksey Construction), 36. Leo Eastley (Cabinet Maker/Carpenter), 37. Jonathan Everett (Lockwood Carpentry), 38. Carlos Pereira (Carpenter), 39. Rory Whelehan (Gardener), 40. Dan Driscoll, 41. Jimi the Handyman, 42. Michael Keane, 43. Thomas Trayhorn, 44. Dale Pallett Helping Hand, 45. Paul Bonner (Plumbing and Heating), 46. Colin Conti (Carpenter & Joiner), 47. Joe Grice (Property Maintenance), 48. KFZM Electrical, 49. MGA Electrical, 50. Moray Coast Window Cleaning, 51. N King Joinery, 52. Brodie Decoration, 53. Bruce Stewart Builders, 54. Jim Moore (Building & Joinery), 55. Antony Bates Flooring, 56. Gibsons Electrical, 57. Smithson Carpentry Services Ltd, 58. AJW Carpentry, 59. Bradburn Joinery, 60. Roberts Carpentry, 61. Seymour Carpentry & Property Services, 62. DC Electrical Contractors Ltd, 63. GDM Electrical, 64. Howse Electrical, 65. Simon Frankum, 66. Dale Hudd, 67. N&M Builders, 68. Steve Wood, 69. Gary See (Electrical), 70. Geoff Bowman (Handyman), 71. J.A. Electrical, 72. SPH Gardening Services, 73. Andrew Whitaker (Painter & Decorator), 74. Oven Maid, 75. Tony Holloway (Decorator), 77. J.Harvey Gardens & Stonework, 78. Keeping Klean (Window Cleaning), 79. Kaye Sowden (Family Tree Research), 117. Culworth Garage, 139. SC Garden Care, 140. Thirteen Hammers, 141. Tullochs of Cummingston, 142. Sandy Lane Motor Services, 143. Dan's Garden Services, 144. Callowhill Traditional Windows, 145. Ben Anthony Welding and Fabrication, 146. Bishop's Castle Building Supplies, 147. Furniture from the Oaks, 148. Norman Jones Domestic Appliances, 149. Ramsey Motors, 150. Ramsey Self Store, 152. Steve Breed Motor Engineers, 153. G Tinkler Ltd, 154. Christopher Pring, 155. LX Electrical, 156. Mayfield Locks and Carpentry, 157. The Plumber (Mayfield), 158. Jules Jones Plumbing, 159. A & J Builders, 160. P Beaney Property Services, 162. Delia Pegg (Dog Walking & Florist), 163. M Mumford Electrical Ltd, 164. Wingrave Garage, 165. Graham Blease, 166. Mark Bowman, 167. Adrian Bystra, 168. Painted Earth, 169. L J Waring, 191. Cornish Mole Control, 192. Mel Ensor Plumbing & Heating, 193. Hamwell Builders, 195. Kay Luck Psychotherapy, 230. Blades and Spades, 251. T R Decorating, 264. Time For You Horsham, 270. MJM Professional Car Valeting, 271. AB Mobile Valeting & Detailing, 272. Monkman Mobile Valeting
-- **Overig** (20): 247. Style and Serenity, 248. Cuti-Calls, 249. Crombie and Sadler, 250. The Will Writing Group, 252. SPW Wealth Protection Services, 253. Georgielocks Irish Dance Shop, 254. O'Brien School of Irish Dancing, 255. Jackie Ray Automatic Driving Lessons, 256. Graham West Driver Training, 257. Total Clearance, 273. Stella Woodman, 274. Jane Glover, 275. Lesley Vincent, 276. Penny Harrison, 277. Helen Godbolt, 278. Sarah James, 279. Patrick Garrett, 280. Jo Eccles, 281. Penny Bradshaw, 282. Gillian Brightwell
+- **Kappers & schoonheid** (30): 1. LA Hair & Beauty, 2. Transform Hair & Beauty, 3. Sarah-Jane's Beauty Salon, 4. Practically Perfect In Every Way, 5. 31 Hair Salon, 6. Blaker's Blades (Mobile Hair Service), 7. Village Hair (Home Service), 8. Cut n Curl (Hair Salon), 103. Goldilox Hair Salon, 104. Jade Jones Hairstylists, 105. Lasting Impressions, 106. Ace of Blades, 107. Aesthetics Beauty by Martina Mackay, 108. Alanna's Beauty Houz, 110. Belle Marie, 111. Cushty Cut Barber, 112. Dainty Doll Beauty Studio, 113. Grade A Barbers, 114. Inverurie Nails & Spa, 115. Jolie Nails & Spa, 116. Kasa Hair Studio, 117. Loxx + Toxx, 118. Nail Avenue, 119. Paula Garrow Beauty, 120. RM Hair Studio, 121. The Hair Bothy, 122. GLOW BEAUTY, 174. Kreations Hair Salon, 216. Tangled – Hair by Laura, 247. Bello Beau Beauty
+- **Cafés & horeca** (29): 9. Hopeman Sands Café/Takeaway, 10. The Chippy, 16. The Lyric Café and Takeaway, 17. By The Quayside, 18. Fat Ted's Streat Food, 19. The Old Rock Shop Bistro, 20. Madeleines of Aylsham, 21. Holt Fish Bar, 22. Dave's Fish Bar & Restaurant, 79. Braemou Inn, 80. The Duffus Inn, 81. The Station Hotel, 83. Leo's Café Bar and Bistro, 96. Middle House Kitchen & Deli, 99. The Nomadic Kitchen, 146. Val Kirkham & Alison Coe (Catering4Parwich), 172. Kings Cafe Shipdham, 173. Greyhound Inn Hickling, 183. Bijou by the Sea, 202. New Plough, 203. Plough, 204. Carpenters Arms, 205. Grapes Inn, 206. Swan Hotel, 207. Manvers Arms, 208. Six Bells, 209. Windmill, 230. Greyhound, 231. Chit Chat Français
+- **Bakkerijen & zoet** (11): 11. Stew 'n' Drew's Ice Cream, 13. Dawnies Sweetie Cone Treats, 73. Laura's Kitchen, 84. Loades of Cakes, 85. Windmill Bakery, 97. Bliss Cakes by Hannah, 100. Good for a Pud, 101. Lisa @thecakecreator_, 175. Kelly's Sweet Treats, 186. Unique Sweets, 210. Amy's Sweet Shop
+- **Winkels** (43): 12. The Harbour (Arts, Crafts and Gallery), 14. Harvest Wholefoods, 15. Weaver Potatoes, 77. Mark Harman Antiques, 78. Cottage Store & Post Office, 82. Hopeman Post Office Stores, 86. The Little Fenland Eco Shop, 87. Wades Hardware Store, 88. Adorn Boutique, 89. Best Wishes Cards and Gifts, 90. Edwards of Upwood Farm Shop, 91. Pet Havens, 92. Sinclair Cycles Loch Leven, 93. Marian's of Perth, 94. McCash's Country Store, 95. The Card Gallery, 98. Whites Gardens, 109. Aleca Style Collective, 136. Peter H Gammons Home Furnishing, 181. Thurston Butchers, 182. Petrichorcharms, 184. Craftworkshop Sedbergh, 185. The Meat Hook, 187. Carol Craig Wooden Toys, 188. Gorse & Hare, 189. Cresswell Candles and Melts, 190. Solway Scents, 191. White Hare Crafts, 192. Dumfries Farmers' Market, 193. S. Waind & Sons Ltd, 194. Home Decorating Centre, 195. Palfrey & Hall, 196. Robbins Flowers, 197. A. Teasdale Family Butchers, 198. J G Jones Butchers, 199. Fruit Fayre, 200. Iboski African Shop, 201. Makola and Beyond Ltd, 211. Penney's Flowers & Craft Centre, 212. Mindful Atelier, 213. Miss Madeleines Giftware Emporium, 214. Hindon Village Stores, 250. Jade's Chemist
+- **Schoonheid & verzorging** (7): 123. Sue Quinton Earwax Removal & Foot Clinic, 179. Sole Care Mobile Foot Service, 243. Niki Headlam, 244. Ewan Clayton, 245. Sussex Mobile Massage, 246. Heart and Sole Foot Clinic, 248. Diane Holman Counselling Service
+- **Trades & diensten** (93): 23. D.A.C. Heating Ltd, 24. Peter Hodges Kitchen Fitter, 25. Nera Electrical Services, 26. Pure Electric Solutions, 27. Frome Heating and Plumbing, 28. Chris Seviour Building Services, 29. CMP Complete Ltd, 30. David Taylor Electrical Services Limited, 31. City Bright Electrics, 32. Rob Cassettari (North Hinksey Construction), 33. Leo Eastley (Cabinet Maker/Carpenter), 34. Jonathan Everett (Lockwood Carpentry), 35. Carlos Pereira (Carpenter), 36. Rory Whelehan (Gardener), 37. Dan Driscoll, 38. Jimi the Handyman, 39. Michael Keane, 40. Thomas Trayhorn, 41. Dale Pallett Helping Hand, 42. Paul Bonner (Plumbing and Heating), 43. Colin Conti (Carpenter & Joiner), 44. Joe Grice (Property Maintenance), 45. KFZM Electrical, 46. MGA Electrical, 47. Moray Coast Window Cleaning, 48. N King Joinery, 49. Brodie Decoration, 50. Bruce Stewart Builders, 51. Jim Moore (Building & Joinery), 52. Antony Bates Flooring, 53. Gibsons Electrical, 54. Smithson Carpentry Services Ltd, 55. AJW Carpentry, 56. Bradburn Joinery, 57. Roberts Carpentry, 58. Seymour Carpentry & Property Services, 59. DC Electrical Contractors Ltd, 60. GDM Electrical, 61. Howse Electrical, 62. Simon Frankum, 63. Dale Hudd, 64. N&M Builders, 65. Steve Wood, 66. Gary See (Electrical), 67. Geoff Bowman (Handyman), 68. J.A. Electrical, 69. SPH Gardening Services, 70. Andrew Whitaker (Painter & Decorator), 71. Oven Maid, 72. Tony Holloway (Decorator), 74. J.Harvey Gardens & Stonework, 75. Keeping Klean (Window Cleaning), 76. Kaye Sowden (Family Tree Research), 102. Culworth Garage, 124. SC Garden Care, 125. Thirteen Hammers, 126. Tullochs of Cummingston, 127. Sandy Lane Motor Services, 128. Dan's Garden Services, 129. Callowhill Traditional Windows, 130. Ben Anthony Welding and Fabrication, 131. Bishop's Castle Building Supplies, 132. Furniture from the Oaks, 133. Norman Jones Domestic Appliances, 134. Ramsey Motors, 135. Ramsey Self Store, 137. Steve Breed Motor Engineers, 138. G Tinkler Ltd, 139. Christopher Pring, 140. LX Electrical, 141. Mayfield Locks and Carpentry, 142. The Plumber (Mayfield), 143. Jules Jones Plumbing, 144. A & J Builders, 145. P Beaney Property Services, 147. Delia Pegg (Dog Walking & Florist), 148. M Mumford Electrical Ltd, 149. Wingrave Garage, 150. Graham Blease, 151. Mark Bowman, 152. Adrian Bystra, 153. Painted Earth, 154. L J Waring, 176. Cornish Mole Control, 177. Mel Ensor Plumbing & Heating, 178. Hamwell Builders, 180. Kay Luck Psychotherapy, 215. Blades and Spades, 236. T R Decorating, 249. Time For You Horsham, 255. MJM Professional Car Valeting, 256. AB Mobile Valeting & Detailing, 257. Monkman Mobile Valeting
+- **Overig** (20): 232. Style and Serenity, 233. Cuti-Calls, 234. Crombie and Sadler, 235. The Will Writing Group, 237. SPW Wealth Protection Services, 238. Georgielocks Irish Dance Shop, 239. O'Brien School of Irish Dancing, 240. Jackie Ray Automatic Driving Lessons, 241. Graham West Driver Training, 242. Total Clearance, 258. Stella Woodman, 259. Jane Glover, 260. Lesley Vincent, 261. Penny Harrison, 262. Helen Godbolt, 263. Sarah James, 264. Patrick Garrett, 265. Jo Eccles, 266. Penny Bradshaw, 267. Gillian Brightwell
 
 ### Ierland (34)
 
-- **Kappers & schoonheid** (7): 173. LA Beauty Clinic, 174. Crudge's Barber Shop, 185. Gabriel Flynn Barber, 186. Tracey Keaney, 239. The Hair and Beauty Suite, 266. Caroline Diviney Mobile Hair, 267. Hair From Home - Denise Mooney
-- **Cafés & horeca** (17): 172. Café on the Lane, 175. Fig & Olive Café, 176. Brew With A View, 177. 84 Woodfire Pizza, 178. Sweeney's Of Greystones, 179. Hot Stuff (Manorhamilton), 180. Tuck Inn (Manorhamilton), 181. Gurns Restaurant, 182. Village Tea Rooms, 183. Tea Shed Glencar, 232. Liz's Café and Bakery, 233. One19 Coffee Shop, 234. Foley's Indian Cuisine, 235. Tasty Bites, 236. Nino's Takeaway Cafe, 242. The Courthouse, 243. Riverbank
-- **Bakkerijen & zoet** (2): 171. Clonakilty Ice Cream Parlour, 238. Zina's Cakes
-- **Winkels** (6): 170. Revel Clonakilty, 184. Manor Fashions, 237. Peter's Fruit & Veg, 240. Seamus Keenan, 241. Thornton Butchers, 244. Manorhamilton Mart
-- **Schoonheid & verzorging** (1): 269. Style4Paws
-- **Trades & diensten** (1): 268. Moran Gerard
+- **Kappers & schoonheid** (7): 158. LA Beauty Clinic, 159. Crudge's Barber Shop, 170. Gabriel Flynn Barber, 171. Tracey Keaney, 224. The Hair and Beauty Suite, 251. Caroline Diviney Mobile Hair, 252. Hair From Home - Denise Mooney
+- **Cafés & horeca** (17): 157. Café on the Lane, 160. Fig & Olive Café, 161. Brew With A View, 162. 84 Woodfire Pizza, 163. Sweeney's Of Greystones, 164. Hot Stuff (Manorhamilton), 165. Tuck Inn (Manorhamilton), 166. Gurns Restaurant, 167. Village Tea Rooms, 168. Tea Shed Glencar, 217. Liz's Café and Bakery, 218. One19 Coffee Shop, 219. Foley's Indian Cuisine, 220. Tasty Bites, 221. Nino's Takeaway Cafe, 227. The Courthouse, 228. Riverbank
+- **Bakkerijen & zoet** (2): 156. Clonakilty Ice Cream Parlour, 223. Zina's Cakes
+- **Winkels** (6): 155. Revel Clonakilty, 169. Manor Fashions, 222. Peter's Fruit & Veg, 225. Seamus Keenan, 226. Thornton Butchers, 229. Manorhamilton Mart
+- **Schoonheid & verzorging** (1): 254. Style4Paws
+- **Trades & diensten** (1): 253. Moran Gerard
 
 ---
 
@@ -253,7 +253,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 118. Goldilox Hair Salon
+### 103. Goldilox Hair Salon
 
 - **Van:** hello@veyca.dev
 - **Aan:** Goldiloxhairsalonramsey@gmail.com
@@ -284,7 +284,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 119. Jade Jones Hairstylists
+### 104. Jade Jones Hairstylists
 
 - **Van:** hello@veyca.dev
 - **Aan:** Jjhairdressing@icloud.com
@@ -314,7 +314,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 120. Lasting Impressions
+### 105. Lasting Impressions
 
 - **Van:** hello@veyca.dev
 - **Aan:** Lastingimpressionsramsey@yahoo.com
@@ -345,7 +345,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 121. Ace of Blades
+### 106. Ace of Blades
 
 - **Van:** hello@veyca.dev
 - **Aan:** dogan511@hotmail.co.uk
@@ -376,7 +376,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 122. Aesthetics Beauty by Martina Mackay
+### 107. Aesthetics Beauty by Martina Mackay
 
 - **Van:** hello@veyca.dev
 - **Aan:** martina@aestheticsbeautyinverurie.co.uk
@@ -407,7 +407,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 123. Alanna's Beauty Houz
+### 108. Alanna's Beauty Houz
 
 - **Van:** hello@veyca.dev
 - **Aan:** alannasbeautyhouz@outlook.com
@@ -438,7 +438,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 125. Belle Marie
+### 110. Belle Marie
 
 - **Van:** hello@veyca.dev
 - **Aan:** rhea@bellemarie.co.uk
@@ -468,7 +468,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 126. Cushty Cut Barber
+### 111. Cushty Cut Barber
 
 - **Van:** hello@veyca.dev
 - **Aan:** cushtycut.barbershop@gmail.com
@@ -499,7 +499,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 127. Dainty Doll Beauty Studio
+### 112. Dainty Doll Beauty Studio
 
 - **Van:** hello@veyca.dev
 - **Aan:** daintydollaberdeen@yahoo.co.uk
@@ -530,7 +530,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 128. Grade A Barbers
+### 113. Grade A Barbers
 
 - **Van:** hello@veyca.dev
 - **Aan:** gradeabarbers@outlook.com
@@ -561,7 +561,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 129. Inverurie Nails & Spa
+### 114. Inverurie Nails & Spa
 
 - **Van:** hello@veyca.dev
 - **Aan:** inverurie.nails8@gmail.com
@@ -592,7 +592,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 130. Jolie Nails & Spa
+### 115. Jolie Nails & Spa
 
 - **Van:** hello@veyca.dev
 - **Aan:** jolienail2025@gmail.com
@@ -623,7 +623,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 131. Kasa Hair Studio
+### 116. Kasa Hair Studio
 
 - **Van:** hello@veyca.dev
 - **Aan:** kasahairstudio@outlook.com
@@ -654,7 +654,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 132. Loxx + Toxx
+### 117. Loxx + Toxx
 
 - **Van:** hello@veyca.dev
 - **Aan:** melaniebventurini@hotmail.co.uk
@@ -685,7 +685,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 133. Nail Avenue
+### 118. Nail Avenue
 
 - **Van:** hello@veyca.dev
 - **Aan:** nailavenue.lynn@gmail.com
@@ -716,7 +716,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 134. Paula Garrow Beauty
+### 119. Paula Garrow Beauty
 
 - **Van:** hello@veyca.dev
 - **Aan:** paula.garrow@hotmail.co.uk
@@ -747,7 +747,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 135. RM Hair Studio
+### 120. RM Hair Studio
 
 - **Van:** hello@veyca.dev
 - **Aan:** rmhairstudio16@gmail.com
@@ -778,7 +778,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 136. The Hair Bothy
+### 121. The Hair Bothy
 
 - **Van:** hello@veyca.dev
 - **Aan:** thehairbothy@mail.uk
@@ -809,7 +809,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 137. GLOW BEAUTY
+### 122. GLOW BEAUTY
 
 - **Van:** hello@veyca.dev
 - **Aan:** glowbeauty141@outlook.com
@@ -840,7 +840,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 189. Kreations Hair Salon
+### 174. Kreations Hair Salon
 
 - **Van:** hello@veyca.dev
 - **Aan:** Kreations200@hotmail.com
@@ -871,7 +871,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 231. Tangled – Hair by Laura
+### 216. Tangled – Hair by Laura
 
 - **Van:** hello@veyca.dev
 - **Aan:** tangledlor@gmail.com
@@ -902,7 +902,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 262. Bello Beau Beauty
+### 247. Bello Beau Beauty
 
 - **Van:** hello@veyca.dev
 - **Aan:** info@bellobeaubeauty.co.uk
@@ -987,59 +987,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 14. The Happy Bap
-
-- **Van:** hello@veyca.dev
-- **Aan:** thehappybap@yahoo.co.uk
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for The Happy Bap — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** UK_OUTREACH_CONCEPTEN.txt
-
-```text
-Hi The Happy Bap team,
-
-Your café in Bishops Castle doesn't have a website. People searching for subs, soups, salads, and cakes in your area are finding competitors who do.
-
-A website shows your menu, prices, and opening hours — and lets people order online.
-
-I'm Rafael from veyca.dev. I build clean websites for cafés and takeaways. One-off price, no monthly fees.
-
-Can I send you a proposal?
-
-Best,  
-Rafael  
-veyca.dev  
-https://veyca.dev
-```
-
-### 15. Herbies Cafe
-
-- **Van:** hello@veyca.dev
-- **Aan:** secp28@hotmail.co.uk
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Herbies Cafe — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** UK_OUTREACH_CONCEPTEN.txt
-
-```text
-Hi Herbies Cafe team,
-
-Your café in Bishops Castle doesn't have a website. Local customers searching for hot and cold food in your area are finding businesses that do.
-
-A website shows your menu, opening hours, and lets people order online.
-
-I'm Rafael from veyca.dev. I build simple websites for cafés. One-off price, no ongoing fees.
-
-Interested?
-
-Best,  
-Rafael  
-veyca.dev  
-https://veyca.dev
-```
-
-### 18. The Lyric Café and Takeaway
+### 16. The Lyric Café and Takeaway
 
 - **Van:** hello@veyca.dev
 - **Aan:** janelyric@hotmail.com
@@ -1065,33 +1013,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 19. Doreen's Cafe
-
-- **Van:** hello@veyca.dev
-- **Aan:** doreenscornercafe@gmail.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Doreen's Cafe — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** UK_OUTREACH_CONCEPTEN.txt
-
-```text
-Hi Doreen,
-
-Your cafe at 159 Fartown, Pudsey (LS28 8HN) doesn't have a website. People searching for breakfast and home-cooked food in Pudsey are finding competitors who do.
-
-A website shows your menu, prices, and opening hours — and lets people order online.
-
-I'm Rafael from veyca.dev. I build simple websites for cafés. One-off price, no ongoing fees.
-
-Can I send you a proposal?
-
-Best,  
-Rafael  
-veyca.dev  
-https://veyca.dev
-```
-
-### 20. By The Quayside
+### 17. By The Quayside
 
 - **Van:** hello@veyca.dev
 - **Aan:** bythequayside.blakeney@gmail.com
@@ -1117,7 +1039,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 21. Fat Ted's Streat Food
+### 18. Fat Ted's Streat Food
 
 - **Van:** hello@veyca.dev
 - **Aan:** crew@fatteds.com
@@ -1143,7 +1065,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 22. The Old Rock Shop Bistro
+### 19. The Old Rock Shop Bistro
 
 - **Van:** hello@veyca.dev
 - **Aan:** info@theoldrockshopbistro.co.uk
@@ -1169,7 +1091,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 23. Madeleines of Aylsham
+### 20. Madeleines of Aylsham
 
 - **Van:** hello@veyca.dev
 - **Aan:** madeleinesofaylsham@gmail.com
@@ -1195,7 +1117,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 24. Holt Fish Bar
+### 21. Holt Fish Bar
 
 - **Van:** hello@veyca.dev
 - **Aan:** mg48lg84@aol.com
@@ -1221,7 +1143,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 25. Dave's Fish Bar & Restaurant
+### 22. Dave's Fish Bar & Restaurant
 
 - **Van:** hello@veyca.dev
 - **Aan:** daves.sheringham@btconnect.com
@@ -1247,69 +1169,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 81. The Village Cafe
-
-- **Van:** hello@veyca.dev
-- **Aan:** villagecafeabbots@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01923 270093
-- **Onderwerp:** Website for The Village Cafe — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi The Village Cafe team,
-
-I came across your café on 32 High St, Abbots Langley (WD5 0AR) and noticed you don't have a website yet. That means every day, people in Abbots Langley search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 82. The Tic Tocory
-
-- **Van:** hello@veyca.dev
-- **Aan:** marleyloulou@me.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01424 814554
-- **Onderwerp:** Website for The Tic Tocory — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi The Tic Tocory team,
-
-I came across your bespoke tearoom at 3 The Lyndens, Pett Rd, Hastings (TN35 4HD) and noticed you don't have a website yet. That means every day, people in Pett, Hastings search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 84. Braemou Inn
+### 79. Braemou Inn
 
 - **Van:** hello@veyca.dev
 - **Aan:** cyoung75@btinternet.com
@@ -1340,7 +1200,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 85. The Duffus Inn
+### 80. The Duffus Inn
 
 - **Van:** hello@veyca.dev
 - **Aan:** theduffusinn@hotmail.com
@@ -1371,7 +1231,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 86. The Station Hotel
+### 81. The Station Hotel
 
 - **Van:** hello@veyca.dev
 - **Aan:** debstationhotel@aol.com
@@ -1402,37 +1262,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 89. The Sandwich Bar
-
-- **Van:** hello@veyca.dev
-- **Aan:** ramseysbar@gmail.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for The Sandwich Bar — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi The Sandwich Bar team,
-
-I came across your breakfast and lunch spot at 84 High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 90. Leo's Café Bar and Bistro
+### 83. Leo's Café Bar and Bistro
 
 - **Van:** hello@veyca.dev
 - **Aan:** leoscafebistrouk@gmail.com
@@ -1462,99 +1292,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 92. Great Whyte Cafe
-
-- **Van:** hello@veyca.dev
-- **Aan:** thegreatwhytecoffee@hotmail.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01487 209334
-- **Onderwerp:** Website for Great Whyte Cafe — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Great Whyte Cafe team,
-
-I came across your family-owned café at 38 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 93. Farmer's Coffee Shop
-
-- **Van:** hello@veyca.dev
-- **Aan:** farmerscs@yahoo.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Farmer's Coffee Shop — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Farmer's Coffee Shop team,
-
-I came across your local café at 18 Great Whyte, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 109. Caffi Banc
-
-- **Van:** hello@veyca.dev
-- **Aan:** cemaes@outlook.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01407 710004
-- **Onderwerp:** Website for Caffi Banc — veyca.dev
-- **Categorie:** Cafés & horeca · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Caffi Banc team,
-
-I came across your vintage-style café at 36 High Street, Cemaes (LL67 0HL) and noticed you don't have a website yet. That means every day, people in Cemaes, Anglesey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 111. Middle House Kitchen & Deli
+### 96. Middle House Kitchen & Deli
 
 - **Van:** hello@veyca.dev
 - **Aan:** middlehousekitchen@yahoo.com
@@ -1585,7 +1323,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 114. The Nomadic Kitchen
+### 99. The Nomadic Kitchen
 
 - **Van:** hello@veyca.dev
 - **Aan:** sarahleary@sky.com
@@ -1616,7 +1354,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 161. Val Kirkham & Alison Coe (Catering4Parwich)
+### 146. Val Kirkham & Alison Coe (Catering4Parwich)
 
 - **Van:** hello@veyca.dev
 - **Aan:** valandjohn.kirkham123@btinternet.com
@@ -1647,7 +1385,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 187. Kings Cafe Shipdham
+### 172. Kings Cafe Shipdham
 
 - **Van:** hello@veyca.dev
 - **Aan:** kingscafeshipdham@hotmail.com
@@ -1678,7 +1416,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 188. Greyhound Inn Hickling
+### 173. Greyhound Inn Hickling
 
 - **Van:** hello@veyca.dev
 - **Aan:** greyhoundfrontofhouse@gmail.com
@@ -1709,7 +1447,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 198. Bijou by the Sea
+### 183. Bijou by the Sea
 
 - **Van:** hello@veyca.dev
 - **Aan:** karen.bijoubythesea@gmail.com
@@ -1740,7 +1478,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 217. New Plough
+### 202. New Plough
 
 - **Van:** hello@veyca.dev
 - **Aan:** thenewplough@gmail.com
@@ -1771,7 +1509,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 218. Plough
+### 203. Plough
 
 - **Van:** hello@veyca.dev
 - **Aan:** ploughshenstone@yahoo.co.uk
@@ -1802,7 +1540,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 219. Carpenters Arms
+### 204. Carpenters Arms
 
 - **Van:** hello@veyca.dev
 - **Aan:** carpenters.arms@outlook.com
@@ -1833,7 +1571,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 220. Grapes Inn
+### 205. Grapes Inn
 
 - **Van:** hello@veyca.dev
 - **Aan:** thegrapesinngoosnargh@gmail.com
@@ -1864,7 +1602,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 221. Swan Hotel
+### 206. Swan Hotel
 
 - **Van:** hello@veyca.dev
 - **Aan:** swanbrewood@hotmail.com
@@ -1895,7 +1633,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 222. Manvers Arms
+### 207. Manvers Arms
 
 - **Van:** hello@veyca.dev
 - **Aan:** themanversarmscotgrave@gmail.com
@@ -1926,7 +1664,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 223. Six Bells
+### 208. Six Bells
 
 - **Van:** hello@veyca.dev
 - **Aan:** sixbellsfelsham@gmail.com
@@ -1957,7 +1695,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 224. Windmill
+### 209. Windmill
 
 - **Van:** hello@veyca.dev
 - **Aan:** windmillpubewshot@gmail.com
@@ -1988,7 +1726,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 245. Greyhound
+### 230. Greyhound
 
 - **Van:** hello@veyca.dev
 - **Aan:** lewisandfoster@hotmail.co.uk
@@ -2019,7 +1757,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 246. Chit Chat Français
+### 231. Chit Chat Français
 
 - **Van:** hello@veyca.dev
 - **Aan:** odilelord@hotmail.com
@@ -2103,7 +1841,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 76. Laura's Kitchen
+### 73. Laura's Kitchen
 
 - **Van:** hello@veyca.dev
 - **Aan:** lauraskitchen1996@gmail.com
@@ -2129,7 +1867,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 91. Loades of Cakes
+### 84. Loades of Cakes
 
 - **Van:** hello@veyca.dev
 - **Aan:** loadesofcakes@outlook.com
@@ -2159,7 +1897,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 94. Windmill Bakery
+### 85. Windmill Bakery
 
 - **Van:** hello@veyca.dev
 - **Aan:** windmill_bakery@yahoo.co.uk
@@ -2189,37 +1927,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 104. Tutti Frutti
-
-- **Van:** hello@veyca.dev
-- **Aan:** tuttifrutti.inverurie@gmail.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Tutti Frutti — veyca.dev
-- **Categorie:** Bakkerijen & zoet · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Tutti Frutti team,
-
-I came across your sweet shop at 10 West High Street, Inverurie (AB51 3SA) and noticed you don't have a website yet. That means every day, people in Inverurie search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 112. Bliss Cakes by Hannah
+### 97. Bliss Cakes by Hannah
 
 - **Van:** hello@veyca.dev
 - **Aan:** Blisscakesbyhannah@gmail.com
@@ -2249,7 +1957,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 115. Good for a Pud
+### 100. Good for a Pud
 
 - **Van:** hello@veyca.dev
 - **Aan:** goodforapud@gmail.com
@@ -2280,7 +1988,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 116. Lisa @thecakecreator_
+### 101. Lisa @thecakecreator_
 
 - **Van:** hello@veyca.dev
 - **Aan:** lisatocher@outlook.com
@@ -2310,7 +2018,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 190. Kelly's Sweet Treats
+### 175. Kelly's Sweet Treats
 
 - **Van:** hello@veyca.dev
 - **Aan:** kellyssweets@btinternet.com
@@ -2341,7 +2049,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 201. Unique Sweets
+### 186. Unique Sweets
 
 - **Van:** hello@veyca.dev
 - **Aan:** uniquesweetsnsavouries@yahoo.co.uk
@@ -2372,7 +2080,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 225. Amy's Sweet Shop
+### 210. Amy's Sweet Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** amyssweetshop@gmail.com
@@ -2431,7 +2139,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 16. Harvest Wholefoods
+### 14. Harvest Wholefoods
 
 - **Van:** hello@veyca.dev
 - **Aan:** harvestwholefoods@btinternet.com
@@ -2457,7 +2165,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 17. Weaver Potatoes
+### 15. Weaver Potatoes
 
 - **Van:** hello@veyca.dev
 - **Aan:** weaverpatch@aol.com
@@ -2483,7 +2191,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 80. Mark Harman Antiques
+### 77. Mark Harman Antiques
 
 - **Van:** hello@veyca.dev
 - **Aan:** mark@markharmanfurniture.co.uk
@@ -2509,7 +2217,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 83. Cottage Store & Post Office
+### 78. Cottage Store & Post Office
 
 - **Van:** hello@veyca.dev
 - **Aan:** cottagestore12@gmail.com
@@ -2540,38 +2248,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 87. Costcutter Hopeman
-
-- **Van:** hello@veyca.dev
-- **Aan:** vktanugrah@outlook.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 01343 835995
-- **Onderwerp:** Website for Costcutter Hopeman — veyca.dev
-- **Categorie:** Winkels · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Costcutter Hopeman team,
-
-I came across your retail store on 19-21 Harbour St, Hopeman and noticed you don't have a website yet. That means every day, people in Hopeman search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 88. Hopeman Post Office Stores
+### 82. Hopeman Post Office Stores
 
 - **Van:** hello@veyca.dev
 - **Aan:** gardinerblyth@gmail.com
@@ -2602,7 +2279,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 95. The Little Fenland Eco Shop
+### 86. The Little Fenland Eco Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** LittleFenlandEco@outlook.com
@@ -2632,7 +2309,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 96. Wades Hardware Store
+### 87. Wades Hardware Store
 
 - **Van:** hello@veyca.dev
 - **Aan:** shop@wades.co.uk
@@ -2662,67 +2339,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 97. 7 Days Convenience Store
-
-- **Van:** hello@veyca.dev
-- **Aan:** Ramsey7days@outlook.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for 7 Days Convenience Store — veyca.dev
-- **Categorie:** Winkels · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi 7 Days Convenience Store team,
-
-I came across your convenience store at 50A Field Road, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 98. Harlequin Party Shop
-
-- **Van:** hello@veyca.dev
-- **Aan:** kaylock51@gmail.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Harlequin Party Shop — veyca.dev
-- **Categorie:** Winkels · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Harlequin Party Shop team,
-
-I came across your party shop at Unit 2, Bodsey Farm, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 99. Adorn Boutique
+### 88. Adorn Boutique
 
 - **Van:** hello@veyca.dev
 - **Aan:** adorn_lifestylestore@gmail.com
@@ -2752,7 +2369,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 100. Best Wishes Cards and Gifts
+### 89. Best Wishes Cards and Gifts
 
 - **Van:** hello@veyca.dev
 - **Aan:** ramseybestwishes@gmail.com
@@ -2782,7 +2399,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 101. Edwards of Upwood Farm Shop
+### 90. Edwards of Upwood Farm Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** h.edwards629@btinternet.com
@@ -2812,7 +2429,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 103. Pet Havens
+### 91. Pet Havens
 
 - **Van:** hello@veyca.dev
 - **Aan:** sales@pethavens.co.uk
@@ -2842,7 +2459,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 105. Sinclair Cycles Loch Leven
+### 92. Sinclair Cycles Loch Leven
 
 - **Van:** hello@veyca.dev
 - **Aan:** sinclaircycles@yahoo.com
@@ -2873,7 +2490,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 106. Marian's of Perth
+### 93. Marian's of Perth
 
 - **Van:** hello@veyca.dev
 - **Aan:** mariansofperth@aol.com
@@ -2904,7 +2521,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 107. McCash's Country Store
+### 94. McCash's Country Store
 
 - **Van:** hello@veyca.dev
 - **Aan:** advicemccash@gmail.com
@@ -2935,7 +2552,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 108. The Card Gallery
+### 95. The Card Gallery
 
 - **Van:** hello@veyca.dev
 - **Aan:** reidhouse@talktalk.net
@@ -2966,38 +2583,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 110. Cemaes Village Venture
-
-- **Van:** hello@veyca.dev
-- **Aan:** villageventure@yahoo.com
-- **CC:** hello@veyca.dev
-- **Telefoon (ter info, niet gebruiken):** 07837 398573
-- **Onderwerp:** Website for Cemaes Village Venture — veyca.dev
-- **Categorie:** Winkels · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Cemaes Village Venture team,
-
-I came across your community shop at 20 High Street, Cemaes (LL67 0HH) and noticed you don't have a website yet. That means every day, people in Cemaes, Anglesey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 113. Whites Gardens
+### 98. Whites Gardens
 
 - **Van:** hello@veyca.dev
 - **Aan:** whitesgarden@gmail.com
@@ -3028,7 +2614,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 124. Aleca Style Collective
+### 109. Aleca Style Collective
 
 - **Van:** hello@veyca.dev
 - **Aan:** aleca@alecastylecollective.co.uk
@@ -3059,7 +2645,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 151. Peter H Gammons Home Furnishing
+### 136. Peter H Gammons Home Furnishing
 
 - **Van:** hello@veyca.dev
 - **Aan:** chris@phgammons.co.uk
@@ -3089,7 +2675,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 196. Thurston Butchers
+### 181. Thurston Butchers
 
 - **Van:** hello@veyca.dev
 - **Aan:** thurstonbutchers@gmail.com
@@ -3120,7 +2706,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 197. Petrichorcharms
+### 182. Petrichorcharms
 
 - **Van:** hello@veyca.dev
 - **Aan:** petrichorcharms@gmail.com
@@ -3150,7 +2736,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 199. Craftworkshop Sedbergh
+### 184. Craftworkshop Sedbergh
 
 - **Van:** hello@veyca.dev
 - **Aan:** craftworkshop@yahoo.com
@@ -3181,7 +2767,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 200. The Meat Hook
+### 185. The Meat Hook
 
 - **Van:** hello@veyca.dev
 - **Aan:** themeathooksedbergh@gmail.com
@@ -3212,7 +2798,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 202. Carol Craig Wooden Toys
+### 187. Carol Craig Wooden Toys
 
 - **Van:** hello@veyca.dev
 - **Aan:** carolcraigwoodentoys@gmail.com
@@ -3243,7 +2829,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 203. Gorse & Hare
+### 188. Gorse & Hare
 
 - **Van:** hello@veyca.dev
 - **Aan:** gorseandhare@gmail.com
@@ -3273,7 +2859,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 204. Cresswell Candles and Melts
+### 189. Cresswell Candles and Melts
 
 - **Van:** hello@veyca.dev
 - **Aan:** cresswellcandlesandmelts@outlook.com
@@ -3304,7 +2890,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 205. Solway Scents
+### 190. Solway Scents
 
 - **Van:** hello@veyca.dev
 - **Aan:** l.mcharrie@aol.com
@@ -3335,7 +2921,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 206. White Hare Crafts
+### 191. White Hare Crafts
 
 - **Van:** hello@veyca.dev
 - **Aan:** Whiteharecrafts@gmail.com
@@ -3365,7 +2951,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 207. Dumfries Farmers' Market
+### 192. Dumfries Farmers' Market
 
 - **Van:** hello@veyca.dev
 - **Aan:** dfsfarmersmarket@gmail.com
@@ -3395,7 +2981,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 208. S. Waind & Sons Ltd
+### 193. S. Waind & Sons Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** Thewainds@btinternet.com
@@ -3426,7 +3012,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 209. Home Decorating Centre
+### 194. Home Decorating Centre
 
 - **Van:** hello@veyca.dev
 - **Aan:** homedecoratingcentre@gmail.com
@@ -3457,7 +3043,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 210. Palfrey & Hall
+### 195. Palfrey & Hall
 
 - **Van:** hello@veyca.dev
 - **Aan:** hello@palfreyandhall.co.uk
@@ -3488,7 +3074,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 211. Robbins Flowers
+### 196. Robbins Flowers
 
 - **Van:** hello@veyca.dev
 - **Aan:** robbinsbespokeflowers@gmail.com
@@ -3519,7 +3105,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 212. A. Teasdale Family Butchers
+### 197. A. Teasdale Family Butchers
 
 - **Van:** hello@veyca.dev
 - **Aan:** ateasdalebutchers@gmail.com
@@ -3550,7 +3136,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 213. J G Jones Butchers
+### 198. J G Jones Butchers
 
 - **Van:** hello@veyca.dev
 - **Aan:** j.jones7071@hotmail.com
@@ -3581,7 +3167,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 214. Fruit Fayre
+### 199. Fruit Fayre
 
 - **Van:** hello@veyca.dev
 - **Aan:** Krfinn@icloud.com
@@ -3612,7 +3198,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 215. Iboski African Shop
+### 200. Iboski African Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** iboskiafricanshop@gmail.com
@@ -3643,7 +3229,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 216. Makola and Beyond Ltd
+### 201. Makola and Beyond Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** makolaandbeyond@gmail.com
@@ -3674,7 +3260,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 226. Penney's Flowers & Craft Centre
+### 211. Penney's Flowers & Craft Centre
 
 - **Van:** hello@veyca.dev
 - **Aan:** penneysflowersandcrafts@gmail.com
@@ -3705,7 +3291,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 227. Mindful Atelier
+### 212. Mindful Atelier
 
 - **Van:** hello@veyca.dev
 - **Aan:** mindfulatelier@gmail.com
@@ -3736,7 +3322,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 228. Miss Madeleines Giftware Emporium
+### 213. Miss Madeleines Giftware Emporium
 
 - **Van:** hello@veyca.dev
 - **Aan:** missmadeleines@icloud.com
@@ -3767,7 +3353,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 229. Hindon Village Stores
+### 214. Hindon Village Stores
 
 - **Van:** hello@veyca.dev
 - **Aan:** hindonvillagestores@gmail.com
@@ -3798,7 +3384,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 265. Jade's Chemist
+### 250. Jade's Chemist
 
 - **Van:** hello@veyca.dev
 - **Aan:** jsp58uk@aol.com
@@ -3831,37 +3417,7 @@ https://veyca.dev
 
 ## Schoonheid & verzorging
 
-### 102. Fallen Moon Tattoo Shop
-
-- **Van:** hello@veyca.dev
-- **Aan:** fallenmoontattoo@gmail.com
-- **CC:** hello@veyca.dev
-- **Onderwerp:** Website for Fallen Moon Tattoo Shop — veyca.dev
-- **Categorie:** Schoonheid & verzorging · UK
-- **Bron:** nieuwe zoekronde
-
-```text
-Hi Fallen Moon Tattoo Shop team,
-
-I came across your tattoo shop at 72a High Street, Ramsey and noticed you don't have a website yet. That means every day, people in Ramsey search Google for what you do — and find your competitors instead of you.
-
-A professional website would let you:
-- Show your products, services and prices online, 24/7
-- Appear in Google when local customers search for you
-- Take enquiries, orders or bookings without answering the phone all day
-- Get more real customers from local searches and online orders, without you chasing them all day
-
-I'm Rafael, the developer and owner of veyca.dev. I build fast, mobile-friendly websites for independent businesses — clean design, quick loading, easy to maintain. One-off price, no monthly subscriptions, no hidden fees.
-
-Can I send you a short, no-obligation proposal showing what your site could look like?
-
-Best regards,
-Rafael
-veyca.dev
-https://veyca.dev
-```
-
-### 138. Sue Quinton Earwax Removal & Foot Clinic
+### 123. Sue Quinton Earwax Removal & Foot Clinic
 
 - **Van:** hello@veyca.dev
 - **Aan:** susiequinton1@gmail.com
@@ -3892,7 +3448,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 194. Sole Care Mobile Foot Service
+### 179. Sole Care Mobile Foot Service
 
 - **Van:** hello@veyca.dev
 - **Aan:** katherinemonk@yahoo.co.uk
@@ -3923,7 +3479,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 258. Niki Headlam
+### 243. Niki Headlam
 
 - **Van:** hello@veyca.dev
 - **Aan:** headlamfamily@mac.com
@@ -3954,7 +3510,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 259. Ewan Clayton
+### 244. Ewan Clayton
 
 - **Van:** hello@veyca.dev
 - **Aan:** ewanclayton@btinternet.com
@@ -3985,7 +3541,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 260. Sussex Mobile Massage
+### 245. Sussex Mobile Massage
 
 - **Van:** hello@veyca.dev
 - **Aan:** sussexmobilemassage@gmail.com
@@ -4016,7 +3572,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 261. Heart and Sole Foot Clinic
+### 246. Heart and Sole Foot Clinic
 
 - **Van:** hello@veyca.dev
 - **Aan:** heartandsolefootclinic@gmail.com
@@ -4047,7 +3603,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 263. Diane Holman Counselling Service
+### 248. Diane Holman Counselling Service
 
 - **Van:** hello@veyca.dev
 - **Aan:** dianejaneholman@live.co.uk
@@ -4080,7 +3636,7 @@ https://veyca.dev
 
 ## Trades & diensten
 
-### 26. D.A.C. Heating Ltd
+### 23. D.A.C. Heating Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** DAC_heating@hotmail.co.uk
@@ -4106,7 +3662,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 27. Peter Hodges Kitchen Fitter
+### 24. Peter Hodges Kitchen Fitter
 
 - **Van:** hello@veyca.dev
 - **Aan:** Peter.hodges49@btinternet.com
@@ -4132,7 +3688,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 28. Nera Electrical Services
+### 25. Nera Electrical Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** neraelectricalservices@gmail.com
@@ -4158,7 +3714,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 29. Pure Electric Solutions
+### 26. Pure Electric Solutions
 
 - **Van:** hello@veyca.dev
 - **Aan:** leewardmiet@gmail.com
@@ -4184,7 +3740,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 30. Frome Heating and Plumbing
+### 27. Frome Heating and Plumbing
 
 - **Van:** hello@veyca.dev
 - **Aan:** fromeheat@gmail.com
@@ -4210,7 +3766,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 31. Chris Seviour Building Services
+### 28. Chris Seviour Building Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** cmseviour@gmail.com
@@ -4236,7 +3792,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 32. CMP Complete Ltd
+### 29. CMP Complete Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** cmpcompleteltd@gmail.com
@@ -4262,7 +3818,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 33. David Taylor Electrical Services Limited
+### 30. David Taylor Electrical Services Limited
 
 - **Van:** hello@veyca.dev
 - **Aan:** office.dtes@gmail.com
@@ -4288,7 +3844,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 34. City Bright Electrics
+### 31. City Bright Electrics
 
 - **Van:** hello@veyca.dev
 - **Aan:** citybrightelectrics@outlook.com
@@ -4314,7 +3870,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 35. Rob Cassettari (North Hinksey Construction)
+### 32. Rob Cassettari (North Hinksey Construction)
 
 - **Van:** hello@veyca.dev
 - **Aan:** robnhc@virginmedia.com
@@ -4340,7 +3896,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 36. Leo Eastley (Cabinet Maker/Carpenter)
+### 33. Leo Eastley (Cabinet Maker/Carpenter)
 
 - **Van:** hello@veyca.dev
 - **Aan:** leoeastley@gmail.com
@@ -4366,7 +3922,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 37. Jonathan Everett (Lockwood Carpentry)
+### 34. Jonathan Everett (Lockwood Carpentry)
 
 - **Van:** hello@veyca.dev
 - **Aan:** j.everett.lwc@gmail.com
@@ -4392,7 +3948,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 38. Carlos Pereira (Carpenter)
+### 35. Carlos Pereira (Carpenter)
 
 - **Van:** hello@veyca.dev
 - **Aan:** carpenteroxford22@gmail.com
@@ -4418,7 +3974,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 39. Rory Whelehan (Gardener)
+### 36. Rory Whelehan (Gardener)
 
 - **Van:** hello@veyca.dev
 - **Aan:** rory@rorlyn.co.uk
@@ -4444,7 +4000,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 40. Dan Driscoll
+### 37. Dan Driscoll
 
 - **Van:** hello@veyca.dev
 - **Aan:** danieldriscoll63@gmail.com
@@ -4470,7 +4026,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 41. Jimi the Handyman
+### 38. Jimi the Handyman
 
 - **Van:** hello@veyca.dev
 - **Aan:** imi.thuri@gmail.com
@@ -4496,7 +4052,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 42. Michael Keane
+### 39. Michael Keane
 
 - **Van:** hello@veyca.dev
 - **Aan:** mickkeane3@gmail.com
@@ -4522,7 +4078,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 43. Thomas Trayhorn
+### 40. Thomas Trayhorn
 
 - **Van:** hello@veyca.dev
 - **Aan:** thomas.trayhorn@btinternet.com
@@ -4548,7 +4104,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 44. Dale Pallett Helping Hand
+### 41. Dale Pallett Helping Hand
 
 - **Van:** hello@veyca.dev
 - **Aan:** dalepallett1979@gmail.com
@@ -4574,7 +4130,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 45. Paul Bonner (Plumbing and Heating)
+### 42. Paul Bonner (Plumbing and Heating)
 
 - **Van:** hello@veyca.dev
 - **Aan:** paul.bonner08@gmail.com
@@ -4600,7 +4156,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 46. Colin Conti (Carpenter & Joiner)
+### 43. Colin Conti (Carpenter & Joiner)
 
 - **Van:** hello@veyca.dev
 - **Aan:** colin.conti@btinternet.com
@@ -4626,7 +4182,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 47. Joe Grice (Property Maintenance)
+### 44. Joe Grice (Property Maintenance)
 
 - **Van:** hello@veyca.dev
 - **Aan:** Jgrice160@googlemail.com
@@ -4652,7 +4208,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 48. KFZM Electrical
+### 45. KFZM Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** kfzmlimited@gmail.com
@@ -4678,7 +4234,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 49. MGA Electrical
+### 46. MGA Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** mgaelectrical.ltd@yahoo.com
@@ -4704,7 +4260,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 50. Moray Coast Window Cleaning
+### 47. Moray Coast Window Cleaning
 
 - **Van:** hello@veyca.dev
 - **Aan:** moraycoastwindowcleaning@gmail.com
@@ -4730,7 +4286,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 51. N King Joinery
+### 48. N King Joinery
 
 - **Van:** hello@veyca.dev
 - **Aan:** nicholasking001@btinternet.com
@@ -4756,7 +4312,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 52. Brodie Decoration
+### 49. Brodie Decoration
 
 - **Van:** hello@veyca.dev
 - **Aan:** enquiries@brodiedecoration.com
@@ -4782,7 +4338,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 53. Bruce Stewart Builders
+### 50. Bruce Stewart Builders
 
 - **Van:** hello@veyca.dev
 - **Aan:** brucestewartbuilders@gmail.com
@@ -4808,7 +4364,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 54. Jim Moore (Building & Joinery)
+### 51. Jim Moore (Building & Joinery)
 
 - **Van:** hello@veyca.dev
 - **Aan:** jim.moore1@btconnect.com
@@ -4834,7 +4390,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 55. Antony Bates Flooring
+### 52. Antony Bates Flooring
 
 - **Van:** hello@veyca.dev
 - **Aan:** Tony
@@ -4860,7 +4416,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 56. Gibsons Electrical
+### 53. Gibsons Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** andrewgibsonelectrical@outlook.com
@@ -4886,7 +4442,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 57. Smithson Carpentry Services Ltd
+### 54. Smithson Carpentry Services Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** iadesm@hotmail.co.uk
@@ -4912,7 +4468,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 58. AJW Carpentry
+### 55. AJW Carpentry
 
 - **Van:** hello@veyca.dev
 - **Aan:** ajwcarpentry2@gmail.com
@@ -4938,7 +4494,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 59. Bradburn Joinery
+### 56. Bradburn Joinery
 
 - **Van:** hello@veyca.dev
 - **Aan:** bradburnw@AOL.com
@@ -4964,7 +4520,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 60. Roberts Carpentry
+### 57. Roberts Carpentry
 
 - **Van:** hello@veyca.dev
 - **Aan:** jonnyroberts81@hotmail.com
@@ -4990,7 +4546,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 61. Seymour Carpentry & Property Services
+### 58. Seymour Carpentry & Property Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** robseymour0001@gmail.com
@@ -5016,7 +4572,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 62. DC Electrical Contractors Ltd
+### 59. DC Electrical Contractors Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** Dean4832@aol.com
@@ -5042,7 +4598,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 63. GDM Electrical
+### 60. GDM Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** gdmelectrical@hotmail.co.uk
@@ -5068,7 +4624,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 64. Howse Electrical
+### 61. Howse Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** grahamhowse@hotmail.com
@@ -5094,7 +4650,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 65. Simon Frankum
+### 62. Simon Frankum
 
 - **Van:** hello@veyca.dev
 - **Aan:** simon_g0wzh@btinternet.com
@@ -5120,7 +4676,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 66. Dale Hudd
+### 63. Dale Hudd
 
 - **Van:** hello@veyca.dev
 - **Aan:** dale@e-scapes.co.uk
@@ -5146,7 +4702,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 67. N&M Builders
+### 64. N&M Builders
 
 - **Van:** hello@veyca.dev
 - **Aan:** neillaming@yahoo.co.uk
@@ -5172,7 +4728,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 68. Steve Wood
+### 65. Steve Wood
 
 - **Van:** hello@veyca.dev
 - **Aan:** swood42@virginmedia.com
@@ -5198,7 +4754,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 69. Gary See (Electrical)
+### 66. Gary See (Electrical)
 
 - **Van:** hello@veyca.dev
 - **Aan:** gary.see@virgin.net
@@ -5224,7 +4780,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 70. Geoff Bowman (Handyman)
+### 67. Geoff Bowman (Handyman)
 
 - **Van:** hello@veyca.dev
 - **Aan:** geoffbowman14@icloud.com
@@ -5250,7 +4806,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 71. J.A. Electrical
+### 68. J.A. Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** j.a.electical@outlook.com
@@ -5276,7 +4832,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 72. SPH Gardening Services
+### 69. SPH Gardening Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** banjostu2018@gmail.com
@@ -5302,7 +4858,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 73. Andrew Whitaker (Painter & Decorator)
+### 70. Andrew Whitaker (Painter & Decorator)
 
 - **Van:** hello@veyca.dev
 - **Aan:** awhitaker112@googlemail.com
@@ -5328,7 +4884,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 74. Oven Maid
+### 71. Oven Maid
 
 - **Van:** hello@veyca.dev
 - **Aan:** angela@theovenmaid.co.uk
@@ -5354,7 +4910,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 75. Tony Holloway (Decorator)
+### 72. Tony Holloway (Decorator)
 
 - **Van:** hello@veyca.dev
 - **Aan:** Tonyholloway6@outlook.com
@@ -5380,7 +4936,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 77. J.Harvey Gardens & Stonework
+### 74. J.Harvey Gardens & Stonework
 
 - **Van:** hello@veyca.dev
 - **Aan:** jharveystonework@gmail.com
@@ -5406,7 +4962,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 78. Keeping Klean (Window Cleaning)
+### 75. Keeping Klean (Window Cleaning)
 
 - **Van:** hello@veyca.dev
 - **Aan:** Keepingklean22@gmail.com
@@ -5432,7 +4988,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 79. Kaye Sowden (Family Tree Research)
+### 76. Kaye Sowden (Family Tree Research)
 
 - **Van:** hello@veyca.dev
 - **Aan:** kayesowden@yahoo.co.uk
@@ -5458,7 +5014,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 117. Culworth Garage
+### 102. Culworth Garage
 
 - **Van:** hello@veyca.dev
 - **Aan:** culworthgarage@aol.com
@@ -5489,7 +5045,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 139. SC Garden Care
+### 124. SC Garden Care
 
 - **Van:** hello@veyca.dev
 - **Aan:** scgardencare@putanota.com
@@ -5520,7 +5076,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 140. Thirteen Hammers
+### 125. Thirteen Hammers
 
 - **Van:** hello@veyca.dev
 - **Aan:** thirteenhammers@outlook.com
@@ -5551,7 +5107,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 141. Tullochs of Cummingston
+### 126. Tullochs of Cummingston
 
 - **Van:** hello@veyca.dev
 - **Aan:** info@tullochofcummingston.co.uk
@@ -5582,7 +5138,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 142. Sandy Lane Motor Services
+### 127. Sandy Lane Motor Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** sandylanemotorservices@btconnect.com
@@ -5613,7 +5169,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 143. Dan's Garden Services
+### 128. Dan's Garden Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** Info@dansgardenservices.org.uk
@@ -5644,7 +5200,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 144. Callowhill Traditional Windows
+### 129. Callowhill Traditional Windows
 
 - **Van:** hello@veyca.dev
 - **Aan:** alayton7@hotmail.co.uk
@@ -5675,7 +5231,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 145. Ben Anthony Welding and Fabrication
+### 130. Ben Anthony Welding and Fabrication
 
 - **Van:** hello@veyca.dev
 - **Aan:** benanthony90@hotmail.com
@@ -5706,7 +5262,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 146. Bishop's Castle Building Supplies
+### 131. Bishop's Castle Building Supplies
 
 - **Van:** hello@veyca.dev
 - **Aan:** bishopscastlebuildingsupplies@gmail.com
@@ -5737,7 +5293,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 147. Furniture from the Oaks
+### 132. Furniture from the Oaks
 
 - **Van:** hello@veyca.dev
 - **Aan:** joe@furniturefromtheoaks.co.uk
@@ -5768,7 +5324,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 148. Norman Jones Domestic Appliances
+### 133. Norman Jones Domestic Appliances
 
 - **Van:** hello@veyca.dev
 - **Aan:** njdomestics@btinternet.com
@@ -5799,7 +5355,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 149. Ramsey Motors
+### 134. Ramsey Motors
 
 - **Van:** hello@veyca.dev
 - **Aan:** nick.ramseymotors@gmail.com
@@ -5829,7 +5385,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 150. Ramsey Self Store
+### 135. Ramsey Self Store
 
 - **Van:** hello@veyca.dev
 - **Aan:** jade@ramseyselfstore.com
@@ -5859,7 +5415,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 152. Steve Breed Motor Engineers
+### 137. Steve Breed Motor Engineers
 
 - **Van:** hello@veyca.dev
 - **Aan:** stevebreeduk@yahoo.co.uk
@@ -5889,7 +5445,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 153. G Tinkler Ltd
+### 138. G Tinkler Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** g.tinkler.ltd@gmail.com
@@ -5919,7 +5475,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 154. Christopher Pring
+### 139. Christopher Pring
 
 - **Van:** hello@veyca.dev
 - **Aan:** mail@chrispring.co.uk
@@ -5950,7 +5506,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 155. LX Electrical
+### 140. LX Electrical
 
 - **Van:** hello@veyca.dev
 - **Aan:** lxelectricalmaintenance@outlook.com
@@ -5981,7 +5537,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 156. Mayfield Locks and Carpentry
+### 141. Mayfield Locks and Carpentry
 
 - **Van:** hello@veyca.dev
 - **Aan:** Mayfieldlocksandcarpentry@gmail.com
@@ -6012,7 +5568,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 157. The Plumber (Mayfield)
+### 142. The Plumber (Mayfield)
 
 - **Van:** hello@veyca.dev
 - **Aan:** paul_theplumber@btinternet.com
@@ -6043,7 +5599,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 158. Jules Jones Plumbing
+### 143. Jules Jones Plumbing
 
 - **Van:** hello@veyca.dev
 - **Aan:** reallygoodplumbing@outlook.com
@@ -6074,7 +5630,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 159. A & J Builders
+### 144. A & J Builders
 
 - **Van:** hello@veyca.dev
 - **Aan:** andyrobertsanjbuilders@btinternet.com
@@ -6105,7 +5661,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 160. P Beaney Property Services
+### 145. P Beaney Property Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** Paulbeaney@btinternet.com
@@ -6136,7 +5692,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 162. Delia Pegg (Dog Walking & Florist)
+### 147. Delia Pegg (Dog Walking & Florist)
 
 - **Van:** hello@veyca.dev
 - **Aan:** dee.pegg@btinternet.com
@@ -6167,7 +5723,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 163. M Mumford Electrical Ltd
+### 148. M Mumford Electrical Ltd
 
 - **Van:** hello@veyca.dev
 - **Aan:** mathew.mumford@hotmail.com
@@ -6198,7 +5754,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 164. Wingrave Garage
+### 149. Wingrave Garage
 
 - **Van:** hello@veyca.dev
 - **Aan:** wingravegarage@gmail.com
@@ -6229,7 +5785,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 165. Graham Blease
+### 150. Graham Blease
 
 - **Van:** hello@veyca.dev
 - **Aan:** grahamblease@yahoo.com
@@ -6260,7 +5816,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 166. Mark Bowman
+### 151. Mark Bowman
 
 - **Van:** hello@veyca.dev
 - **Aan:** markbowman6619@gmail.com
@@ -6291,7 +5847,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 167. Adrian Bystra
+### 152. Adrian Bystra
 
 - **Van:** hello@veyca.dev
 - **Aan:** adrian.bystra@outlook.com
@@ -6322,7 +5878,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 168. Painted Earth
+### 153. Painted Earth
 
 - **Van:** hello@veyca.dev
 - **Aan:** steve.aladdin@btinternet.com
@@ -6353,7 +5909,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 169. L J Waring
+### 154. L J Waring
 
 - **Van:** hello@veyca.dev
 - **Aan:** leejwaring@btinternet.com
@@ -6384,7 +5940,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 191. Cornish Mole Control
+### 176. Cornish Mole Control
 
 - **Van:** hello@veyca.dev
 - **Aan:** gilesdungey@gmail.com
@@ -6415,7 +5971,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 192. Mel Ensor Plumbing & Heating
+### 177. Mel Ensor Plumbing & Heating
 
 - **Van:** hello@veyca.dev
 - **Aan:** melensor1@aol.com
@@ -6446,7 +6002,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 193. Hamwell Builders
+### 178. Hamwell Builders
 
 - **Van:** hello@veyca.dev
 - **Aan:** hamwellbuilders@gmail.com
@@ -6477,7 +6033,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 195. Kay Luck Psychotherapy
+### 180. Kay Luck Psychotherapy
 
 - **Van:** hello@veyca.dev
 - **Aan:** kay.luck@outlook.com
@@ -6508,7 +6064,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 230. Blades and Spades
+### 215. Blades and Spades
 
 - **Van:** hello@veyca.dev
 - **Aan:** glenchesterton@gmail.com
@@ -6539,7 +6095,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 251. T R Decorating
+### 236. T R Decorating
 
 - **Van:** hello@veyca.dev
 - **Aan:** tony.rothwell@live.co.uk
@@ -6570,7 +6126,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 264. Time For You Horsham
+### 249. Time For You Horsham
 
 - **Van:** hello@veyca.dev
 - **Aan:** horsham@uk.timeforyou.cleaning
@@ -6601,7 +6157,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 270. MJM Professional Car Valeting
+### 255. MJM Professional Car Valeting
 
 - **Van:** hello@veyca.dev
 - **Aan:** mjmprofessionalcarvaleting@duck.com
@@ -6632,7 +6188,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 271. AB Mobile Valeting & Detailing
+### 256. AB Mobile Valeting & Detailing
 
 - **Van:** hello@veyca.dev
 - **Aan:** abmobilevaleting@gmail.com
@@ -6663,7 +6219,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 272. Monkman Mobile Valeting
+### 257. Monkman Mobile Valeting
 
 - **Van:** hello@veyca.dev
 - **Aan:** monkmanvaleting@gmail.com
@@ -6696,7 +6252,7 @@ https://veyca.dev
 
 ## Overig
 
-### 247. Style and Serenity
+### 232. Style and Serenity
 
 - **Van:** hello@veyca.dev
 - **Aan:** styleandserenity@gmail.com
@@ -6727,7 +6283,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 248. Cuti-Calls
+### 233. Cuti-Calls
 
 - **Van:** hello@veyca.dev
 - **Aan:** michelle.brackpool@live.com
@@ -6758,7 +6314,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 249. Crombie and Sadler
+### 234. Crombie and Sadler
 
 - **Van:** hello@veyca.dev
 - **Aan:** crombieandsadler@googlemail.com
@@ -6789,7 +6345,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 250. The Will Writing Group
+### 235. The Will Writing Group
 
 - **Van:** hello@veyca.dev
 - **Aan:** kelly@willwritinggroup.co.uk
@@ -6820,7 +6376,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 252. SPW Wealth Protection Services
+### 237. SPW Wealth Protection Services
 
 - **Van:** hello@veyca.dev
 - **Aan:** spwwealthprotection@gmail.com
@@ -6851,7 +6407,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 253. Georgielocks Irish Dance Shop
+### 238. Georgielocks Irish Dance Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** carrie@georgielocksirishdanceshop.com
@@ -6882,7 +6438,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 254. O'Brien School of Irish Dancing
+### 239. O'Brien School of Irish Dancing
 
 - **Van:** hello@veyca.dev
 - **Aan:** obrien_irishdancing@hotmail.co.uk
@@ -6913,7 +6469,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 255. Jackie Ray Automatic Driving Lessons
+### 240. Jackie Ray Automatic Driving Lessons
 
 - **Van:** hello@veyca.dev
 - **Aan:** jackie.ray@btinternet.com
@@ -6944,7 +6500,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 256. Graham West Driver Training
+### 241. Graham West Driver Training
 
 - **Van:** hello@veyca.dev
 - **Aan:** grahamrwest@outlook.com
@@ -6975,7 +6531,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 257. Total Clearance
+### 242. Total Clearance
 
 - **Van:** hello@veyca.dev
 - **Aan:** waynebeale@ymail.com
@@ -7006,7 +6562,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 273. Stella Woodman
+### 258. Stella Woodman
 
 - **Van:** hello@veyca.dev
 - **Aan:** Stella.woodman@btinternet.com
@@ -7037,7 +6593,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 274. Jane Glover
+### 259. Jane Glover
 
 - **Van:** hello@veyca.dev
 - **Aan:** jane_glover@rocketmail.com
@@ -7067,7 +6623,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 275. Lesley Vincent
+### 260. Lesley Vincent
 
 - **Van:** hello@veyca.dev
 - **Aan:** lesley_vincent@yahoo.com
@@ -7098,7 +6654,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 276. Penny Harrison
+### 261. Penny Harrison
 
 - **Van:** hello@veyca.dev
 - **Aan:** penny.harrison@waitrose.com
@@ -7128,7 +6684,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 277. Helen Godbolt
+### 262. Helen Godbolt
 
 - **Van:** hello@veyca.dev
 - **Aan:** helengodbolt@hotmail.com
@@ -7159,7 +6715,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 278. Sarah James
+### 263. Sarah James
 
 - **Van:** hello@veyca.dev
 - **Aan:** sarahjameswoodwind@hotmail.com
@@ -7190,7 +6746,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 279. Patrick Garrett
+### 264. Patrick Garrett
 
 - **Van:** hello@veyca.dev
 - **Aan:** g.wgarrett3@ntworld.com
@@ -7220,7 +6776,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 280. Jo Eccles
+### 265. Jo Eccles
 
 - **Van:** hello@veyca.dev
 - **Aan:** jo.eccles1@btinternet.com
@@ -7250,7 +6806,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 281. Penny Bradshaw
+### 266. Penny Bradshaw
 
 - **Van:** hello@veyca.dev
 - **Aan:** pennyabradshaw@googlemail.com
@@ -7280,7 +6836,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 282. Gillian Brightwell
+### 267. Gillian Brightwell
 
 - **Van:** hello@veyca.dev
 - **Aan:** Gillianbrightwell@gmail.com
@@ -7317,7 +6873,7 @@ https://veyca.dev
 
 ## Kappers & schoonheid
 
-### 173. LA Beauty Clinic
+### 158. LA Beauty Clinic
 
 - **Van:** hello@veyca.dev
 - **Aan:** labeautyclinic@hotmail.com
@@ -7348,7 +6904,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 174. Crudge's Barber Shop
+### 159. Crudge's Barber Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** crudgesbarbershop@gmail.com
@@ -7379,7 +6935,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 185. Gabriel Flynn Barber
+### 170. Gabriel Flynn Barber
 
 - **Van:** hello@veyca.dev
 - **Aan:** laragy1@yahoo.co.uk
@@ -7410,7 +6966,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 186. Tracey Keaney
+### 171. Tracey Keaney
 
 - **Van:** hello@veyca.dev
 - **Aan:** tracy.keaney@hotmail.com
@@ -7441,7 +6997,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 239. The Hair and Beauty Suite
+### 224. The Hair and Beauty Suite
 
 - **Van:** hello@veyca.dev
 - **Aan:** catherineryan1@live.ie
@@ -7472,7 +7028,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 266. Caroline Diviney Mobile Hair
+### 251. Caroline Diviney Mobile Hair
 
 - **Van:** hello@veyca.dev
 - **Aan:** cdsmobilehairdressing@gmail.com
@@ -7503,7 +7059,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 267. Hair From Home - Denise Mooney
+### 252. Hair From Home - Denise Mooney
 
 - **Van:** hello@veyca.dev
 - **Aan:** denisemooney90@gmail.com
@@ -7536,7 +7092,7 @@ https://veyca.dev
 
 ## Cafés & horeca
 
-### 172. Café on the Lane
+### 157. Café on the Lane
 
 - **Van:** hello@veyca.dev
 - **Aan:** marieshayesard@gmail.com
@@ -7567,7 +7123,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 175. Fig & Olive Café
+### 160. Fig & Olive Café
 
 - **Van:** hello@veyca.dev
 - **Aan:** figandolivecafe@gmail.com
@@ -7598,7 +7154,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 176. Brew With A View
+### 161. Brew With A View
 
 - **Van:** hello@veyca.dev
 - **Aan:** brewwithaview21@gmail.com
@@ -7629,7 +7185,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 177. 84 Woodfire Pizza
+### 162. 84 Woodfire Pizza
 
 - **Van:** hello@veyca.dev
 - **Aan:** 84woodfire@gmail.com
@@ -7660,7 +7216,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 178. Sweeney's Of Greystones
+### 163. Sweeney's Of Greystones
 
 - **Van:** hello@veyca.dev
 - **Aan:** sweenysgreystones@gmail.com
@@ -7691,7 +7247,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 179. Hot Stuff (Manorhamilton)
+### 164. Hot Stuff (Manorhamilton)
 
 - **Van:** hello@veyca.dev
 - **Aan:** sharondando12@gmail.com
@@ -7722,7 +7278,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 180. Tuck Inn (Manorhamilton)
+### 165. Tuck Inn (Manorhamilton)
 
 - **Van:** hello@veyca.dev
 - **Aan:** bneill38@gmail.com
@@ -7753,7 +7309,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 181. Gurns Restaurant
+### 166. Gurns Restaurant
 
 - **Van:** hello@veyca.dev
 - **Aan:** felimgurn@gmail.com
@@ -7784,7 +7340,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 182. Village Tea Rooms
+### 167. Village Tea Rooms
 
 - **Van:** hello@veyca.dev
 - **Aan:** fergusmcgowan@yahoo.co.uk
@@ -7815,7 +7371,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 183. Tea Shed Glencar
+### 168. Tea Shed Glencar
 
 - **Van:** hello@veyca.dev
 - **Aan:** glencarteashed@gmail.com
@@ -7846,7 +7402,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 232. Liz's Café and Bakery
+### 217. Liz's Café and Bakery
 
 - **Van:** hello@veyca.dev
 - **Aan:** lizscafetemplemore@gmail.com
@@ -7877,7 +7433,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 233. One19 Coffee Shop
+### 218. One19 Coffee Shop
 
 - **Van:** hello@veyca.dev
 - **Aan:** one19coffee@gmail.com
@@ -7907,7 +7463,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 234. Foley's Indian Cuisine
+### 219. Foley's Indian Cuisine
 
 - **Van:** hello@veyca.dev
 - **Aan:** foleysindiancuisine@gmail.com
@@ -7938,7 +7494,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 235. Tasty Bites
+### 220. Tasty Bites
 
 - **Van:** hello@veyca.dev
 - **Aan:** tastybitestemplemore@gmail.com
@@ -7969,7 +7525,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 236. Nino's Takeaway Cafe
+### 221. Nino's Takeaway Cafe
 
 - **Van:** hello@veyca.dev
 - **Aan:** susaniannelli409@gmail.com
@@ -8000,7 +7556,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 242. The Courthouse
+### 227. The Courthouse
 
 - **Van:** hello@veyca.dev
 - **Aan:** thcourthouserest@eircom.net
@@ -8031,7 +7587,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 243. Riverbank
+### 228. Riverbank
 
 - **Van:** hello@veyca.dev
 - **Aan:** johnkelly17@live.ie
@@ -8064,7 +7620,7 @@ https://veyca.dev
 
 ## Bakkerijen & zoet
 
-### 171. Clonakilty Ice Cream Parlour
+### 156. Clonakilty Ice Cream Parlour
 
 - **Van:** hello@veyca.dev
 - **Aan:** mkeohane@live.ie
@@ -8095,7 +7651,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 238. Zina's Cakes
+### 223. Zina's Cakes
 
 - **Van:** hello@veyca.dev
 - **Aan:** zinakelly@hotmail.com
@@ -8128,7 +7684,7 @@ https://veyca.dev
 
 ## Winkels
 
-### 170. Revel Clonakilty
+### 155. Revel Clonakilty
 
 - **Van:** hello@veyca.dev
 - **Aan:** revelclonakilty@gmail.com
@@ -8159,7 +7715,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 184. Manor Fashions
+### 169. Manor Fashions
 
 - **Van:** hello@veyca.dev
 - **Aan:** mawn.dympna@gmail.com
@@ -8190,7 +7746,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 237. Peter's Fruit & Veg
+### 222. Peter's Fruit & Veg
 
 - **Van:** hello@veyca.dev
 - **Aan:** peterstemplemore@yahoo.ie
@@ -8221,7 +7777,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 240. Seamus Keenan
+### 225. Seamus Keenan
 
 - **Van:** hello@veyca.dev
 - **Aan:** joannekeenan72@gmail.com
@@ -8252,7 +7808,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 241. Thornton Butchers
+### 226. Thornton Butchers
 
 - **Van:** hello@veyca.dev
 - **Aan:** babethornton@gmail.com
@@ -8283,7 +7839,7 @@ veyca.dev
 https://veyca.dev
 ```
 
-### 244. Manorhamilton Mart
+### 229. Manorhamilton Mart
 
 - **Van:** hello@veyca.dev
 - **Aan:** mhls@eircom.net
@@ -8316,7 +7872,7 @@ https://veyca.dev
 
 ## Schoonheid & verzorging
 
-### 269. Style4Paws
+### 254. Style4Paws
 
 - **Van:** hello@veyca.dev
 - **Aan:** s4pgrooming@gmail.com
@@ -8349,7 +7905,7 @@ https://veyca.dev
 
 ## Trades & diensten
 
-### 268. Moran Gerard
+### 253. Moran Gerard
 
 - **Van:** hello@veyca.dev
 - **Aan:** gerardmoran100@gmail.com
@@ -8382,4 +7938,4 @@ https://veyca.dev
 
 ---
 
-**Einde document — 282 concepten — NIETS VERSTUURD.**
+**Einde document — 267 concepten — NIETS VERSTUURD.**

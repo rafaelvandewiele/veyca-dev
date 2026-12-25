@@ -61,6 +61,23 @@ ALREADY_VERSEND = {
     "naileditbyesther@gmail.com",
     "jana.twinney@gmail.com",
     "jlknight23@yahoo.com",
+    # Verzonden 2026-12-25 (TOP15 V3 batch)
+    "villagecafeabbots@hotmail.com",
+    "ramseysbar@gmail.com",
+    "thegreatwhytecoffee@hotmail.com",
+    "farmerscs@yahoo.com",
+    "doreenscornercafe@gmail.com",
+    "thehappybap@yahoo.co.uk",
+    "secp28@hotmail.co.uk",
+    "cemaes@outlook.com",
+    "marleyloulou@me.com",
+    "tuttifrutti.inverurie@gmail.com",
+    "fallenmoontattoo@gmail.com",
+    "kaylock51@gmail.com",
+    "villageventure@yahoo.com",
+    "Ramsey7days@outlook.com",
+    "ramsey7days@outlook.com",
+    "vktanugrah@outlook.com",
 }
 CC = "hello@veyca.dev"
 
