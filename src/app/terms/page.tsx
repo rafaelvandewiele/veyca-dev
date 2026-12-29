@@ -123,7 +123,7 @@ export default function TermsPage() {
             <a href={`tel:${contact.phone.replaceAll(" ", "")}`} className="text-brand-glow hover:underline">
               {contact.phone}
             </a>
-            .
+            . Postal address: {contact.postalAddress}.
           </p>
         </section>
       </div>
