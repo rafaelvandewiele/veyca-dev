@@ -83,7 +83,7 @@ export default function PrivacyPage() {
             Cloudflare may use technical measures needed to deliver or protect its services. Information about
             Cloudflare’s processing is available in its{" "}
             <a
-              href="https://www.cloudflare.com/privacypolicy/"
+              href="https://www.cloudflare.com/privacypolicy-update/"
               className="text-brand-glow hover:underline"
               target="_blank"
               rel="noreferrer"
