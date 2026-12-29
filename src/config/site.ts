@@ -25,7 +25,7 @@ export const brand = {
   // Full production domain — used for canonical URLs, sitemap, JSON-LD, OG tags.
   url: "https://veyca.dev",
   // Short, one-line description of the brand (used in structured data).
-  tagline: "Developer & digital solutions studio.",
+  tagline: "Independent developer building websites and digital products.",
   // Path to the logo mark, placed in /public. Swap the file to change the mark
   // everywhere it appears (navbar, footer, favicon generation, OG image).
   logo: "/images/logo/veyca-mark.svg",
@@ -50,14 +50,14 @@ export const about = {
   // Short paragraphs rendered in order in the About section. Keep each one
   // focused on a single idea (introduction, approach, interests, philosophy).
   bio: [
-    "I'm the developer behind veyca.dev — a small studio focused on building websites, web applications and digital products that are fast, considered and built to last.",
-    "My approach is to keep things simple: clear structure, clean code and design decisions that serve the people using the product, not just the demo.",
-    "I'm particularly interested in modern web tooling, developer experience and using AI thoughtfully to move faster without cutting corners.",
+    "I'm Rafael, an independent developer and the founder of veyca.dev. I build websites, web applications and digital products, from the first clear brief through implementation and release.",
+    "I care about useful details: clear structure, readable interfaces, dependable behaviour and code that is straightforward to maintain.",
+    "Alongside client work, I develop independent products that let me explore product design, engineering and thoughtful use of AI.",
   ],
   // Short tags describing focus areas / interests, shown as pills under the bio.
-  interests: ["Web Development", "Web Applications", "AI & Automation", "Design Systems"],
+  interests: ["Web Development", "Web Applications", "Product Engineering", "AI & Automation"],
   // A one-line personal working philosophy, displayed as a pull-quote.
-  philosophy: "Good software is simple to use and honest about what it does.",
+  philosophy: "Good software is easy to understand, dependable in use and honest about what it does.",
 };
 
 // ----------------------------------------------------------------------------
@@ -68,16 +68,16 @@ export const about = {
 export const hero = {
   eyebrow: "VEYCA.DEV",
   // Keep this short — it's rendered at very large type sizes.
-  headline: "Building digital experiences that actually work.",
+  headline: "Websites and products, made for real use.",
   // Supporting paragraph under the headline. Only mention services that are
   // actually configured in `services` below.
   description:
-    "veyca.dev is a development studio building modern websites, web applications and digital products — combining clean engineering with considered design.",
-  primaryCta: { label: "View my work", href: "/projects" },
-  secondaryCta: { label: "Let's talk", href: "/contact" },
+    "I'm Rafael, an independent developer in Belgium. I design and build websites, web apps and digital products, with clear interfaces and thoughtful engineering from first idea through release.",
+  primaryCta: { label: "Explore projects", href: "/projects" },
+  secondaryCta: { label: "Start a conversation", href: "/contact" },
   availability: {
     enabled: true,
-    label: "Available for selected projects",
+    label: "Open to selected projects",
   },
 };
 
@@ -95,24 +95,24 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: "Web Development",
-    description: "Modern, responsive websites built for performance, usability and conversion.",
+    title: "Websites",
+    description: "Responsive websites with clear content, accessible interactions and a setup that is straightforward to maintain.",
     icon: "Code2",
   },
   {
-    title: "Web Applications",
-    description: "Custom web applications and interactive digital products, from idea to deployment.",
+    title: "Web applications",
+    description: "Interactive products with the accounts, data and workflows people need to get things done.",
     icon: "LayoutPanelTop",
   },
   {
-    title: "AI & Automation",
-    description: "AI-powered tools and automation that remove repetitive work from your workflow.",
-    icon: "Sparkles",
+    title: "Product engineering",
+    description: "Practical product development from a clear first version through implementation and release.",
+    icon: "Layers",
   },
   {
-    title: "Digital Experiences",
-    description: "Custom digital experiences that combine thoughtful design with solid engineering.",
-    icon: "Layers",
+    title: "Integrations & automation",
+    description: "Useful connections between services and small automations for repetitive tasks.",
+    icon: "Zap",
   },
 ];
 
@@ -133,6 +133,7 @@ export type Project = {
   image: string;
   technologies: string[];
   liveUrl?: string;
+  liveUrlLabel?: string;
   githubUrl?: string;
   featured?: boolean;
   // Longer-form detail shown in the project detail view.
@@ -184,6 +185,7 @@ export const projects: Project[] = [
     image: "/images/projects/kerpini-project-card.svg",
     technologies: ["TypeScript", "Vite", "Cloudflare Workers", "Stripe", "Resend"],
     liveUrl: "https://kerpini.xqfqxg8kwn.workers.dev/",
+    liveUrlLabel: "Open preview",
     githubUrl: "",
     featured: false,
     detail: {
@@ -226,8 +228,8 @@ export const projects: Project[] = [
   },
   {
     slug: "deeplens",
-    title: "Deeplens",
-    description: "Open-source tool that checks if an image or a video was created by a human or generated by AI.",
+    title: "DeepLens",
+    description: "An open-source image and video analysis tool that uses local heuristics to assess whether media may be AI-generated.",
     category: "Web Application",
     year: "2026",
     image: "/images/projects/deeplens-logo.svg",
@@ -236,33 +238,33 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/rafaelvandewiele/Deeplens",
     featured: false,
     detail: {
-      overview: "DeepLens is a free, open-source tool that analyses images and videos to determine whether they were created by a human or generated by AI. It uses multiple heuristic analysis techniques — no external APIs, no cloud services — everything runs locally on your machine.",
-      problem: "People don't know what's real anymore.",
-      solution: "This let people know if an image or video was created by human or generated by AI.",
-      role: "Design, development and content.",
-      outcome: "An open-source tool free available for everyone.",
+      overview: "DeepLens is a free, open-source image and video analysis tool. It runs several heuristic checks locally, without sending media to external APIs.",
+      problem: "As generated media becomes easier to share, people need more context before deciding whether an image or video may be AI-generated.",
+      solution: "DeepLens analyses media locally and presents heuristic signals as clues to consider, rather than proof of who created it.",
+      role: "Product concept, interface design, development and project content.",
+      outcome: "A free, open-source prototype for privacy-conscious local media analysis, with results that avoid claiming certainty about authorship.",
     },
   },
   {
     slug: "veyca-dev",
     title: "veyca.dev",
-    description: "The design and build of this personal brand and portfolio site.",
+    description: "A personal portfolio and project catalogue for veyca.dev.",
     category: "Web Development",
     year: "2026",
     image: "/images/projects/veyca.dev.png",
-    technologies: ["TypeScript", "CSS", "JavaScript"],
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Cloudflare Pages"],
     liveUrl: "https://veyca.dev",
     githubUrl: "",
     featured: false,
     detail: {
       overview:
-        "A ground-up personal brand and portfolio site built to present veyca.dev's work clearly and load fast on any device.",
+        "veyca.dev is Rafael's portfolio and independent development studio, bringing project work, case studies and contact information together in one place.",
       problem:
-        "Needed a single, credible place to point potential clients that reflected the quality of the work, not a generic template.",
+        "A growing set of projects needed a clear home where visitors could understand each product and get in touch without digging through separate links.",
       solution:
-        "A static, config-driven Next.js site with a strict design system so all content can be edited from one file without touching components.",
-      role: "Design, engineering and content.",
-      outcome: "A fast, accessible, fully responsive site ready to deploy on Cloudflare Pages.",
+        "A responsive, static Next.js site uses a shared design system and a central content file to keep pages consistent and straightforward to update.",
+      role: "I designed and built the site, wrote its content, assembled the project case studies and set up its static deployment.",
+      outcome: "A live portfolio with responsive pages, project case studies and a direct contact path.",
     },
   },
 ];
@@ -285,7 +287,7 @@ export const technologies: Technology[] = [
   { name: "React", icon: "Atom", url: "https://react.dev" },
   { name: "Next.js", icon: "Triangle", url: "https://nextjs.org" },
   { name: "Python", icon: "FileCode", url: "https://www.python.org" },
-  { name: "HTML", icon: "FileCode3", url: "html.spec.whatwg.org/multipage/" },
+  { name: "HTML", icon: "FileCode3", url: "https://html.spec.whatwg.org/multipage/" },
   { name: "FastAPI", icon: "Zap", url: "https://fastapi.tiangolo.com" },
   { name: "Node.js", icon: "Hexagon", url: "https://nodejs.org" },
   { name: "Git", icon: "GitBranch", url: "https://git-scm.com" },
@@ -307,45 +309,39 @@ export type TimelineEntry = {
 
 export const timeline: TimelineEntry[] = [
   {
-    year: "2026 - 2027",
-    title: "Traugily",
-    description: "Building an online fitness-coaching app, with product development in progress.",
-    type: "milestone",
-  },
-  {
     year: "2026",
     title: "Submoss",
-    description: "Built and deployed a subscription tracker for renewals, cancellation dates, account sync and exports.",
+    description: "Built and launched a subscription tracker for renewals, cancellation dates, account sync and exports.",
     type: "milestone",
   },
   {
     year: "2026",
     title: "Kerpini",
-    description: "Developing an original geography game with five map-based modes, six languages and friend or room leaderboards.",
+    description: "Developing an original geography game with map-based modes, six languages and friend or room leaderboards.",
     type: "milestone",
   },
   {
     year: "2026",
     title: "Civori",
-    description: "Building a Belgian political research assistant that compares party-aligned arguments with cited sources.",
+    description: "Building a Belgian political research assistant for exploring party positions alongside cited public sources.",
     type: "milestone",
   },
   {
     year: "2026",
     title: "Website development",
-    description: "Creating websites for companies and local businesses.",
+    description: "Designing and building websites for companies and local businesses.",
     type: "milestone",
   },
   {
     year: "2026",
     title: "Swatchwell",
-    description: "Building a wardrobe app that combines personal color guidance with practical outfit suggestions.",
+    description: "Developing a wardrobe app that combines personal color guidance with practical outfit suggestions.",
     type: "milestone",
   },
   {
     year: "2026",
     title: "veyca.dev",
-    description: "Started building veyca.dev as a dedicated development brand and studio.",
+    description: "Launched veyca.dev as a home for independent development work and project case studies.",
     type: "milestone",
   },
   {
@@ -397,11 +393,11 @@ export const socials: Social[] = [
 
 // ----------------------------------------------------------------------------
 // 9. CONTACT
-// Contact form configuration.
-// `formEndpoint` can be a form-submission provider URL (e.g. Formspree,
-// Getform) or a mailto: link. If left empty, the contact form falls back
-// to opening the visitor's email client via `mailto:` — see
-// src/components/sections/Contact.tsx for that logic.
+// Contact details and form destination.
+// The form posts to the Cloudflare Pages Function in functions/api/contact.ts.
+// Set RESEND_API_KEY, CONTACT_FROM and CONTACT_TO in the Pages environment to
+// deliver form submissions. Without mail configuration the UI points visitors
+// to the direct email address instead of forwarding submissions elsewhere.
 // ----------------------------------------------------------------------------
 export const contact = {
   email: "hello@veyca.dev",
@@ -432,7 +428,7 @@ export const navCta = { label: "Let's Talk", href: "/contact" };
 // footer's legal row until you have real Privacy/Terms pages.
 // ----------------------------------------------------------------------------
 export const footer = {
-  description: "A development studio building websites, web applications and digital products.",
+  description: "Independent development of websites, web applications and digital products.",
   legal: {
     enabled: true,
     privacyHref: "/privacy",
@@ -447,10 +443,10 @@ export const footer = {
 // ----------------------------------------------------------------------------
 export const seo = {
   // Homepage title: uses service keywords while keeping the brand visible in search results.
-  defaultTitle: "Web Development Studio for Websites & Apps | veyca.dev",
+  defaultTitle: "Independent Web Developer | Websites & Digital Products | veyca.dev",
   titleTemplate: "%s — veyca.dev",
   description:
-    "veyca.dev is a development studio building modern websites, web applications and digital products with clean engineering and considered design.",
+    "Rafael is an independent developer in Belgium building websites, web applications and digital products through veyca.dev.",
   keywords: [
     "veyca.dev",
     "web development",
@@ -473,14 +469,14 @@ export const seo = {
 // ----------------------------------------------------------------------------
 export const theme = {
   base: "#050507",
-  base2: "#0b0b10",
-  surface: "#111118",
-  line: "#18181f",
+  base2: "#0d0d13",
+  surface: "#14141c",
+  line: "#252530",
   ink: "#f5f5f7",
-  muted: "#a1a1aa",
+  muted: "#b1b1bb",
   brand: "#5e17eb",
   brandLight: "#7c3aed",
-  brandGlow: "#a78bfa",
+  brandGlow: "#b8a5ff",
 };
 
 // A single convenience export in case a component wants everything at once.

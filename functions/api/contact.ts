@@ -9,21 +9,20 @@ interface FormData {
   website?: string; // honeypot
 }
 
-const CORS: Record<string, string> = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
-};
-
 function json(data: unknown, status = 200) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { "Content-Type": "application/json; charset=utf-8", ...CORS },
+    headers: { "Content-Type": "application/json; charset=utf-8" },
   });
 }
 
 export async function onRequestPost(context: any) {
   try {
+    const origin = context.request.headers.get("Origin");
+    if (origin && origin !== new URL(context.request.url).origin) {
+      return json({ error: "Please submit this form from the same website." }, 403);
+    }
+
     const body = (await context.request.json()) as FormData;
     const name = String(body.name || "").trim().slice(0, 120);
     const email = String(body.email || "").trim().slice(0, 200);
@@ -66,25 +65,20 @@ export async function onRequestPost(context: any) {
       return json({ ok: true }, 200);
     }
 
-    // 2) Fallback: proxy to the Day Five worker (Resend configured there).
-    const upstream = await fetch("https://dayfive.veyca.dev/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, email, message, company, projectType, business: company, budget: projectType }),
-    });
-    const text = await upstream.text();
-    let data: unknown;
-    try { data = JSON.parse(text); } catch { data = { ok: upstream.ok }; }
-    return new Response(JSON.stringify(data), {
-      status: upstream.status,
-      headers: { "Content-Type": "application/json; charset=utf-8", ...CORS },
-    });
+    return json(
+      { error: "Email delivery is not configured. Please email hello@veyca.dev directly." },
+      503,
+    );
   } catch (err) {
     console.error("Contact form error:", err);
     return json({ error: "Something went wrong. Please email hello@veyca.dev directly." }, 500);
   }
 }
 
-export async function onRequestOptions() {
-  return new Response(null, { status: 204, headers: CORS });
+export async function onRequestOptions(context: any) {
+  const origin = context.request.headers.get("Origin");
+  if (origin && origin !== new URL(context.request.url).origin) {
+    return json({ error: "Please submit this form from the same website." }, 403);
+  }
+  return new Response(null, { status: 204 });
 }

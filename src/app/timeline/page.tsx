@@ -25,11 +25,10 @@ export const metadata: Metadata = {
 export default function TimelinePage() {
   return (
     <>
-      <Container className="pt-40 pb-6 sm:pt-48">
-        {/* This page-level h1 provides a clear document outline above the timeline component. */}
-        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
-          The veyca.dev development journey
-        </h1>
+      <Container className="pt-36 pb-8 sm:pt-40 sm:pb-10">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">VEYCA.DEV</p>
+        <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">My journey</h1>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">Projects and milestones that have shaped the work so far.</p>
       </Container>
       <Timeline />
     </>

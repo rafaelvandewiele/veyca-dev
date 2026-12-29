@@ -156,10 +156,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className="h-full">
       <body className="flex min-h-full flex-col bg-base font-body text-ink antialiased">
+        <a
+          href="#main-content"
+          className="sr-only z-[60] rounded-lg bg-base px-4 py-3 text-sm text-ink focus:fixed focus:left-4 focus:top-4 focus:not-sr-only"
+        >
+          Skip to content
+        </a>
         <StructuredData />
         <MotionConfig reducedMotion="user">
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <main id="main-content" className="flex-1">{children}</main>
           <Footer />
         </MotionConfig>
       </body>

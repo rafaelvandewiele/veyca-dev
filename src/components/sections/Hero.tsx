@@ -20,7 +20,7 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <h1 className="mt-6 font-display text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+            <h1 className="mt-6 max-w-[13ch] font-display text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-6xl">
               {hero.headline}
             </h1>
           </Reveal>
@@ -53,9 +53,11 @@ export function Hero() {
           )}
         </div>
 
-        <div className="flex justify-center lg:justify-end">
-          <HeroPanel />
-        </div>
+        <Reveal delay={0.12}>
+          <div className="flex justify-center lg:justify-end">
+            <HeroPanel />
+          </div>
+        </Reveal>
       </Container>
     </section>
   );

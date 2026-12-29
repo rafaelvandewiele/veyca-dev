@@ -152,7 +152,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-light"
                 >
-                  Visit site <ArrowUpRight size={14} aria-hidden="true" />
+                  {project.liveUrlLabel ?? "Visit site"} <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
               )}
               {project.githubUrl && (

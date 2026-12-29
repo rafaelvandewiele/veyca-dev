@@ -69,10 +69,12 @@ no server required.
 
 ### Contact form
 
-The contact form falls back to a `mailto:` link pre-filled with the
-message if no form provider is configured. To wire up a real submission
-endpoint (e.g. Formspree, Getform, or a Cloudflare Pages Function), set
-`contact.formEndpoint` in `src/config/site.ts` to that endpoint's URL.
+The contact form posts to the Cloudflare Pages Function at
+`functions/api/contact.ts`. Configure `RESEND_API_KEY`, `CONTACT_FROM`
+and `CONTACT_TO` in the Cloudflare Pages project to deliver submissions.
+If email delivery is not configured, the form explains that and visitors
+can use the direct `mailto:` link. Contact submissions are not forwarded
+to another project as a fallback.
 
 ## Project structure
 

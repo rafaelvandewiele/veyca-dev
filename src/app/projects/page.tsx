@@ -25,13 +25,12 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <>
-      <Container className="pt-40 pb-6 sm:pt-48">
-        {/* The page's single h1 gives search engines and visitors a clear topic without changing the visual hierarchy. */}
-        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
-          Web development projects and case studies
-        </h1>
+      <Container className="pt-36 pb-2 sm:pt-40">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">SELECTED WORK</p>
+        <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">Projects</h1>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">Websites, applications and independent products, with the thinking and work behind each one.</p>
       </Container>
-      <ProjectsGrid />
+      <ProjectsGrid showHeading={false} />
     </>
   );
 }
