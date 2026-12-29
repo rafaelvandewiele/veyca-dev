@@ -146,9 +146,6 @@ export type Project = {
 };
 
 // ============================================================================
-// PROJECTS ARRAY — SWATCHWELL IS NOW FEATURED (was Deeplens)
-// ============================================================================
-// ============================================================================
 // PROJECTS ARRAY — SWATCHWELL FEATURED; CURRENT WORK ADDED
 // ============================================================================
 export const projects: Project[] = [
@@ -156,7 +153,7 @@ export const projects: Project[] = [
     slug: "swatchwell",
     title: "Swatchwell",
     description:
-      "A wardrobe and personal colour styling app that turns the clothes you already own into considered, easy-to-wear outfit ideas.",
+      "A wardrobe and personal color styling app that turns the clothes you already own into considered, easy-to-wear outfit ideas.",
     category: "Web & Mobile Application",
     year: "2026",
     image: "/images/projects/swatchwell.jpg",
@@ -166,15 +163,15 @@ export const projects: Project[] = [
     featured: true,
     detail: {
       overview:
-        "Swatchwell helps people make more of the clothes they already own. It brings a digital wardrobe together with personal colour guidance and outfit suggestions, so getting dressed feels more considered and less like guesswork.",
+        "Swatchwell helps people make more of the clothes they already own. It brings a digital wardrobe together with personal color guidance and outfit suggestions, so getting dressed feels more considered and less like guesswork.",
       problem:
         "Choosing an outfit can take time, and general colour advice does not always help someone decide what to wear from their own wardrobe.",
       solution:
-        "A digital wardrobe, seasonal colour analysis and an outfit engine work together to suggest combinations based on garment colours, personal palette and style preferences.",
+        "A digital wardrobe, seasonal color analysis and an outfit engine work together to suggest combinations based on garment colours, personal palette and style preferences.",
       role:
-        "Product design and engineering across web and mobile, including the colour and outfit engines, account and wardrobe sync, localization and subscription flow.",
+        "Product design and engineering across web and mobile, including the color and outfit engines, account and wardrobe sync, localization and subscription flow.",
       outcome:
-        "A cross-platform product with personalized outfit suggestions, colour tools and synchronized wardrobe data, currently being prepared for release.",
+        "A cross-platform product with personalized outfit suggestions, color tools and synchronized wardrobe data, currently being prepared for release.",
     },
   },
   {
@@ -342,7 +339,7 @@ export const timeline: TimelineEntry[] = [
   {
     year: "2026",
     title: "Swatchwell",
-    description: "Building a wardrobe app that combines personal colour guidance with practical outfit suggestions.",
+    description: "Building a wardrobe app that combines personal color guidance with practical outfit suggestions.",
     type: "milestone",
   },
   {
