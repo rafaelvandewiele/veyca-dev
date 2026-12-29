@@ -403,6 +403,7 @@ export const contact = {
   email: "hello@veyca.dev",
   phone: "+32 456 53 87 60",
   location: "Remote — worldwide",
+  postalAddress: "Stas de Richellelaan 27, 9820 Merelbeke-Melle, Belgium",
   headline: "Have a project in mind?",
   description: "Let's build something worth talking about.",
 };
