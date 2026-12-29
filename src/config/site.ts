@@ -29,9 +29,9 @@ export const brand = {
   // Path to the logo mark, placed in /public. Swap the file to change the mark
   // everywhere it appears (navbar, footer, favicon generation, OG image).
   logo: "/images/logo/veyca-mark.svg",
-  // The one official brand colour. Every purple in the UI derives from the
+  // The one official brand color. Every purple in the UI derives from the
   // `--color-brand` CSS token in globals.css, which is set to this value —
-  // if you change the brand colour, update it there, not here.
+  // if you change the brand color, update it there, not here.
   primaryColor: "#5E17EB",
 };
 
@@ -165,9 +165,9 @@ export const projects: Project[] = [
       overview:
         "Swatchwell helps people make more of the clothes they already own. It brings a digital wardrobe together with personal color guidance and outfit suggestions, so getting dressed feels more considered and less like guesswork.",
       problem:
-        "Choosing an outfit can take time, and general colour advice does not always help someone decide what to wear from their own wardrobe.",
+        "Choosing an outfit can take time, and general color advice does not always help someone decide what to wear from their own wardrobe.",
       solution:
-        "A digital wardrobe, seasonal color analysis and an outfit engine work together to suggest combinations based on garment colours, personal palette and style preferences.",
+        "A digital wardrobe, seasonal color analysis and an outfit engine work together to suggest combinations based on garment colors, personal palette and style preferences.",
       role:
         "Product design and engineering across web and mobile, including the color and outfit engines, account and wardrobe sync, localization and subscription flow.",
       outcome:
@@ -466,7 +466,7 @@ export const seo = {
 
 // ----------------------------------------------------------------------------
 // 13. THEME
-// Re-exported so components/config consumers can read raw colour values in
+// Re-exported so components/config consumers can read raw color values in
 // JS (e.g. for inline SVG gradients) without importing globals.css. The
 // source of truth for actual rendering is still the CSS custom properties
 // in src/app/globals.css — keep these two in sync if you change the palette.
