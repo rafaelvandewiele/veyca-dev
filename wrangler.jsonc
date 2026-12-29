@@ -7,11 +7,5 @@
   },
   "assets": {
     "directory": "out"
-  },
-  "services": [
-    {
-      "binding": "CONTACT_MAILER",
-      "service": "veyca-contact-mailer"
-    }
-  ]
+  }
 }
