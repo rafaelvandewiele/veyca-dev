@@ -78,9 +78,9 @@ export default function TermsPage() {
           <h2 className="mb-2 font-semibold text-ink">6. Availability and responsibility</h2>
           <p>
             We work to keep the website useful and available, but temporary interruptions, errors or outdated
-            information can occur. Nothing in these terms excludes or limits a right or responsibility that cannot be
-            excluded or limited under applicable law. Where the law allows, responsibility is assessed in light of
-            the circumstances and the loss directly caused.
+            information can occur. These terms do not exclude or limit statutory rights or liability where an
+            exclusion or limitation is not permitted by law. Any project services are also subject to the separate
+            written agreement for that project.
           </p>
         </section>
 
