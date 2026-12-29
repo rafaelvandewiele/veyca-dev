@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "veyca-contact-mailer",
+  "main": "index.js",
+  "compatibility_date": "2026-12-29",
+  "workers_dev": false,
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "hello@veyca.dev",
+      "allowed_sender_addresses": ["contact@contact.veyca.dev"]
+    }
+  ]
+}
