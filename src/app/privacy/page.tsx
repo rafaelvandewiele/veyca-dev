@@ -69,10 +69,11 @@ export default function PrivacyPage() {
         <section>
           <h2 className="mb-2 font-semibold text-ink">3. Contact form status</h2>
           <p>
-            At the time of this update, email delivery is not configured for the production contact form. A submission
-            can therefore return an error and is not delivered to the inbox or written to an application database.
-            Please email {contact.email} directly if you need to reach veyca.dev. If form delivery is enabled later,
-            this notice will be updated to describe the provider and handling in use.
+            Contact-form submissions are sent by a Cloudflare Pages Function to a private Cloudflare Worker and
+            Cloudflare Email Service. If delivery succeeds, the message is sent to {contact.email}; the email address
+            you provide is used as the reply-to address so Rafael can respond. The form does not write submissions to
+            a site database. If delivery fails, the form displays an error and asks you to contact {contact.email}
+            directly.
           </p>
         </section>
 
@@ -98,9 +99,10 @@ export default function PrivacyPage() {
           <h2 className="mb-2 font-semibold text-ink">5. Who may receive the data?</h2>
           <p>
             Cloudflare processes technical information to host and protect the website and processes contact-form
-            requests as described above. Apple provides iCloud Mail for messages sent directly to the contact email.
-            We do not sell personal data. We may disclose data if we are legally required to do so or need to establish,
-            exercise or defend a legal claim.
+            submissions for email delivery through Cloudflare Email Service. Apple provides iCloud Mail for messages
+            sent directly to the contact email and receives contact-form messages delivered to {contact.email}. We do
+            not sell personal data. We may disclose data if legally required or to establish, exercise or defend a
+            legal claim.
           </p>
         </section>
 
@@ -140,10 +142,11 @@ export default function PrivacyPage() {
             defence of legal claims.
           </p>
           <p className="mt-2">
-            The contact-form function does not write submissions to an application database. Cloudflare’s default
-            Pages Functions logs are available in real time and are not persistently stored; function metrics may be
-            available for up to three months. Provider-side retention is also governed by the providers’ own terms and
-            privacy notices.
+            The contact-form function and mailer do not write submissions to an application database. Contact
+            messages that are delivered are kept in the contact inbox and follow the retention period above. Cloudflare’s
+            default Pages Functions logs are available in real time and are not persistently stored; function metrics
+            may be available for up to three months. Provider-side retention is also governed by the providers’ own
+            terms and privacy notices.
           </p>
         </section>
 
