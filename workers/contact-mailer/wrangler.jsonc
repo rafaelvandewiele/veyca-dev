@@ -4,6 +4,9 @@
   "main": "index.js",
   "compatibility_date": "2026-12-29",
   "workers_dev": false,
+  "observability": {
+    "enabled": false
+  },
   "send_email": [
     {
       "name": "EMAIL",
