@@ -15,7 +15,7 @@ export function ProjectsGrid({
   showViewAll?: boolean;
 }) {
   return (
-    <section id="projects" className="relative py-24 sm:py-32">
+    <section id="projects" className={`relative ${showHeading ? "py-24 sm:py-32" : "pt-8 pb-24 sm:pt-12 sm:pb-32"}`}>
       <Container>
         {showHeading && (
           <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
@@ -25,7 +25,7 @@ export function ProjectsGrid({
               </Reveal>
               <Reveal delay={0.08}>
                 <h2 className="mt-5 max-w-xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-                  What veyca.dev has built.
+                  Products, tools and websites I’ve built.
                 </h2>
               </Reveal>
             </div>

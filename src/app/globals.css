@@ -11,18 +11,18 @@
 :root {
   /* Backgrounds, darkest to lightest */
   --veyca-base: #050507; /* page background */
-  --veyca-base-2: #0b0b10; /* secondary background (alternating sections) */
-  --veyca-surface: #111118; /* cards / panels */
-  --veyca-line: #18181f; /* borders, dividers, elevated surfaces */
+  --veyca-base-2: #0d0d13; /* secondary background (alternating sections) */
+  --veyca-surface: #14141c; /* cards / panels */
+  --veyca-line: #252530; /* borders, dividers, elevated surfaces */
 
   /* Text */
   --veyca-ink: #f5f5f7; /* primary text */
-  --veyca-muted: #a1a1aa; /* secondary text */
+  --veyca-muted: #b1b1bb; /* secondary text */
 
   /* Brand */
   --veyca-brand: #5e17eb; /* veyca.dev purple — the one true brand colour */
   --veyca-brand-light: #7c3aed; /* lighter accent, gradients & hovers */
-  --veyca-brand-glow: #a78bfa; /* subtle highlight, small accents only */
+  --veyca-brand-glow: #b8a5ff; /* subtle highlight, small accents only */
 }
 
 /* Maps the raw brand values above onto Tailwind v4 theme tokens, so
@@ -111,8 +111,8 @@ body {
    competing with content. Applied via utility classes below.
 ============================================================================ */
 .bg-grid {
-  background-image: linear-gradient(to right, rgba(245, 245, 247, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(245, 245, 247, 0.035) 1px, transparent 1px);
+  background-image: linear-gradient(to right, rgba(245, 245, 247, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 245, 247, 0.025) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 

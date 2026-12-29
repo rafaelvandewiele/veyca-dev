@@ -26,14 +26,13 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <Container className="pt-40 pb-6 sm:pt-48">
-        {/* This explicit h1 makes the purpose of the contact page clear to both people and crawlers. */}
-        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
-          Contact veyca.dev for web development
-        </h1>
+      <Container className="pt-36 pb-2 sm:pt-40">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">GET IN TOUCH</p>
+        <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">Contact</h1>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">Have a project, a collaboration idea or a question? Send a note and I’ll get back to you by email.</p>
       </Container>
-      <Socials />
       <Contact />
+      <Socials />
     </>
   );
 }

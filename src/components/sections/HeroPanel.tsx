@@ -1,91 +1,74 @@
-"use client";
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { projects } from "@/config/site";
 
-import { motion } from "framer-motion";
-
-// Lines shown inside the floating "build" panel — deliberately generic
-// build-log phrasing rather than a literal terminal, so it reads as "veyca.dev
-// builds things" without pretending to be a real shell.
-const LOG_LINES = [
-  { label: "site", detail: "compiling routes", status: "ok" },
-  { label: "assets", detail: "optimizing images", status: "ok" },
-  { label: "styles", detail: "generating tokens", status: "ok" },
-  { label: "build", detail: "0 errors, 0 warnings", status: "done" },
-];
-
-/**
- * The hero's signature visual: a small floating "workspace" panel that
- * reinforces "veyca.dev builds things" without turning the whole page into
- * a literal terminal. Purple is used sparingly — one status dot, one
- * progress bar, one glow.
- */
 export function HeroPanel() {
-  return (
-    <div className="relative">
-      {/* Restrained ambient glow behind the panel */}
-      <div className="absolute -inset-16 -z-10 glow-radial blur-2xl" aria-hidden="true" />
+  const featured = projects.find((project) => project.slug === "swatchwell");
+  const supporting = projects.filter((project) => ["kerpini", "submoss"].includes(project.slug));
 
-      <motion.div
-        initial={{ opacity: 0, y: 24, rotate: -1 }}
-        animate={{ opacity: 1, y: 0, rotate: -1 }}
-        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
-        className="relative w-full max-w-md rounded-2xl border border-line bg-surface/80 backdrop-blur-sm shadow-[0_20px_60px_-20px_rgba(0,0,0,0.6)]"
-      >
-        {/* Window chrome */}
-        <div className="flex items-center gap-2 border-b border-line px-4 py-3">
-          <span className="h-2.5 w-2.5 rounded-full bg-line" />
-          <span className="h-2.5 w-2.5 rounded-full bg-line" />
-          <span className="h-2.5 w-2.5 rounded-full bg-line" />
-          <span className="ml-2 font-mono text-[11px] text-muted">veyca.dev — build</span>
+  if (!featured) return null;
+
+  return (
+    <div className="relative w-full max-w-[28rem]">
+      <div className="pointer-events-none absolute -inset-12 -z-10 glow-radial blur-3xl" aria-hidden="true" />
+
+      <div className="overflow-hidden rounded-[1.75rem] border border-line bg-surface shadow-[0_24px_70px_-28px_rgba(0,0,0,0.8)]">
+        <div className="flex items-start justify-between gap-4 px-5 pt-5">
+          <div>
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-brand-glow">Selected work</p>
+            <p className="mt-1 text-sm text-muted">Products, tools and websites</p>
+          </div>
+          <span className="rounded-full border border-line bg-base px-3 py-1 font-mono text-[10px] text-muted">2026</span>
         </div>
 
-        <div className="p-5">
-          <ul className="flex flex-col gap-3">
-            {LOG_LINES.map((line, i) => (
-              <motion.li
-                key={line.label}
-                initial={{ opacity: 0, x: -8 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.4, delay: 0.5 + i * 0.15 }}
-                className="flex items-center justify-between font-mono text-xs"
-              >
-                <span className="text-muted">
-                  <span className="text-brand-glow">{line.label}</span> · {line.detail}
-                </span>
-                <span
-                  className={
-                    line.status === "done" ? "text-brand-glow" : "h-1.5 w-1.5 rounded-full bg-brand-light"
-                  }
+        <Link href={`/projects/${featured.slug}`} className="group block p-5 pb-0">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-line bg-base">
+            <Image
+              src={featured.image}
+              alt=""
+              fill
+              sizes="(min-width: 1024px) 28rem, 100vw"
+              className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-base/90 via-transparent to-transparent" aria-hidden="true" />
+            <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-base/75 px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-ink backdrop-blur-sm">
+              Featured project
+            </span>
+          </div>
+
+          <div className="flex items-start justify-between gap-4 py-4">
+            <div>
+              <h2 className="font-display text-xl font-semibold text-ink">{featured.title}</h2>
+              <p className="mt-1 max-w-sm text-sm leading-relaxed text-muted">{featured.description}</p>
+            </div>
+            <ArrowUpRight size={18} className="mt-1 shrink-0 text-brand-glow transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+          </div>
+        </Link>
+
+        {supporting.length > 0 && (
+          <ul className="border-t border-line px-5">
+            {supporting.map((project) => (
+              <li key={project.slug} className="border-b border-line last:border-b-0">
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="group flex items-center gap-3 py-3.5"
                 >
-                  {line.status === "done" ? "✓" : ""}
-                </span>
-              </motion.li>
+                  <span className="relative h-12 w-16 shrink-0 overflow-hidden rounded-lg border border-line bg-base">
+                    <Image src={project.image} alt="" fill sizes="64px" className="object-cover" />
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-display text-sm font-medium text-ink">{project.title}</span>
+                    <span className="mt-0.5 block truncate text-xs text-muted">{project.category}</span>
+                  </span>
+                  <ArrowUpRight size={15} className="shrink-0 text-muted transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand-glow" aria-hidden="true" />
+                </Link>
+              </li>
             ))}
           </ul>
-
-          <div className="mt-5 h-1 w-full overflow-hidden rounded-full bg-line">
-            <motion.div
-              initial={{ width: "0%" }}
-              animate={{ width: "100%" }}
-              transition={{ duration: 1.2, delay: 0.6, ease: "easeInOut" }}
-              className="h-full rounded-full bg-gradient-to-r from-brand to-brand-glow"
-            />
-          </div>
-        </div>
-      </motion.div>
-
-      {/* Small floating stat card, offset behind the main panel */}
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.8, ease: [0.22, 1, 0.36, 1] }}
-        className="absolute -bottom-6 -left-6 hidden sm:block rounded-xl border border-line bg-surface/90 backdrop-blur-sm px-4 py-3 shadow-lg"
-      >
-        <p className="font-mono text-[10px] uppercase tracking-widest text-muted">Status</p>
-        <p className="mt-1 flex items-center gap-2 text-sm text-ink">
-          <span className="h-1.5 w-1.5 rounded-full bg-brand-glow" />
-          Currently building
-        </p>
-      </motion.div>
+        )}
+      </div>
     </div>
   );
 }

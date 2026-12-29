@@ -27,11 +27,10 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <Container className="pt-40 pb-6 sm:pt-48">
-        {/* A unique h1 explains this standalone page before its supporting About section. */}
-        <h1 className="font-mono text-xs font-normal uppercase tracking-[0.2em] text-brand-glow">
-          About Rafael, founder of veyca.dev
-        </h1>
+      <Container className="pt-36 pb-2 sm:pt-40">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-glow">VEYCA.DEV</p>
+        <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">About</h1>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">The person, principles and tools behind my work.</p>
       </Container>
       <About />
       <Services />

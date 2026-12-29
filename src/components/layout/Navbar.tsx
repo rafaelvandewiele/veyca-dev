@@ -28,6 +28,21 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Close the menu after route changes so it cannot cover the destination page.
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [pathname]);
+
+  // Close the mobile menu with Escape for keyboard users.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMobileOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [mobileOpen]);
+
   // Lock body scroll while the mobile menu is open.
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
@@ -114,17 +129,24 @@ export function Navbar() {
           >
             <Container className="py-6 flex flex-col gap-6">
               <ul className="flex flex-col gap-4">
-                {navigation.map((item) => (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      onClick={() => setMobileOpen(false)}
-                      className="font-display text-2xl font-medium text-ink"
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
+                {navigation.map((item) => {
+                  const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                  return (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        aria-current={active ? "page" : undefined}
+                        className={cn(
+                          "font-display text-2xl font-medium transition-colors hover:text-ink",
+                          active ? "text-brand-glow" : "text-ink"
+                        )}
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
               <Button href={navCta.href} variant="primary" onClick={() => setMobileOpen(false)} className="w-full">
                 {navCta.label}
