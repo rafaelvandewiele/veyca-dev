@@ -120,7 +120,7 @@ export default function TermsPage() {
               {contact.email}
             </a>
             . You can also call{" "}
-            <a href={`tel:${contact.phone.replace(/\\s/g, "")}`} className="text-brand-glow hover:underline">
+            <a href={`tel:${contact.phone.replaceAll(" ", "")}`} className="text-brand-glow hover:underline">
               {contact.phone}
             </a>
             .
