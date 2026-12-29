@@ -148,24 +148,83 @@ export type Project = {
 // ============================================================================
 // PROJECTS ARRAY — SWATCHWELL IS NOW FEATURED (was Deeplens)
 // ============================================================================
+// ============================================================================
+// PROJECTS ARRAY — SWATCHWELL FEATURED; CURRENT WORK ADDED
+// ============================================================================
 export const projects: Project[] = [
   {
     slug: "swatchwell",
     title: "Swatchwell",
-    description: "Unlock your wardrobe's full potential with Swatchwell. Get personalized outfit combinations that let your unique style shine every day.",
-    category: "Web Application",
+    description:
+      "A wardrobe and personal colour styling app that turns the clothes you already own into considered, easy-to-wear outfit ideas.",
+    category: "Web & Mobile Application",
     year: "2026",
     image: "/images/projects/swatchwell.jpg",
-    technologies: ["TypeScript", "CSS", "SQL"],
+    technologies: ["TypeScript", "React", "Expo", "Supabase", "Stripe"],
     liveUrl: "https://swatchwell.veyca.dev",
     githubUrl: "https://github.com/rafaelvandewiele/Swatchwell",
     featured: true,
     detail: {
-      overview: "Unlock your wardrobe's full potential with Swatchwell. Get personalized outfit combinations that let your unique style shine every day.",
-      problem: "People don't know the perfect outfit combinations.",
-      solution: "Swatchwell gives every person the perfect outfit combination, so they can go outside with the best style.",
-      role: "Development",
-      outcome: "An open-source tool free available for everyone.",
+      overview:
+        "Swatchwell helps people make more of the clothes they already own. It brings a digital wardrobe together with personal colour guidance and outfit suggestions, so getting dressed feels more considered and less like guesswork.",
+      problem:
+        "Choosing an outfit can take time, and general colour advice does not always help someone decide what to wear from their own wardrobe.",
+      solution:
+        "A digital wardrobe, seasonal colour analysis and an outfit engine work together to suggest combinations based on garment colours, personal palette and style preferences.",
+      role:
+        "Product design and engineering across web and mobile, including the colour and outfit engines, account and wardrobe sync, localization and subscription flow.",
+      outcome:
+        "A cross-platform product with personalized outfit suggestions, colour tools and synchronized wardrobe data, currently being prepared for release.",
+    },
+  },
+  {
+    slug: "kerpini",
+    title: "Kerpini",
+    description:
+      "An original geography game built around quick map challenges, varied game modes and friendly competition.",
+    category: "Web Game",
+    year: "2026",
+    image: "/images/projects/project-two.jpg",
+    technologies: ["TypeScript", "Vite", "Cloudflare Workers", "Stripe", "Resend"],
+    liveUrl: "https://kerpini.xqfqxg8kwn.workers.dev/",
+    githubUrl: "",
+    featured: false,
+    detail: {
+      overview:
+        "Kerpini is a browser-based geography game where players identify places, race against a clock and trace routes on an interactive world map. Its short rounds are designed to be easy to pick up and replay.",
+      problem:
+        "Static geography quizzes can become repetitive and offer few ways to compare progress or play with friends.",
+      solution:
+        "Five playable modes, six language options, account-synced progress, and leaderboards for the world, friends and private rooms give players different ways to explore and compete.",
+      role:
+        "Product design and engineering across gameplay, map interactions, localization, account progress, leaderboards and the Cloudflare Worker backend.",
+      outcome:
+        "A live preview with five playable modes, six languages, synced player progress and friend or room leaderboards. Premium checkout is restricted to Stripe Test Mode.",
+    },
+  },
+  {
+    slug: "submoss",
+    title: "Submoss",
+    description:
+      "A privacy-first subscription tracker for renewal dates, cancellation windows and recurring costs, with no bank connection.",
+    category: "Web Application",
+    year: "2026",
+    image: "/images/projects/project-three.jpg",
+    technologies: ["JavaScript", "Cloudflare Workers", "D1", "Resend", "Stripe"],
+    liveUrl: "https://submoss.veyca.dev",
+    githubUrl: "",
+    featured: false,
+    detail: {
+      overview:
+        "Submoss helps households, freelancers and small studios keep their subscriptions in check. People can manage a private list, sync it across signed-in devices, and use reminders and exports without connecting a bank account.",
+      problem:
+        "Recurring payments are easy to lose track of, and missing a cancellation window can mean paying for another cycle. Many people also do not want to share bank access just to track renewals.",
+      solution:
+        "An account-based tracker brings subscription costs, monthly and yearly equivalents, cancel-by dates, optional renewal emails and tax-ready exports together in one place.",
+      role:
+        "Product design and full-stack development, including account flows, subscription tracking, cross-device sync, email reminders and the Cloudflare Worker and D1 backend.",
+      outcome:
+        "A responsive product live at submoss.veyca.dev, with account-synced subscription tracking and optional renewal reminders, built without bank connections.",
     },
   },
   {
@@ -253,7 +312,25 @@ export const timeline: TimelineEntry[] = [
   {
     year: "2026 - 2027",
     title: "Traugily",
-    description: "Creating an online fitness coaching app, work in progress.",
+    description: "Building an online fitness-coaching app, with product development in progress.",
+    type: "milestone",
+  },
+  {
+    year: "2026",
+    title: "Submoss",
+    description: "Built and deployed a subscription tracker for renewals, cancellation dates, account sync and exports.",
+    type: "milestone",
+  },
+  {
+    year: "2026",
+    title: "Kerpini",
+    description: "Developing an original geography game with five map-based modes, six languages and friend or room leaderboards.",
+    type: "milestone",
+  },
+  {
+    year: "2026",
+    title: "Civori",
+    description: "Building a Belgian political research assistant that compares party-aligned arguments with cited sources.",
     type: "milestone",
   },
   {
@@ -265,7 +342,7 @@ export const timeline: TimelineEntry[] = [
   {
     year: "2026",
     title: "Swatchwell",
-    description: "Creating an app that helps people with their outfit styling.",
+    description: "Building a wardrobe app that combines personal colour guidance with practical outfit suggestions.",
     type: "milestone",
   },
   {
@@ -276,8 +353,8 @@ export const timeline: TimelineEntry[] = [
   },
   {
     year: "2025",
-    title: "Javascript and more",
-    description: "Learned myself coding in Javascript, C++ and more.",
+    title: "JavaScript and more",
+    description: "Learned to code in JavaScript, C++ and more.",
     type: "project",
   },
   {
