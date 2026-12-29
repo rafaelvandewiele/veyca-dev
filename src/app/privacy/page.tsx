@@ -55,6 +55,11 @@ export default function PrivacyPage() {
             other enquiries are processed on the basis of our legitimate interest in responding to messages.
           </p>
           <p className="mt-2">
+            Sending an enquiry is optional. The name, email address and message fields are required for the form to
+            work; the company field is optional. If you do not provide the required details, we cannot respond to the
+            form enquiry. Please do not include sensitive information that is not needed to discuss your request.
+          </p>
+          <p className="mt-2">
             Email sent directly to {contact.email} is processed through Apple iCloud Mail. It may contain your email
             address, message content and any other details you choose to include. We use it to reply and, where
             relevant, discuss or carry out a project.
@@ -158,7 +163,7 @@ export default function PrivacyPage() {
             You may also lodge a complaint with the Belgian Data Protection Authority (Gegevensbeschermingsautoriteit),
             through{" "}
             <a
-              href="https://www.gegevensbeschermingsautoriteit.be/"
+              href="https://www.gegevensbeschermingsautoriteit.be/burger/acties/klacht-indienen"
               className="text-brand-glow hover:underline"
               target="_blank"
               rel="noreferrer"
