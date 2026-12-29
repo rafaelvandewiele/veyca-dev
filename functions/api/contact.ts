@@ -23,21 +23,48 @@ export async function onRequestPost(context: any) {
       return json({ error: "Please submit this form from the same website." }, 403);
     }
 
-    const body = (await context.request.json()) as FormData;
+    const contentLength = Number(context.request.headers.get("Content-Length") || 0);
+    if (contentLength > 12_000) {
+      return json({ error: "Your message is too long. Please shorten it and try again." }, 413);
+    }
+
+    let body: FormData;
+    try {
+      body = (await context.request.json()) as FormData;
+    } catch {
+      return json({ error: "The form submission could not be read. Please try again." }, 400);
+    }
+
     const name = String(body.name || "").trim().slice(0, 120);
     const email = String(body.email || "").trim().slice(0, 200);
     const message = String(body.message || "").trim().slice(0, 5000);
     const company = String(body.company || body.business || "").trim().slice(0, 120);
     const projectType = String(body.projectType || body.budget || "").trim().slice(0, 120);
 
-    // Honeypot: bots fill this in.
+    // Honeypot: bots fill this in. Return success without sending or storing anything.
     if (body.website) return json({ ok: true }, 200);
 
     if (name.length < 2) return json({ error: "Please add your name." }, 400);
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Please enter a valid email address." }, 400);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return json({ error: "Please enter a valid email address." }, 400);
+    }
     if (message.length < 10) return json({ error: "Please add a short message (at least 10 characters)." }, 400);
 
-    // 1) Prefer Resend if configured on this Pages project.
+    const mailer = context.env?.CONTACT_MAILER;
+    if (mailer && typeof mailer.fetch === "function") {
+      const delivery = await mailer.fetch("https://contact-mailer.internal/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, company, projectType, message }),
+      });
+
+      if (!delivery.ok) {
+        return json({ error: "Could not send your message right now. Please email hello@veyca.dev directly." }, 502);
+      }
+      return json({ ok: true }, 200);
+    }
+
+    // Keep Resend as a fallback for environments where an API key is already configured.
     const resendApiKey = context.env?.RESEND_API_KEY;
     const contactFrom = context.env?.CONTACT_FROM || "hello@veyca.dev";
     const contactTo = context.env?.CONTACT_TO || "hello@veyca.dev";
@@ -52,14 +79,12 @@ export async function onRequestPost(context: any) {
         body: JSON.stringify({
           from: contactFrom,
           to: [contactTo],
-          subject: `New contact form submission from ${name}${company ? ` - ${company}` : ""}`,
+          subject: "New veyca.dev contact form message",
           reply_to: email,
           text: `Name: ${name}\nEmail: ${email}${company ? `\nCompany: ${company}` : ""}${projectType ? `\nProject type: ${projectType}` : ""}\n\nMessage:\n${message}`,
         }),
       });
-      const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        console.error("Resend error:", data);
         return json({ error: "Could not send your message right now. Please email hello@veyca.dev directly." }, 502);
       }
       return json({ ok: true }, 200);
