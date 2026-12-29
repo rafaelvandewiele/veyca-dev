@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Submoss</title>
+  <desc id="desc">The Submoss leaf mark above the name and the line “Your subscriptions, kept in check.”</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f1e6"/>
+      <stop offset="1" stop-color="#eaeedc"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#cdf27d" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#cdf27d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="600" cy="270" r="290" fill="url(#glow)"/>
+  <circle cx="600" cy="270" r="216" fill="none" stroke="#2e6840" stroke-opacity=".1" stroke-width="2"/>
+  <circle cx="600" cy="270" r="250" fill="none" stroke="#2e6840" stroke-opacity=".07" stroke-width="2"/>
+  <g transform="translate(520 102) scale(4)">
+    <rect width="40" height="40" rx="12" fill="#102a1a"/>
+    <path d="M29 11c0 9-5.2 14-12 14h-4c0-9 5.2-14 12-14h4Z" fill="#cdf27d"/>
+    <path d="M11 30c2.8-6.4 6.8-10 12-12" stroke="#102a1a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="600" y="382" text-anchor="middle" fill="#102a1a" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" letter-spacing=".2">Submoss</text>
+  <text x="600" y="450" text-anchor="middle" fill="#41644a" font-family="Arial, Helvetica, sans-serif" font-size="28" letter-spacing=".2">Your subscriptions, kept in check.</text>
+  <path d="M520 500h160" stroke="#2e6840" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M486 529c75 22 153 22 228 0" fill="none" stroke="#2e6840" stroke-opacity=".12" stroke-width="2"/>
+</svg>
